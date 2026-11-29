@@ -1,0 +1,14 @@
+🚀 Scale up or scale out?
+
+3 lessons from the book:
+1⃣ Up: one bigger machine
+2⃣ Out: more machines behind an LB
+3⃣ Design stateless to scale out
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 Solutions Architecture for Technology Leaders: Design, Scale, and Transform
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0F5QKYCJV
+
+#SolutionsArchitecture #CloudArchitect #TechLeadership #SoftwareArchitecture #CTO #zonedigital #books #BookTok #learnontiktok

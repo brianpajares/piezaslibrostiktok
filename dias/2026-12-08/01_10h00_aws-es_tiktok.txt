@@ -1,0 +1,15 @@
+🎯 Auto Scaling en AWS en 15 segundos
+
+Lo que enseña el libro:
+1⃣ Suma instancias si sube la carga
+2⃣ Las retira cuando baja
+3⃣ Pagas por lo que realmente usas
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 AWS Solutions Architect Associate: Certifícate y Transforma tu Carrera en la Nube
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0DWT8XXXD
+📗 Tapa blanda → https://www.amazon.com/dp/B0F79WNWYM
+
+#AWS #certificacionAWS #cloud #nube #SolutionsArchitect #zonedigital #libros #LATAM #aprendeentiktok

@@ -1,0 +1,16 @@
+🎯 Azure: grupos de recursos en 15 segundos
+
+Lo que enseña el libro:
+1⃣ Agrupan recursos de una solución
+2⃣ Permisos y políticas por grupo
+3⃣ Borras el grupo, borras todo
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Domina Azure y Certifícate Rápido: La guía total para aprobar el examen AZ-104
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HS7VKJ
+
+💾 Guárdalo y compártelo
+
+#Azure #AZ104 #Microsoft #cloud #zonedigital

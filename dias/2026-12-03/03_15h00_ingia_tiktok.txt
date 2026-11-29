@@ -1,0 +1,14 @@
+🤖 Cómo evaluar tu app con LLM
+
+Lo que enseña el libro:
+1⃣ Arma un set de preguntas reales
+2⃣ Mide exactitud y fuentes citadas
+3⃣ Repite la prueba en cada cambio
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 El Ingeniero de IA: Construye aplicaciones GenAI de producción con LLMs, RAG y agentes
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H47SQ4SK
+
+#IA #IAGenerativa #LLM #RAG #agentesIA #zonedigital #libros #LATAM #aprendeentiktok

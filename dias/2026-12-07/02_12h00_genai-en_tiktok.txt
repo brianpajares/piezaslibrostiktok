@@ -1,0 +1,14 @@
+🤖 Prompt anatomy in 5 slides
+
+3 lessons from the book:
+1⃣ Role: Tell the model who it is: 'You are a cloud architect…'
+2⃣ Context: Give it the facts, data or documents it needs.
+3⃣ Task + format: Say exactly what to produce and how: table, list or JSON.
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 Master the Age of Generative Artificial Intelligence: The Ultimate Guide for Data Scientists of the Future
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0F5NTJ55Q
+
+#GenerativeAI #DataScience #AI #MachineLearning #LLM #zonedigital #books #BookTok #learnontiktok

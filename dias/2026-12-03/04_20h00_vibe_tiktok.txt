@@ -1,0 +1,14 @@
+🤖 Tests first, then let the agent code
+
+3 lessons from the book:
+1⃣ Write the test that must pass
+2⃣ Let the agent make it green
+3⃣ Never merge a red build
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 VIBE CODING: The Professional System for Building, Shipping, and Scaling Software with AI Agents
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H6RB9BQM
+
+#vibecoding #AIagents #buildinpublic #coding #AI #zonedigital #books #BookTok #learnontiktok

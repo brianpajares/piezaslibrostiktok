@@ -1,0 +1,16 @@
+🤖 Prompt to PR: a safe AI coding loop
+
+3 lessons from the book:
+1⃣ 1. Plan: Ask the agent for a plan before any code.
+2⃣ 2. Small diff: One feature per branch, one change at a time.
+3⃣ 3. Test: Run tests and lint on every change.
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 VIBE CODING: The Professional System for Building, Shipping, and Scaling Software with AI Agents
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H6RB9BQM
+
+💾 Save it and share it
+
+#vibecoding #AIagents #buildinpublic #coding #zonedigital

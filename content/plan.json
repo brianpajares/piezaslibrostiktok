@@ -684,5 +684,131 @@
    "time": "20:00",
    "piece": "reel_wealth_154"
   }
+ ],
+ "2026-12-03": [
+  {
+   "time": "10:00",
+   "piece": "reel_pmp-en_155"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_aws-en_156"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_ingia_157"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_vibe_158"
+  }
+ ],
+ "2026-12-04": [
+  {
+   "time": "10:00",
+   "piece": "reel_genai-en_159"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_cfa-en_160"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_azure_161"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_growthos_162"
+  }
+ ],
+ "2026-12-05": [
+  {
+   "time": "10:00",
+   "piece": "reel_aws-en_163"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_pmp-es_164"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_wealth_165"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_solarch-en_166"
+  }
+ ],
+ "2026-12-06": [
+  {
+   "time": "10:00",
+   "piece": "reel_vibe_167"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_gcp_168"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_cfa-en_169"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_caio_170"
+  }
+ ],
+ "2026-12-07": [
+  {
+   "time": "10:00",
+   "piece": "reel_pmp-en_171"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_genai-en_172"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_d2d_173"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_mba-en_174"
+  }
+ ],
+ "2026-12-08": [
+  {
+   "time": "10:00",
+   "piece": "reel_aws-es_175"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_vibe_176"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_growthos_177"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_autonomous_178"
+  }
+ ],
+ "2026-12-09": [
+  {
+   "time": "10:00",
+   "piece": "reel_ceo_179"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_aws-en_180"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_wealth_181"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_loop_182"
+  }
  ]
 }

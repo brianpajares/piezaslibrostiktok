@@ -1,0 +1,16 @@
+🎯 Pregunta tipo ACE: acceso mínimo
+
+Lo que enseña el libro:
+1⃣ Da lectura de datos y nada más: principio de mínimo privilegio.
+2⃣ Owner, Editor y Admin dan permisos de más.
+3⃣ Usa roles predefinidos específicos. Para ejecutar consultas, súmale BigQuery Job User.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Google Cloud Engineer: Guía completa para aprobar la certificación Associate Cloud Engineer (ACE)
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HPWHMG
+
+💾 Guárdalo y compártelo
+
+#GoogleCloud #GCP #cloudengineer #certificacion #zonedigital
