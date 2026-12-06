@@ -1,0 +1,16 @@
+🤖 RAG en 3 pasos
+
+Lo que enseña el libro:
+1⃣ Divide documentos en fragmentos
+2⃣ Busca los más relevantes
+3⃣ Dáselos al LLM como contexto
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 El Ingeniero de IA: Construye aplicaciones GenAI de producción con LLMs, RAG y agentes
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H47SQ4SK
+
+💾 Guárdalo y compártelo
+
+#IA #IAGenerativa #LLM #RAG #zonedigital

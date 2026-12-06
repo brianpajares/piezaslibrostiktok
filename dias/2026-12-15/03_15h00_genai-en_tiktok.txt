@@ -1,0 +1,14 @@
+🤖 Prompt engineering: 4 upgrades
+
+3 lessons from the book:
+1⃣ Give a role: Tell it who it should act as.
+2⃣ Add context: Share data, audience and goal.
+3⃣ Show an example: One sample output guides format.
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 Master the Age of Generative Artificial Intelligence: The Ultimate Guide for Data Scientists of the Future
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0F5NTJ55Q
+
+#GenerativeAI #DataScience #AI #MachineLearning #LLM #zonedigital #books #BookTok #learnontiktok

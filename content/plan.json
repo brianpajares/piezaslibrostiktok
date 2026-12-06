@@ -810,5 +810,155 @@
    "time": "20:00",
    "piece": "carousel_loop_182"
   }
+ ],
+ "2026-12-10": [
+  {
+   "time": "10:00",
+   "piece": "reel_vibe_183"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_aws-en_184"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_pmp-en_185"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_pmp-es_186"
+  }
+ ],
+ "2026-12-11": [
+  {
+   "time": "10:00",
+   "piece": "reel_genai-en_187"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_growthos_188"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_wealth_189"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_cfa-en_190"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_azure_191"
+  }
+ ],
+ "2026-12-12": [
+  {
+   "time": "10:00",
+   "piece": "reel_gcp_192"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_ingia_193"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_vibe_194"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_aws-en_195"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_pmp-en_196"
+  }
+ ],
+ "2026-12-13": [
+  {
+   "time": "10:00",
+   "piece": "reel_genai-en_197"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_growthos_198"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_wealth_199"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_cfa-en_200"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_solarch-en_201"
+  }
+ ],
+ "2026-12-14": [
+  {
+   "time": "10:00",
+   "piece": "reel_mba-en_202"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_aiexplore_203"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_caio_204"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_d2d_205"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_vibe_206"
+  }
+ ],
+ "2026-12-15": [
+  {
+   "time": "10:00",
+   "piece": "carousel_aws-en_207"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_pmp-en_208"
+  },
+  {
+   "time": "15:00",
+   "piece": "carousel_genai-en_209"
+  },
+  {
+   "time": "18:00",
+   "piece": "carousel_cfa-en_210"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_growthos_211"
+  }
+ ],
+ "2026-12-16": [
+  {
+   "time": "10:00",
+   "piece": "carousel_azure_212"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_gcp_213"
+  },
+  {
+   "time": "15:00",
+   "piece": "carousel_pmp-es_214"
+  },
+  {
+   "time": "18:00",
+   "piece": "carousel_ingia_215"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_d2d_216"
+  }
  ]
 }

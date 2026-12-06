@@ -3475,6 +3475,658 @@
    "cap": "Guárdalo si quieres diseñar tus propios agentes.",
    "origin": "new",
    "pref_date": null
+  },
+  {
+   "id": "reel_vibe_183",
+   "fmt": "reel",
+   "book": "vibe",
+   "hook": "Stop pasting your whole repo into the chat",
+   "points": [
+    "Share only the files it needs",
+    "Point to one example to copy",
+    "Ask for a plan before code"
+   ],
+   "cap": "Context discipline makes AI agents reliable.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aws-en_184",
+   "fmt": "reel",
+   "book": "aws-en",
+   "hook": "IAM roles vs. access keys on AWS",
+   "points": [
+    "EC2 should use an IAM role",
+    "Never hardcode access keys",
+    "Roles give temporary credentials"
+   ],
+   "cap": "A classic SAA-C03 security pattern.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-en_185",
+   "fmt": "reel",
+   "book": "pmp-en",
+   "hook": "PMP: what to do when a risk happens",
+   "points": [
+    "Execute the planned response",
+    "Update the risk register",
+    "Log lessons learned"
+   ],
+   "cap": "Risk responses are a favorite PMP topic.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-es_186",
+   "fmt": "reel",
+   "book": "pmp-es",
+   "hook": "PMP: la línea base no se cambia sola",
+   "points": [
+    "Todo cambio pasa por control",
+    "Analiza el impacto primero",
+    "Aprueba en el comité (CCB)"
+   ],
+   "cap": "El control de cambios cae siempre en el examen.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_genai-en_187",
+   "fmt": "reel",
+   "book": "genai-en",
+   "hook": "Embeddings explained in 15 seconds",
+   "points": [
+    "Text becomes a vector of numbers",
+    "Similar meaning = close vectors",
+    "Power search, RAG and clustering"
+   ],
+   "cap": "The building block behind semantic search.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_growthos_188",
+   "fmt": "reel",
+   "book": "growthos",
+   "hook": "Pick your first AI use case like this",
+   "points": [
+    "Repetitive, high-volume task",
+    "Clear data and clear owner",
+    "Measurable revenue or time"
+   ],
+   "cap": "Start where value is easy to prove.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_wealth_189",
+   "fmt": "reel",
+   "book": "wealth",
+   "hook": "Turn one idea into 3 digital products",
+   "points": [
+    "An ebook that teaches the method",
+    "A template that saves time",
+    "A mini course that shows how"
+   ],
+   "cap": "One idea, several revenue streams.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_cfa-en_190",
+   "fmt": "reel",
+   "book": "cfa-en",
+   "hook": "Duration in plain words",
+   "points": [
+    "Price sensitivity to rates",
+    "Higher duration, more risk",
+    "Rates up, bond prices down"
+   ],
+   "cap": "A must-know concept for CFA Level I.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_azure_191",
+   "fmt": "reel",
+   "book": "azure",
+   "hook": "Azure: VM disponible al 99.99%",
+   "points": [
+    "Usa Availability Zones",
+    "Mínimo 2 VMs en zonas distintas",
+    "Pon un balanceador delante"
+   ],
+   "cap": "Alta disponibilidad para el AZ-104.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_gcp_192",
+   "fmt": "reel",
+   "book": "gcp",
+   "hook": "GCP: proyecto, carpeta y organización",
+   "points": [
+    "La organización es la raíz",
+    "Las carpetas agrupan proyectos",
+    "IAM se hereda hacia abajo"
+   ],
+   "cap": "La jerarquía de recursos entra en el ACE.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_ingia_193",
+   "fmt": "reel",
+   "book": "ingia",
+   "hook": "RAG en 3 pasos",
+   "points": [
+    "Divide documentos en fragmentos",
+    "Busca los más relevantes",
+    "Dáselos al LLM como contexto"
+   ],
+   "cap": "La base de toda app GenAI con datos propios.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_vibe_194",
+   "fmt": "reel",
+   "book": "vibe",
+   "hook": "Let the AI write tests that fail first",
+   "points": [
+    "Describe behavior as tests",
+    "Run them: they must fail",
+    "Then the agent makes them pass"
+   ],
+   "cap": "Red, green, then ship.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aws-en_195",
+   "fmt": "reel",
+   "book": "aws-en",
+   "hook": "Pick the right S3 class and save money",
+   "points": [
+    "Standard: frequent access",
+    "Standard-IA: infrequent access",
+    "Glacier: archive, cheapest"
+   ],
+   "cap": "Pick the class by how often you read the data.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-en_196",
+   "fmt": "reel",
+   "book": "pmp-en",
+   "hook": "3 PMP traps on the exam",
+   "points": [
+    "Don't escalate first",
+    "Never ignore the process",
+    "Talk to the stakeholder"
+   ],
+   "cap": "Think like a project manager, not a hero.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_genai-en_197",
+   "fmt": "reel",
+   "book": "genai-en",
+   "hook": "Why LLMs hallucinate",
+   "points": [
+    "They predict likely next words",
+    "No built-in fact checking",
+    "Ground them with RAG + sources"
+   ],
+   "cap": "Know the limits before you deploy.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_growthos_198",
+   "fmt": "reel",
+   "book": "growthos",
+   "hook": "3 metrics for an AI workflow",
+   "points": [
+    "Time saved per task",
+    "Error or rework rate",
+    "Revenue or cost impact"
+   ],
+   "cap": "If you can't measure it, you can't scale it.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_wealth_199",
+   "fmt": "reel",
+   "book": "wealth",
+   "hook": "Your AI product sales funnel",
+   "points": [
+    "Free lead magnet captures emails",
+    "Low-price product builds trust",
+    "Premium offer for best buyers"
+   ],
+   "cap": "A simple ladder for digital products.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_cfa-en_200",
+   "fmt": "reel",
+   "book": "cfa-en",
+   "hook": "Ethics first on the CFA exam",
+   "points": [
+    "Integrity of capital markets",
+    "Duties to clients come first",
+    "Disclose conflicts of interest"
+   ],
+   "cap": "Ethics weighs heavily on every CFA level.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_solarch-en_201",
+   "fmt": "reel",
+   "book": "solarch-en",
+   "hook": "Start monolith, split later: here is why",
+   "points": [
+    "Small team: start monolith",
+    "Split by business domain",
+    "Microservices add ops cost"
+   ],
+   "cap": "Architecture is about trade-offs.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_mba-en_202",
+   "fmt": "reel",
+   "book": "mba-en",
+   "hook": "Customer lifetime value made simple",
+   "points": [
+    "Average order × purchases",
+    "Times the gross margin",
+    "Compare it with acquisition cost"
+   ],
+   "cap": "LTV vs. CAC tells you if growth pays.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aiexplore_203",
+   "fmt": "reel",
+   "book": "aiexplore",
+   "hook": "How AI helps find new mineral deposits",
+   "points": [
+    "Mixes geology + geophysics data",
+    "Ranks targets by probability",
+    "Cuts drilling on weak targets"
+   ],
+   "cap": "Smarter exploration starts with data.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_caio_204",
+   "fmt": "reel",
+   "book": "caio",
+   "hook": "Gobierno de IA en 3 reglas",
+   "points": [
+    "Inventario de casos de uso",
+    "Riesgos y responsables claros",
+    "Revisión humana en lo crítico"
+   ],
+   "cap": "Sin gobierno, la IA no escala.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_d2d_205",
+   "fmt": "reel",
+   "book": "d2d",
+   "hook": "Del dato a la decisión rentable",
+   "points": [
+    "Empieza por una decisión real",
+    "Mide su impacto en dinero",
+    "Automatiza lo que se repite"
+   ],
+   "cap": "Los datos valen cuando cambian una decisión.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_vibe_206",
+   "fmt": "carousel",
+   "book": "vibe",
+   "slides": [
+    {
+     "h": "Vibe coding: the 5-step loop",
+     "b": "Ship with AI agents without chaos."
+    },
+    {
+     "h": "1. Spec",
+     "b": "Write what done looks like."
+    },
+    {
+     "h": "2. Plan",
+     "b": "Ask the agent for steps first."
+    },
+    {
+     "h": "3. Build",
+     "b": "Small changes, one at a time."
+    },
+    {
+     "h": "4. Verify",
+     "b": "Run tests and read the diff."
+    }
+   ],
+   "cap": "Save this loop for your next AI coding session.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_aws-en_207",
+   "fmt": "carousel",
+   "book": "aws-en",
+   "slides": [
+    {
+     "h": "AWS exam question: database failover",
+     "b": "Need automatic failover for RDS MySQL."
+    },
+    {
+     "h": "Options",
+     "b": "A) Read replica\nB) Multi-AZ deployment\nC) Bigger instance\nD) Manual snapshots"
+    },
+    {
+     "h": "Answer: B",
+     "b": "Multi-AZ keeps a standby and fails over automatically."
+    },
+    {
+     "h": "Why not A",
+     "b": "Read replicas scale reads; failover is not automatic."
+    },
+    {
+     "h": "Exam tip",
+     "b": "'High availability' + RDS → think Multi-AZ."
+    }
+   ],
+   "cap": "Save it for your SAA-C03 review.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_pmp-en_208",
+   "fmt": "carousel",
+   "book": "pmp-en",
+   "slides": [
+    {
+     "h": "PMP question: a team member underperforms",
+     "b": "What should the PM do first?"
+    },
+    {
+     "h": "Options",
+     "b": "A) Report to HR\nB) Talk privately with them\nC) Replace them\nD) Ignore it"
+    },
+    {
+     "h": "Answer: B",
+     "b": "Understand the root cause in a private conversation."
+    },
+    {
+     "h": "Why not the others",
+     "b": "Escalating or replacing comes after coaching."
+    },
+    {
+     "h": "Exam tip",
+     "b": "Collaborate first, escalate last."
+    }
+   ],
+   "cap": "Save it for your PMP prep.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_genai-en_209",
+   "fmt": "carousel",
+   "book": "genai-en",
+   "slides": [
+    {
+     "h": "Prompt engineering: 4 upgrades",
+     "b": "Make any LLM answer better."
+    },
+    {
+     "h": "Give a role",
+     "b": "Tell it who it should act as."
+    },
+    {
+     "h": "Add context",
+     "b": "Share data, audience and goal."
+    },
+    {
+     "h": "Show an example",
+     "b": "One sample output guides format."
+    },
+    {
+     "h": "Set the format",
+     "b": "Ask for a table, list or JSON."
+    }
+   ],
+   "cap": "Save this before your next prompt.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_cfa-en_210",
+   "fmt": "carousel",
+   "book": "cfa-en",
+   "slides": [
+    {
+     "h": "CFA question: diversification",
+     "b": "What reduces portfolio risk most?"
+    },
+    {
+     "h": "Options",
+     "b": "A) Assets with correlation +1\nB) Assets with low correlation\nC) More of the same stock\nD) Higher leverage"
+    },
+    {
+     "h": "Answer: B",
+     "b": "Low correlation offsets movements between assets."
+    },
+    {
+     "h": "Why not the others",
+     "b": "Correlation +1 and leverage don't cut risk."
+    },
+    {
+     "h": "Exam tip",
+     "b": "Lower correlation → bigger diversification benefit."
+    }
+   ],
+   "cap": "Save it for your CFA Level I review.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_growthos_211",
+   "fmt": "carousel",
+   "book": "growthos",
+   "slides": [
+    {
+     "h": "The AI Growth OS in 5 layers",
+     "b": "How leaders turn AI into revenue."
+    },
+    {
+     "h": "1. Data",
+     "b": "Clean, connected, trusted."
+    },
+    {
+     "h": "2. Workflows",
+     "b": "Agents automate real processes."
+    },
+    {
+     "h": "3. Revenue",
+     "b": "New offers and faster sales."
+    },
+    {
+     "h": "4. Governance",
+     "b": "Rules, owners and review."
+    }
+   ],
+   "cap": "Save it to plan your AI strategy.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_azure_212",
+   "fmt": "carousel",
+   "book": "azure",
+   "slides": [
+    {
+     "h": "Pregunta tipo AZ-104: almacenamiento",
+     "b": "Datos que casi no se leen. ¿Menor costo?"
+    },
+    {
+     "h": "Opciones",
+     "b": "A) Nivel Hot\nB) Nivel Cool\nC) Nivel Archive\nD) Premium SSD"
+    },
+    {
+     "h": "Respuesta: C",
+     "b": "Archive es el nivel más barato para datos poco usados."
+    },
+    {
+     "h": "Ojo",
+     "b": "Rehidratar desde Archive puede tardar horas."
+    },
+    {
+     "h": "Tip de examen",
+     "b": "Acceso raro + menor costo → Archive."
+    }
+   ],
+   "cap": "Guárdalo para tu repaso del AZ-104.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_gcp_213",
+   "fmt": "carousel",
+   "book": "gcp",
+   "slides": [
+    {
+     "h": "GCP: elige el cómputo correcto",
+     "b": "4 servicios, 4 casos de uso."
+    },
+    {
+     "h": "Compute Engine",
+     "b": "VMs con control total del sistema."
+    },
+    {
+     "h": "GKE",
+     "b": "Contenedores orquestados con Kubernetes."
+    },
+    {
+     "h": "Cloud Run",
+     "b": "Contenedores serverless que escalan a cero."
+    },
+    {
+     "h": "App Engine",
+     "b": "Apps web gestionadas sin servidores."
+    }
+   ],
+   "cap": "Guárdalo para el examen ACE.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_pmp-es_214",
+   "fmt": "carousel",
+   "book": "pmp-es",
+   "slides": [
+    {
+     "h": "Pregunta PMP: el cliente pide un cambio",
+     "b": "¿Qué hace primero el director?"
+    },
+    {
+     "h": "Opciones",
+     "b": "A) Implementarlo ya\nB) Analizar el impacto\nC) Rechazarlo\nD) Pedir más presupuesto"
+    },
+    {
+     "h": "Respuesta: B",
+     "b": "Primero evalúa alcance, tiempo, costo y riesgo."
+    },
+    {
+     "h": "Luego",
+     "b": "Envía la solicitud al control integrado de cambios."
+    },
+    {
+     "h": "Tip de examen",
+     "b": "Analiza antes de actuar."
+    }
+   ],
+   "cap": "Guárdalo para tu preparación PMP.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_ingia_215",
+   "fmt": "carousel",
+   "book": "ingia",
+   "slides": [
+    {
+     "h": "Tu primera app GenAI en producción",
+     "b": "5 piezas que no pueden faltar."
+    },
+    {
+     "h": "1. Modelo",
+     "b": "Elige el LLM según costo y calidad."
+    },
+    {
+     "h": "2. Datos",
+     "b": "RAG con tus documentos."
+    },
+    {
+     "h": "3. Evaluación",
+     "b": "Pruebas con casos reales."
+    },
+    {
+     "h": "4. Observabilidad",
+     "b": "Registra costos, latencia y errores."
+    }
+   ],
+   "cap": "Guárdalo si construyes con LLMs.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_d2d_216",
+   "fmt": "carousel",
+   "book": "d2d",
+   "slides": [
+    {
+     "h": "4 KPIs que sí mueven dinero",
+     "b": "Mide lo que impacta la caja."
+    },
+    {
+     "h": "Margen bruto",
+     "b": "Cuánto te queda por cada venta."
+    },
+    {
+     "h": "CAC",
+     "b": "Cuánto cuesta ganar un cliente."
+    },
+    {
+     "h": "Retención",
+     "b": "Cuántos clientes vuelven a comprar."
+    },
+    {
+     "h": "Ciclo de caja",
+     "b": "Días entre pagar y cobrar."
+    }
+   ],
+   "cap": "Guárdalo para tu próximo reporte.",
+   "origin": "new",
+   "pref_date": null
   }
  ]
 }

@@ -1,0 +1,16 @@
+🎯 Pregunta tipo AZ-104: almacenamiento
+
+Lo que enseña el libro:
+1⃣ Archive es el nivel más barato para datos poco usados.
+2⃣ Rehidratar desde Archive puede tardar horas.
+3⃣ Acceso raro + menor costo → Archive.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Domina Azure y Certifícate Rápido: La guía total para aprobar el examen AZ-104
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HS7VKJ
+
+💾 Guárdalo y compártelo
+
+#Azure #AZ104 #Microsoft #cloud #zonedigital

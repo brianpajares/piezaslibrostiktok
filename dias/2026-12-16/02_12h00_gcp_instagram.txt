@@ -1,0 +1,16 @@
+🎯 GCP: elige el cómputo correcto
+
+Lo que enseña el libro:
+1⃣ Compute Engine: VMs con control total del sistema.
+2⃣ GKE: Contenedores orquestados con Kubernetes.
+3⃣ Cloud Run: Contenedores serverless que escalan a cero.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Google Cloud Engineer: Guía completa para aprobar la certificación Associate Cloud Engineer (ACE)
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HPWHMG
+
+💾 Guárdalo y compártelo
+
+#GoogleCloud #GCP #cloudengineer #certificacion #zonedigital

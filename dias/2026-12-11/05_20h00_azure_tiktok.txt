@@ -1,0 +1,14 @@
+🎯 Azure: VM disponible al 99.99%
+
+Lo que enseña el libro:
+1⃣ Usa Availability Zones
+2⃣ Mínimo 2 VMs en zonas distintas
+3⃣ Pon un balanceador delante
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Domina Azure y Certifícate Rápido: La guía total para aprobar el examen AZ-104
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HS7VKJ
+
+#Azure #AZ104 #Microsoft #cloud #certificacion #zonedigital #libros #LATAM #aprendeentiktok
