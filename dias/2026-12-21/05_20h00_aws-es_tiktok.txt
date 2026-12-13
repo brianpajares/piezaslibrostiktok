@@ -1,0 +1,15 @@
+🎯 Región, zona de disponibilidad y edge
+
+Lo que enseña el libro:
+1⃣ Región: área geográfica
+2⃣ AZ: centros de datos aislados
+3⃣ Edge: caché cerca del usuario
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 AWS Solutions Architect Associate: Certifícate y Transforma tu Carrera en la Nube
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0DWT8XXXD
+📗 Tapa blanda → https://www.amazon.com/dp/B0F79WNWYM
+
+#AWS #certificacionAWS #cloud #nube #SolutionsArchitect #zonedigital #libros #LATAM #aprendeentiktok

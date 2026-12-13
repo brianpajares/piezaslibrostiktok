@@ -4127,6 +4127,688 @@
    "cap": "Guárdalo para tu próximo reporte.",
    "origin": "new",
    "pref_date": null
+  },
+  {
+   "id": "reel_aws-en_217",
+   "fmt": "reel",
+   "book": "aws-en",
+   "hook": "SAA-C03: pick the right storage in 10 seconds",
+   "points": [
+    "S3 for objects and static files",
+    "EBS for one EC2's block disk",
+    "EFS for shared Linux file access"
+   ],
+   "cap": "Save this for your next storage question.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_vibe_218",
+   "fmt": "reel",
+   "book": "vibe",
+   "hook": "Your AI agent needs a spec, not a vibe",
+   "points": [
+    "Write acceptance criteria first",
+    "Keep tasks small and testable",
+    "Review every diff before merge"
+   ],
+   "cap": "Agents follow specs better than wishes.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-es_219",
+   "fmt": "reel",
+   "book": "pmp-es",
+   "hook": "Riesgo vs problema: la diferencia que cae en el PMP",
+   "points": [
+    "Riesgo: puede pasar (futuro)",
+    "Problema: ya pasó (presente)",
+    "Riesgo va al registro de riesgos"
+   ],
+   "cap": "Guárdalo para tu repaso del examen.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_genai-en_220",
+   "fmt": "carousel",
+   "book": "genai-en",
+   "slides": [
+    {
+     "h": "4 ways to cut LLM hallucinations",
+     "b": "Use them together, not alone."
+    },
+    {
+     "h": "Ground with RAG",
+     "b": "Answer from your own documents."
+    },
+    {
+     "h": "Ask for sources",
+     "b": "Make the model cite its context."
+    },
+    {
+     "h": "Lower temperature",
+     "b": "Less randomness for factual tasks."
+    },
+    {
+     "h": "Evaluate",
+     "b": "Test answers against a fixed set."
+    }
+   ],
+   "cap": "Save this before your next AI demo.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_growthos_221",
+   "fmt": "reel",
+   "book": "growthos",
+   "hook": "Automate a workflow, not a task",
+   "points": [
+    "Map the process end to end",
+    "Fix the data before the AI",
+    "Measure revenue, not demos"
+   ],
+   "cap": "Growth comes from systems, not prompts.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-en_222",
+   "fmt": "reel",
+   "book": "pmp-en",
+   "hook": "Change request? Do this before saying yes",
+   "points": [
+    "Assess impact on scope & cost",
+    "Take it to change control",
+    "Update baselines once approved"
+   ],
+   "cap": "Never skip integrated change control.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_wealth_223",
+   "fmt": "reel",
+   "book": "wealth",
+   "hook": "One idea, five digital products",
+   "points": [
+    "Ebook from your best know-how",
+    "Template from your own process",
+    "Mini-course from the ebook"
+   ],
+   "cap": "Package what you already know.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_ingia_224",
+   "fmt": "reel",
+   "book": "ingia",
+   "hook": "Tu primer agente de IA no necesita 10 herramientas",
+   "points": [
+    "Empieza con 1 o 2 herramientas",
+    "Define cuándo debe detenerse",
+    "Registra cada paso para auditar"
+   ],
+   "cap": "Simple primero, complejo después.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_aws-en_225",
+   "fmt": "carousel",
+   "book": "aws-en",
+   "slides": [
+    {
+     "h": "4 AWS services every SAA candidate must know",
+     "b": "They show up again and again."
+    },
+    {
+     "h": "IAM",
+     "b": "Least privilege for users and roles."
+    },
+    {
+     "h": "VPC",
+     "b": "Your private network inside AWS."
+    },
+    {
+     "h": "Auto Scaling",
+     "b": "Adds or removes EC2 with demand."
+    },
+    {
+     "h": "CloudWatch",
+     "b": "Metrics, logs and alarms."
+    }
+   ],
+   "cap": "Save it for your study plan.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_cfa-es_226",
+   "fmt": "reel",
+   "book": "cfa-es",
+   "hook": "Valor del dinero en el tiempo, simple",
+   "points": [
+    "Un sol hoy vale más que mañana",
+    "Descuenta flujos futuros",
+    "La tasa refleja el riesgo"
+   ],
+   "cap": "La base de todo el CFA.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_genai-en_227",
+   "fmt": "reel",
+   "book": "genai-en",
+   "hook": "RAG vs fine-tuning: which one first?",
+   "points": [
+    "RAG for fresh, private facts",
+    "Fine-tune for style and format",
+    "Start with RAG + good evals"
+   ],
+   "cap": "Pick the cheaper fix first.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_cfa-en_228",
+   "fmt": "reel",
+   "book": "cfa-en",
+   "hook": "CFA Level I: where to focus first",
+   "points": [
+    "Ethics: high weight, tie-breaker",
+    "FSA: read statements fluently",
+    "Fixed income: price vs yield"
+   ],
+   "cap": "Focus beats hours.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_azure_229",
+   "fmt": "reel",
+   "book": "azure",
+   "hook": "AZ-104: grupos de recursos sin confusión",
+   "points": [
+    "Agrupan recursos por ciclo",
+    "Un recurso, un solo grupo",
+    "Borras el grupo, borras todo"
+   ],
+   "cap": "Pregunta segura en el examen.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_vibe_230",
+   "fmt": "carousel",
+   "book": "vibe",
+   "slides": [
+    {
+     "h": "The vibe coding loop in 4 steps",
+     "b": "How pros ship with AI agents."
+    },
+    {
+     "h": "Spec",
+     "b": "Describe the outcome and the limits."
+    },
+    {
+     "h": "Generate",
+     "b": "Let the agent write a small change."
+    },
+    {
+     "h": "Test",
+     "b": "Run tests before you trust it."
+    },
+    {
+     "h": "Review",
+     "b": "Read the diff, then merge."
+    }
+   ],
+   "cap": "Repeat the loop, ship daily.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_solarch-en_231",
+   "fmt": "reel",
+   "book": "solarch-en",
+   "hook": "Every architecture decision is a trade-off",
+   "points": [
+    "Name the quality you optimize",
+    "Write it down in an ADR",
+    "Revisit it when context changes"
+   ],
+   "cap": "Good architects document the why.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aws-en_232",
+   "fmt": "reel",
+   "book": "aws-en",
+   "hook": "Multi-AZ vs Read Replica: the exam trap",
+   "points": [
+    "Multi-AZ = high availability",
+    "Read replicas = scale reads",
+    "Classic standby serves no reads"
+   ],
+   "cap": "Know the difference, win the points.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_mba-en_233",
+   "fmt": "reel",
+   "book": "mba-en",
+   "hook": "Unit economics before you scale",
+   "points": [
+    "Know your margin per sale",
+    "CAC must pay back fast",
+    "Scale only what's profitable"
+   ],
+   "cap": "Growth without margin is a trap.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_pmp-es_234",
+   "fmt": "carousel",
+   "book": "pmp-es",
+   "slides": [
+    {
+     "h": "¿Respondes esta pregunta del PMP?",
+     "b": "Muchos eligen la opción equivocada."
+    },
+    {
+     "h": "Un miembro clave deja el proyecto. ¿Primer paso?",
+     "b": "A) Contratar un reemplazo ya\nB) Analizar el impacto en el plan\nC) Informar al cliente\nD) Pedir más presupuesto"
+    },
+    {
+     "h": "Respuesta: B",
+     "b": "Primero analiza el impacto en el plan."
+    },
+    {
+     "h": "¿Por qué no A?",
+     "b": "Actuar sin analizar es un error típico."
+    },
+    {
+     "h": "¿Por qué no D?",
+     "b": "El presupuesto viene después del análisis."
+    }
+   ],
+   "cap": "Comenta tu respuesta antes de ver la solución.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_growthos_235",
+   "fmt": "carousel",
+   "book": "growthos",
+   "slides": [
+    {
+     "h": "Your AI growth stack, layer by layer",
+     "b": "Build it bottom-up."
+    },
+    {
+     "h": "Data foundation",
+     "b": "Clean, connected, governed data."
+    },
+    {
+     "h": "Agentic workflows",
+     "b": "Agents run repeatable processes."
+    },
+    {
+     "h": "Human approval",
+     "b": "People sign off on key steps."
+    },
+    {
+     "h": "Revenue metrics",
+     "b": "Track what the system earns."
+    }
+   ],
+   "cap": "Save it for your 2027 planning.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_loop_236",
+   "fmt": "reel",
+   "book": "loop",
+   "hook": "Un agente sin bucle de feedback no mejora",
+   "points": [
+    "Observa el resultado real",
+    "Compara contra un objetivo",
+    "Ajusta y vuelve a intentar"
+   ],
+   "cap": "El bucle es lo que lo hace inteligente.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_vibe_237",
+   "fmt": "reel",
+   "book": "vibe",
+   "hook": "Why AI-written code breaks in production",
+   "points": [
+    "No tests guarding behavior",
+    "Secrets pasted into prompts",
+    "Nobody reviewed the diff"
+   ],
+   "cap": "Speed needs guardrails.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_pmp-en_238",
+   "fmt": "carousel",
+   "book": "pmp-en",
+   "slides": [
+    {
+     "h": "Can you answer this PMP question?",
+     "b": "Most people pick the wrong one."
+    },
+    {
+     "h": "A stakeholder asks for a new feature mid-sprint. What do you do?",
+     "b": "A) Add it now\nB) Refuse it\nC) Send it to the product owner's backlog\nD) Escalate to the sponsor"
+    },
+    {
+     "h": "Answer: C",
+     "b": "The product owner prioritizes the backlog."
+    },
+    {
+     "h": "Why not A?",
+     "b": "It breaks the sprint commitment."
+    },
+    {
+     "h": "Why not D?",
+     "b": "Escalate only when the process fails."
+    }
+   ],
+   "cap": "Comment your answer first.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_ingia_239",
+   "fmt": "carousel",
+   "book": "ingia",
+   "slides": [
+    {
+     "h": "RAG en 4 pasos",
+     "b": "Así responde una IA con tus documentos."
+    },
+    {
+     "h": "Fragmenta",
+     "b": "Divide los documentos en partes."
+    },
+    {
+     "h": "Embeddings",
+     "b": "Convierte cada parte en vectores."
+    },
+    {
+     "h": "Busca",
+     "b": "Recupera las partes más relevantes."
+    },
+    {
+     "h": "Responde",
+     "b": "El LLM contesta con ese contexto."
+    }
+   ],
+   "cap": "Guárdalo para tu próximo proyecto de IA.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_twin_240",
+   "fmt": "reel",
+   "book": "twin",
+   "hook": "A digital twin is more than a 3D model",
+   "points": [
+    "Live data from the operation",
+    "Models that predict outcomes",
+    "Decisions fed back to the site"
+   ],
+   "cap": "Visualization is only the start.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aws-es_241",
+   "fmt": "reel",
+   "book": "aws-es",
+   "hook": "Región, zona de disponibilidad y edge",
+   "points": [
+    "Región: área geográfica",
+    "AZ: centros de datos aislados",
+    "Edge: caché cerca del usuario"
+   ],
+   "cap": "La base para tu certificación AWS.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_genai-en_242",
+   "fmt": "reel",
+   "book": "genai-en",
+   "hook": "Temperature explained in 20 seconds",
+   "points": [
+    "Low = focused, repeatable",
+    "High = varied, creative",
+    "Use low for facts and code"
+   ],
+   "cap": "One setting, very different answers.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_wealth_243",
+   "fmt": "reel",
+   "book": "wealth",
+   "hook": "Let AI agents run your launch prep",
+   "points": [
+    "Agent drafts the sales page",
+    "Agent repurposes into posts",
+    "You approve every final step"
+   ],
+   "cap": "Automate the work, keep the judgment.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_azure_244",
+   "fmt": "carousel",
+   "book": "azure",
+   "slides": [
+    {
+     "h": "4 servicios de Azure para el AZ-104",
+     "b": "Los verás en todo el examen."
+    },
+    {
+     "h": "Microsoft Entra ID",
+     "b": "Identidades y control de acceso."
+    },
+    {
+     "h": "Virtual Network",
+     "b": "Tu red privada en Azure."
+    },
+    {
+     "h": "Storage Account",
+     "b": "Blobs, archivos, colas y tablas."
+    },
+    {
+     "h": "Azure Monitor",
+     "b": "Métricas, logs y alertas."
+    }
+   ],
+   "cap": "Guárdalo para tu plan de estudio.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_cfa-en_245",
+   "fmt": "carousel",
+   "book": "cfa-en",
+   "slides": [
+    {
+     "h": "A CFA study plan that actually works",
+     "b": "Structure beats motivation."
+    },
+    {
+     "h": "Curriculum first",
+     "b": "Use the official readings as your base."
+    },
+    {
+     "h": "Weekly practice",
+     "b": "Do questions after every topic."
+    },
+    {
+     "h": "Mock exams",
+     "b": "Simulate full exams near the end."
+    },
+    {
+     "h": "Ethics twice",
+     "b": "Review it early and again at the end."
+    }
+   ],
+   "cap": "Save it and start this month.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_startups-en_246",
+   "fmt": "reel",
+   "book": "startups-en",
+   "hook": "Validate before you build",
+   "points": [
+    "Interview real customers first",
+    "Sell before you code",
+    "Track one key metric"
+   ],
+   "cap": "Customers beat assumptions.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-en_247",
+   "fmt": "reel",
+   "book": "pmp-en",
+   "hook": "Servant leadership in one PMP answer",
+   "points": [
+    "Remove blockers for the team",
+    "Coach, don't command",
+    "Protect the team's focus"
+   ],
+   "cap": "Pick the answer that empowers the team.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_mds_248",
+   "fmt": "reel",
+   "book": "mds",
+   "hook": "Predict failures before they stop the plant",
+   "points": [
+    "Collect vibration and temps",
+    "Label past failure events",
+    "Alert on anomaly trends"
+   ],
+   "cap": "Data turns maintenance into prediction.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_gcp_249",
+   "fmt": "carousel",
+   "book": "gcp",
+   "slides": [
+    {
+     "h": "Google Cloud ACE: 4 comandos clave",
+     "b": "Practícalos en Cloud Shell."
+    },
+    {
+     "h": "gcloud config set project",
+     "b": "Fija el proyecto activo."
+    },
+    {
+     "h": "gcloud compute instances list",
+     "b": "Lista tus máquinas virtuales."
+    },
+    {
+     "h": "kubectl get pods",
+     "b": "Ver los pods de tu clúster GKE."
+    },
+    {
+     "h": "gcloud storage ls",
+     "b": "Lista tus buckets de Cloud Storage."
+    }
+   ],
+   "cap": "Guárdalo para tus laboratorios.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_caio_250",
+   "fmt": "carousel",
+   "book": "caio",
+   "slides": [
+    {
+     "h": "Las 4 tareas del Chief AI Officer",
+     "b": "El rol que toda empresa necesitará."
+    },
+    {
+     "h": "Estrategia",
+     "b": "Prioriza casos de IA con valor real."
+    },
+    {
+     "h": "Gobierno",
+     "b": "Reglas de uso, riesgo y ética."
+    },
+    {
+     "h": "Datos",
+     "b": "Calidad y acceso para toda la empresa."
+    },
+    {
+     "h": "Talento",
+     "b": "Forma a los equipos en IA."
+    }
+   ],
+   "cap": "Compártelo con tu equipo directivo.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_d2d_251",
+   "fmt": "carousel",
+   "book": "d2d",
+   "slides": [
+    {
+     "h": "De dato a decisión en 4 pasos",
+     "b": "Así los datos generan dinero."
+    },
+    {
+     "h": "Pregunta",
+     "b": "Define una pregunta de negocio clara."
+    },
+    {
+     "h": "Datos",
+     "b": "Usa datos limpios y confiables."
+    },
+    {
+     "h": "Análisis",
+     "b": "Empieza con un modelo simple."
+    },
+    {
+     "h": "Acción",
+     "b": "Decide y mide el resultado."
+    }
+   ],
+   "cap": "Guárdalo para tu próximo reporte.",
+   "origin": "new",
+   "pref_date": null
   }
  ]
 }

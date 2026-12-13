@@ -1,0 +1,14 @@
+🎯 4 servicios de Azure para el AZ-104
+
+Lo que enseña el libro:
+1⃣ Microsoft Entra ID: Identidades y control de acceso.
+2⃣ Virtual Network: Tu red privada en Azure.
+3⃣ Storage Account: Blobs, archivos, colas y tablas.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Domina Azure y Certifícate Rápido: La guía total para aprobar el examen AZ-104
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HS7VKJ
+
+#Azure #AZ104 #Microsoft #cloud #certificacion #zonedigital #libros #LATAM #aprendeentiktok

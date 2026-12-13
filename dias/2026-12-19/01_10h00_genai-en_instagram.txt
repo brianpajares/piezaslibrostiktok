@@ -1,0 +1,16 @@
+🤖 RAG vs fine-tuning: which one first?
+
+3 lessons from the book:
+1⃣ RAG for fresh, private facts
+2⃣ Fine-tune for style and format
+3⃣ Start with RAG + good evals
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 Master the Age of Generative Artificial Intelligence: The Ultimate Guide for Data Scientists of the Future
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0F5NTJ55Q
+
+💾 Save it and share it
+
+#GenerativeAI #DataScience #AI #MachineLearning #zonedigital

@@ -1,0 +1,14 @@
+🤖 RAG en 4 pasos
+
+Lo que enseña el libro:
+1⃣ Fragmenta: Divide los documentos en partes.
+2⃣ Embeddings: Convierte cada parte en vectores.
+3⃣ Busca: Recupera las partes más relevantes.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 El Ingeniero de IA: Construye aplicaciones GenAI de producción con LLMs, RAG y agentes
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H47SQ4SK
+
+#IA #IAGenerativa #LLM #RAG #agentesIA #zonedigital #libros #LATAM #aprendeentiktok

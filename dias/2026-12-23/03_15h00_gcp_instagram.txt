@@ -1,0 +1,16 @@
+🎯 Google Cloud ACE: 4 comandos clave
+
+Lo que enseña el libro:
+1⃣ gcloud config set project: Fija el proyecto activo.
+2⃣ gcloud compute instances list: Lista tus máquinas virtuales.
+3⃣ kubectl get pods: Ver los pods de tu clúster GKE.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Google Cloud Engineer: Guía completa para aprobar la certificación Associate Cloud Engineer (ACE)
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HPWHMG
+
+💾 Guárdalo y compártelo
+
+#GoogleCloud #GCP #cloudengineer #certificacion #zonedigital

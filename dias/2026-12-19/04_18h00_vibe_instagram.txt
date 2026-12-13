@@ -1,0 +1,16 @@
+🤖 The vibe coding loop in 4 steps
+
+3 lessons from the book:
+1⃣ Spec: Describe the outcome and the limits.
+2⃣ Generate: Let the agent write a small change.
+3⃣ Test: Run tests before you trust it.
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 VIBE CODING: The Professional System for Building, Shipping, and Scaling Software with AI Agents
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H6RB9BQM
+
+💾 Save it and share it
+
+#vibecoding #AIagents #buildinpublic #coding #zonedigital

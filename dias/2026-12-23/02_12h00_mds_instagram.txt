@@ -1,0 +1,16 @@
+⛏️ Predict failures before they stop the plant
+
+3 lessons from the book:
+1⃣ Collect vibration and temps
+2⃣ Label past failure events
+3⃣ Alert on anomaly trends
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 Maintenance Data Scientist
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H63XQQRJ
+
+💾 Save it and share it
+
+#datascience #maintenance #mining #careers #zonedigital
