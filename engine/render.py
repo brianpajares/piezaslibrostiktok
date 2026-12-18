@@ -134,7 +134,7 @@ def logo(size, color):
     d.ellipse((c - rr, c - rr, c + rr, c + rr), fill=color + (255,))
     return im
 
-EN_LABEL = {"ia": "AI & TECH", "cert": "CERTIFICATION", "neg": "BUSINESS", "min": "MINING", "st": "START UPS"}
+EN_LABEL = {"ia": "AI & TECH", "cert": "CERTIFICATION", "neg": "BUSINESS", "min": "MINING", "st": "START UPS", "cien": "SCIENCE"}
 def cat_label(b):
     return EN_LABEL[b["cat"]] if b["lang"] == "en" else CAT["cats"][b["cat"]]["label"]
 
@@ -157,7 +157,7 @@ def pill(text, font, fg, bg, padx=40, h=None):
 # ---------- book mockup ----------
 def make_cover(b, cw=560):
     ch = int(cw * 1.5)
-    asin = b["kindle"]
+    asin = b.get("kindle") or b.get("paper")
     for ext in (".jpg", ".png", ".jpeg", ".webp"):
         p = os.path.join(COVERS, asin + ext)
         if os.path.exists(p):
@@ -279,8 +279,12 @@ def render_reel(p):
     head = text_block([f"{len(p['points'])} {L['keys']}"], F("bold", 34), color, 40)
 
     book = make_book(b, 560)
-    kindle = pill(L["kindle"], F("bold", 40), BG1, color)
-    paper = text_block([L["paper"]], F("med", 32), MUTED, 38) if b.get("paper") else None
+    if b.get("kindle"):
+        kindle = pill(L["kindle"], F("bold", 40), BG1, color)
+        paper = text_block([L["paper"]], F("med", 32), MUTED, 38) if b.get("paper") else None
+    else:  # solo tapa blanda
+        kindle = pill("Tapa blanda · Amazon" if b["lang"] == "es" else "Paperback · Amazon", F("bold", 40), BG1, color)
+        paper = None
     cta = pill(L["bio"], F("black", 64), BG1, color, padx=60)
     search = text_block([L["search"]], F("med", 36), MUTED, 42)
     tl, ts = fit_lines(b["title"], "bold", 46, W - 160, 2, 32)
@@ -424,7 +428,7 @@ def render_carousel(p):
 # REGLA DE COPY: gancho con 1 emoji · 2–3 enseñanzas numeradas · pregunta · 📘 título completo · ✍️ autor ·
 # 🛒 link Kindle (+ 📗 tapa blanda) · (IG: 💾) · hashtags (TikTok 6–9, IG 5, YouTube 3–4 + #Shorts)
 NUM = ["1⃣", "2⃣", "3⃣"]
-HOOK_EMOJI = {"cert": "🎯", "ia": "🤖", "neg": "🚀", "min": "⛏️", "st": "🚀"}
+HOOK_EMOJI = {"cert": "🎯", "ia": "🤖", "neg": "🚀", "min": "⛏️", "st": "🚀", "cien": "🔭"}
 _EMO = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF]")
 
 def _hook(p, b):
@@ -456,11 +460,11 @@ def _core(p, ig=False):
     q = ("💬 ¿Cuál aplicarías primero? Cuéntame en comentarios." if es
          else "💬 Which one would you apply first? Tell me in the comments.")
     full = b.get("full_title") or b["title"]
-    kin = b.get("amazon_kindle") or f"https://www.amazon.com/dp/{b['kindle']}"
+    kin = b["amazon_kindle"] if "amazon_kindle" in b else (f"https://www.amazon.com/dp/{b['kindle']}" if b.get("kindle") else None)
     pap = b.get("amazon_paperback") or (f"https://www.amazon.com/dp/{b['paper']}" if b.get("paper") else None)
-    buy = [f"🛒 Kindle USD 9.99 → {kin}"]
-    if pap:
-        buy.append(f"📗 {'Tapa blanda' if es else 'Paperback'} → {pap}")
+    buy = [f"🛒 Kindle USD 9.99 → {kin}"] if kin else []
+    if pap:  # libros solo en tapa blanda: el link de tapa blanda es el de compra
+        buy.append(f"{'🛒' if not kin else '📗'} {'Tapa blanda' if es else 'Paperback'} → {pap}")
     parts = [_hook(p, b), f"{head}\n{body}", q,
              f"📘 {full}\n✍️ {'de' if es else 'by'} {b.get('author', 'Brian Pajares')}\n" + "\n".join(buy)]
     if ig:
@@ -497,7 +501,7 @@ def manifest():
             "day": p["day"], "date": str(start + dt.timedelta(days=p["day"] - 1)), "fmt": p["fmt"],
             "book": p["book"], "title": b["title"], "lang": b["lang"], "cat": b["cat"],
             "hook": p.get("hook") or p["slides"][0]["h"], "caption": caption(p),
-            "amazon": f"https://www.amazon.com/dp/{b['kindle']}",
+            "amazon": f"https://www.amazon.com/dp/{b.get('kindle') or b.get('paper')}",
             "paperback": f"https://www.amazon.com/dp/{b['paper']}" if b.get("paper") else None,
             "page": f"https://zone-digital.com/libros/{b['page']}/",
             "asset": name + (".mp4" if p["fmt"] == "reel" else ""),

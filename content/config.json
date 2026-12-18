@@ -34,11 +34,108 @@
     "18:00"
    ],
    "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-01-01",
+   "to": "2027-01-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-02-01",
+   "to": "2027-02-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-03-01",
+   "to": "2027-03-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-04-01",
+   "to": "2027-04-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-05-01",
+   "to": "2027-05-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-06-01",
+   "to": "2027-06-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-07-01",
+   "to": "2027-07-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-08-01",
+   "to": "2027-08-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-09-01",
+   "to": "2027-09-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-10-01",
+   "to": "2027-10-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-11-01",
+   "to": "2027-11-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
+  },
+  {
+   "from": "2027-12-01",
+   "to": "2027-12-10",
+   "times": [
+    "18:00"
+   ],
+   "note": "Metricool gratis: 10 TikTok + 10 Shorts = 20/mes"
   }
  ],
  "repo": "brianpajares/piezaslibrostiktok",
  "youtube_time": "19:00",
  "youtube_rule": "1 Short/día días 1–10 de cada mes (+29–31 oct 2026). Con TikTok 18:00 días 1–10 = 20/mes",
  "metricool_free_limit": "20 publicaciones/mes EN TOTAL por marca; cada red cuenta aparte (TikTok + YouTube suman)",
- "youtube_max_day": 10
+ "youtube_max_day": 10,
+ "calendario": "content/calendario.json (scripts/calendario.py) — pesos por libro de cada semana hasta 2027"
 }

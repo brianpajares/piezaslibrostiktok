@@ -1,0 +1,2761 @@
+{
+ "generado": "2026-12-18",
+ "piezas_semana": 35,
+ "reglas": "Pesos por libro y semana. build_days.py reparte las piezas manuales del día según estos pesos; semana.py dice cuántas piezas escribir por libro. Fuente de enseñanzas: extracto en Drive (catalog.json[libro].extracto_drive).",
+ "semanas": [
+  {
+   "semana": 1,
+   "del": "2026-12-21",
+   "al": "2026-12-27",
+   "tema": "Navidad y cierre de año: crea ingresos digitales en 2027 (regala un Kindle)",
+   "modo": "general",
+   "foco": "wealth",
+   "libros": [
+    {
+     "book": "wealth",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "aws-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aif",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "arqcloud",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "critmin",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "aiexplore",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "arqera",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 2,
+   "del": "2026-12-28",
+   "al": "2027-01-03",
+   "tema": "Propósitos 2027: tu certificación #1 — PMP",
+   "modo": "general",
+   "foco": "pmp-en",
+   "libros": [
+    {
+     "book": "pmp-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "azure",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aipm",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsblue",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mba-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cio-min",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "caio",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 3,
+   "del": "2027-01-04",
+   "al": "2027-01-10",
+   "tema": "Enero de certificaciones: AWS Solutions Architect",
+   "modo": "general",
+   "foco": "aws-en",
+   "libros": [
+    {
+     "book": "aws-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cfa-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsaip",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "ceo",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "iamin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "autonomous",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cosmic",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 4,
+   "del": "2027-01-11",
+   "al": "2027-01-17",
+   "tema": "Enero de certificaciones LATAM: PMP en español",
+   "modo": "general",
+   "foco": "pmp-es",
+   "libros": [
+    {
+     "book": "pmp-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "awsmla",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awssec",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "d2d",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "bev",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cvsafety",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "gcp",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 5,
+   "del": "2027-01-18",
+   "al": "2027-01-24",
+   "tema": "Certificaciones cloud: Azure AZ-104",
+   "modo": "general",
+   "foco": "azure",
+   "libros": [
+    {
+     "book": "azure",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cfa-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cybercc",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "genai-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "iacrec",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genaimin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "growthos",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 6,
+   "del": "2027-01-25",
+   "al": "2027-01-31",
+   "tema": "Finanzas globales: CFA",
+   "modo": "general",
+   "foco": "cfa-en",
+   "libros": [
+    {
+     "book": "cfa-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "ingia",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "genai-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "loop",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mba",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mds",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "openpit",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 63
+  },
+  {
+   "semana": 7,
+   "del": "2027-02-01",
+   "al": "2027-02-07",
+   "tema": "Construye software con agentes de IA",
+   "modo": "general",
+   "foco": "vibe",
+   "libros": [
+    {
+     "book": "vibe",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "aws-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aif",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mlops",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "physai",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "robots",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "space",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 63
+  },
+  {
+   "semana": 8,
+   "del": "2027-02-08",
+   "al": "2027-02-14",
+   "tema": "Tu primera certificación de IA: AWS AIF-C01",
+   "modo": "general",
+   "foco": "aif",
+   "libros": [
+    {
+     "book": "aif",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "caio",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "wealth",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "quantum",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "twin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 9,
+   "del": "2027-02-15",
+   "al": "2027-02-21",
+   "tema": "Carrera de ingeniero de IA: LLMs, RAG y agentes",
+   "modo": "general",
+   "foco": "ingia",
+   "libros": [
+    {
+     "book": "ingia",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "aipm",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "pmp-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "startups",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "critmin",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "aiexplore",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 10,
+   "del": "2027-02-22",
+   "al": "2027-02-28",
+   "tema": "Machine Learning en AWS: MLA-C02",
+   "modo": "general",
+   "foco": "awsmla",
+   "libros": [
+    {
+     "book": "awsmla",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cfa-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsaip",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "arqera",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mba-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "autonomous",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "arqcloud",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 11,
+   "del": "2027-03-01",
+   "al": "2027-03-07",
+   "tema": "PDAC 2027 (Toronto, 7–10 mar): la carrera por los minerales críticos",
+   "modo": "mineria",
+   "foco": "critmin",
+   "libros": [
+    {
+     "book": "critmin",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "bev",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cvsafety",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "gcp",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "pmp-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genaimin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cio-min",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 69
+  },
+  {
+   "semana": 12,
+   "del": "2027-03-08",
+   "al": "2027-03-14",
+   "tema": "PDAC 2027: IA en exploración minera",
+   "modo": "mineria",
+   "foco": "aiexplore",
+   "libros": [
+    {
+     "book": "aiexplore",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "mds",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "min40-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aws-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "azure",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "openpit",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "iamin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "awsblue",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 71
+  },
+  {
+   "semana": 13,
+   "del": "2027-03-15",
+   "al": "2027-03-21",
+   "tema": "IA generativa en producción: AWS AIP-C01",
+   "modo": "general",
+   "foco": "awsaip",
+   "libros": [
+    {
+     "book": "awsaip",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "awssec",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "growthos",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cosmic",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "ceo",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "min40-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "robots",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "d2d",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 60
+  },
+  {
+   "semana": 14,
+   "del": "2027-03-22",
+   "al": "2027-03-28",
+   "tema": "Semana Santa: tiempo para estudiar AWS (LATAM)",
+   "modo": "general",
+   "foco": "aws-es",
+   "libros": [
+    {
+     "book": "aws-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cybercc",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "genai-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "solarch-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "iacrec",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "space",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "loop",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 15,
+   "del": "2027-03-29",
+   "al": "2027-04-04",
+   "tema": "Data science + IA generativa",
+   "modo": "general",
+   "foco": "genai-en",
+   "libros": [
+    {
+     "book": "genai-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "caio",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cfa-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mba",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "twin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "mlops",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 16,
+   "del": "2027-04-05",
+   "al": "2027-04-11",
+   "tema": "Arranque del Q2: crece con IA agéntica",
+   "modo": "general",
+   "foco": "growthos",
+   "libros": [
+    {
+     "book": "growthos",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "vibe",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "ingia",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "genai-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "physai",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "wealth",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 63
+  },
+  {
+   "semana": 17,
+   "del": "2027-04-12",
+   "al": "2027-04-18",
+   "tema": "Certificación Google Cloud ACE",
+   "modo": "general",
+   "foco": "gcp",
+   "libros": [
+    {
+     "book": "gcp",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "aif",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aipm",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mba-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "quantum",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "autonomous",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "solarch-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 18,
+   "del": "2027-04-19",
+   "al": "2027-04-25",
+   "tema": "Liderazgo en IA: Chief AI Officer",
+   "modo": "general",
+   "foco": "caio",
+   "libros": [
+    {
+     "book": "caio",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "pmp-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsmla",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "critmin",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "startups",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "genaimin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "bev",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 19,
+   "del": "2027-04-26",
+   "al": "2027-05-02",
+   "tema": "Ciberseguridad desde cero: ISC2 CC",
+   "modo": "general",
+   "foco": "cybercc",
+   "libros": [
+    {
+     "book": "cybercc",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cfa-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aws-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "arqcloud",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "arqera",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cvsafety",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "openpit",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "mds",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 63
+  },
+  {
+   "semana": 20,
+   "del": "2027-05-03",
+   "al": "2027-05-09",
+   "tema": "MBA: estrategias que funcionan hoy",
+   "modo": "general",
+   "foco": "mba-en",
+   "libros": [
+    {
+     "book": "mba-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "pmp-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awssec",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsblue",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cio-min",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "iamin",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 21,
+   "del": "2027-05-10",
+   "al": "2027-05-16",
+   "tema": "IA para gestión de proyectos",
+   "modo": "general",
+   "foco": "aipm",
+   "libros": [
+    {
+     "book": "aipm",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "azure",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsaip",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cosmic",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "min40-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "aiexplore",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "d2d",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 22,
+   "del": "2027-05-17",
+   "al": "2027-05-23",
+   "tema": "Seguridad en AWS: SCS-C03",
+   "modo": "general",
+   "foco": "awssec",
+   "libros": [
+    {
+     "book": "awssec",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "aws-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cfa-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "ceo",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "loop",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "robots",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "space",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 63
+  },
+  {
+   "semana": 23,
+   "del": "2027-05-24",
+   "al": "2027-05-30",
+   "tema": "Ciencia vs. mito: ondas y frecuencias",
+   "modo": "general",
+   "foco": "cosmic",
+   "libros": [
+    {
+     "book": "cosmic",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "genai-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "vibe",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "iacrec",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mlops",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "twin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 24,
+   "del": "2027-05-31",
+   "al": "2027-06-06",
+   "tema": "Arquitectura de soluciones para líderes",
+   "modo": "general",
+   "foco": "solarch-en",
+   "libros": [
+    {
+     "book": "solarch-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "ingia",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "growthos",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mba",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "critmin",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "autonomous",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genai-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 25,
+   "del": "2027-06-07",
+   "al": "2027-06-13",
+   "tema": "Datos que generan dinero",
+   "modo": "general",
+   "foco": "d2d",
+   "libros": [
+    {
+     "book": "d2d",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "wealth",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aif",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "physai",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genaimin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "bev",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 26,
+   "del": "2027-06-14",
+   "al": "2027-06-20",
+   "tema": "Minería digital: el gemelo digital",
+   "modo": "mineria",
+   "foco": "twin",
+   "libros": [
+    {
+     "book": "twin",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "openpit",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cvsafety",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "gcp",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "caio",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mds",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "quantum",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 69
+  },
+  {
+   "semana": 27,
+   "del": "2027-06-21",
+   "al": "2027-06-27",
+   "tema": "Agentes de IA que trabajan por ti",
+   "modo": "general",
+   "foco": "loop",
+   "libros": [
+    {
+     "book": "loop",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "awsmla",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "pmp-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mba-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "startups",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "aiexplore",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "aws-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 28,
+   "del": "2027-06-28",
+   "al": "2027-07-04",
+   "tema": "Mitad de año: CFA en español",
+   "modo": "general",
+   "foco": "cfa-es",
+   "libros": [
+    {
+     "book": "cfa-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cybercc",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aipm",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "arqcloud",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "robots",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "space",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "arqera",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 29,
+   "del": "2027-07-05",
+   "al": "2027-07-11",
+   "tema": "2.º semestre: certifícate antes de fin de año — PMP",
+   "modo": "general",
+   "foco": "pmp-en",
+   "libros": [
+    {
+     "book": "pmp-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "azure",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsaip",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsblue",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cio-min",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "iamin",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 30,
+   "del": "2027-07-12",
+   "al": "2027-07-18",
+   "tema": "IA y computación cuántica sin humo",
+   "modo": "general",
+   "foco": "quantum",
+   "libros": [
+    {
+     "book": "quantum",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "awssec",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cfa-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "critmin",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "ceo",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "pmp-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 31,
+   "del": "2027-07-19",
+   "al": "2027-07-25",
+   "tema": "AWS Solutions Architect: plan de repaso",
+   "modo": "general",
+   "foco": "aws-en",
+   "libros": [
+    {
+     "book": "aws-en",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "ingia",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "vibe",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mlops",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "iacrec",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "min40-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "autonomous",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genai-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 32,
+   "del": "2027-07-26",
+   "al": "2027-08-01",
+   "tema": "IA física: robots y modelos del mundo",
+   "modo": "general",
+   "foco": "physai",
+   "libros": [
+    {
+     "book": "physai",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "growthos",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "wealth",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cosmic",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "genai-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genaimin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "bev",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 33,
+   "del": "2027-08-02",
+   "al": "2027-08-08",
+   "tema": "MLOps: modelos de ML en producción",
+   "modo": "general",
+   "foco": "mlops",
+   "libros": [
+    {
+     "book": "mlops",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "aws-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aif",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mba",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mds",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "openpit",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 40
+  },
+  {
+   "semana": 34,
+   "del": "2027-08-09",
+   "al": "2027-08-15",
+   "tema": "Regreso a clases: tu primera certificación de IA",
+   "modo": "general",
+   "foco": "aif",
+   "libros": [
+    {
+     "book": "aif",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "gcp",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsmla",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "d2d",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mba-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cvsafety",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "caio",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 35,
+   "del": "2027-08-16",
+   "al": "2027-08-22",
+   "tema": "CEO Aumentado: estrategia con IA",
+   "modo": "general",
+   "foco": "ceo",
+   "libros": [
+    {
+     "book": "ceo",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cybercc",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aipm",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "loop",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "twin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "aiexplore",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 36,
+   "del": "2027-08-23",
+   "al": "2027-08-29",
+   "tema": "Minería: de la sala de control a la mina autónoma",
+   "modo": "mineria",
+   "foco": "autonomous",
+   "libros": [
+    {
+     "book": "autonomous",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "robots",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "space",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cfa-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "azure",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "startups",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 69
+  },
+  {
+   "semana": 37,
+   "del": "2027-08-30",
+   "al": "2027-09-05",
+   "tema": "Vibe coding profesional",
+   "modo": "general",
+   "foco": "vibe",
+   "libros": [
+    {
+     "book": "vibe",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "pmp-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsaip",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "arqera",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cio-min",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "arqcloud",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 38,
+   "del": "2027-09-06",
+   "al": "2027-09-12",
+   "tema": "Previa PERUMIN 38: arquitecturas de IA para minería",
+   "modo": "mineria",
+   "foco": "iamin",
+   "libros": [
+    {
+     "book": "iamin",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "min40-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "tecmin-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "pmp-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "awssec",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cfa-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 40
+  },
+  {
+   "semana": 39,
+   "del": "2027-09-13",
+   "al": "2027-09-19",
+   "tema": "Previa PERUMIN 38: centros integrados de operación",
+   "modo": "mineria",
+   "foco": "cio-min",
+   "libros": [
+    {
+     "book": "cio-min",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "genaimin",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "bev",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "genai-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "ingia",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mds",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "awsblue",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 40,
+   "del": "2027-09-20",
+   "al": "2027-09-26",
+   "tema": "PERUMIN 38 (Arequipa, 20–24 sep): tecnología minera en acción",
+   "modo": "mineria",
+   "foco": "tecmin-es",
+   "libros": [
+    {
+     "book": "tecmin-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "openpit",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "min40-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aws-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "growthos",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cvsafety",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "critmin",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 41,
+   "del": "2027-09-27",
+   "al": "2027-10-03",
+   "tema": "Post-PERUMIN: IA generativa en minería",
+   "modo": "mineria",
+   "foco": "genaimin",
+   "libros": [
+    {
+     "book": "genaimin",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "twin",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aiexplore",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aws-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "gcp",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "quantum",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 69
+  },
+  {
+   "semana": 42,
+   "del": "2027-10-04",
+   "al": "2027-10-10",
+   "tema": "IA generativa en AWS: AIP-C01 (repaso)",
+   "modo": "general",
+   "foco": "awsaip",
+   "libros": [
+    {
+     "book": "awsaip",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "wealth",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "caio",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "iacrec",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mba-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "robots",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "space",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genai-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 66
+  },
+  {
+   "semana": 43,
+   "del": "2027-10-11",
+   "al": "2027-10-17",
+   "tema": "IA para ventas: prepara el Q4",
+   "modo": "general",
+   "foco": "iacrec",
+   "libros": [
+    {
+     "book": "iacrec",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "awsmla",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aif",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "physai",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "autonomous",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cosmic",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 44,
+   "del": "2027-10-18",
+   "al": "2027-10-24",
+   "tema": "El arquitecto cloud que decide",
+   "modo": "general",
+   "foco": "arqcloud",
+   "libros": [
+    {
+     "book": "arqcloud",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cybercc",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aipm",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "solarch-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mba",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "mds",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "mlops",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 46
+  },
+  {
+   "semana": 45,
+   "del": "2027-10-25",
+   "al": "2027-10-31",
+   "tema": "IA generativa en español",
+   "modo": "general",
+   "foco": "genai-es",
+   "libros": [
+    {
+     "book": "genai-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "vibe",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cfa-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "d2d",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "solarch-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "min40-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "bev",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "loop",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 46,
+   "del": "2027-11-01",
+   "al": "2027-11-07",
+   "tema": "Productos digitales con IA antes de Black Friday",
+   "modo": "general",
+   "foco": "wealth",
+   "libros": [
+    {
+     "book": "wealth",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cfa-es",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awssec",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "ceo",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "startups",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cvsafety",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "openpit",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "pmp-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 63
+  },
+  {
+   "semana": 47,
+   "del": "2027-11-08",
+   "al": "2027-11-14",
+   "tema": "AWS Cloud Architect Blueprint",
+   "modo": "general",
+   "foco": "awsblue",
+   "libros": [
+    {
+     "book": "awsblue",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "genai-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "azure",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "arqera",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "critmin",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "pmp-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 43
+  },
+  {
+   "semana": 48,
+   "del": "2027-11-15",
+   "al": "2027-11-21",
+   "tema": "MBA Rediseñado",
+   "modo": "general",
+   "foco": "mba",
+   "libros": [
+    {
+     "book": "mba",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "growthos",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aws-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "quantum",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "iamin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "twin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "aiexplore",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 49,
+   "del": "2027-11-22",
+   "al": "2027-11-28",
+   "tema": "Black Friday (26 nov): escala tu negocio con IA",
+   "modo": "general",
+   "foco": "growthos",
+   "libros": [
+    {
+     "book": "growthos",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "ingia",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "awsaip",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "physai",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "mba-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cio-min",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "genaimin",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "abcmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 50,
+   "del": "2027-11-29",
+   "al": "2027-12-05",
+   "tema": "Cyber Monday y cierre de año: AWS en español",
+   "modo": "general",
+   "foco": "aws-es",
+   "libros": [
+    {
+     "book": "aws-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "awsmla",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "aif",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "solarch-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "cosmic",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "robots",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "space",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-es",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  },
+  {
+   "semana": 51,
+   "del": "2027-12-06",
+   "al": "2027-12-12",
+   "tema": "Arquitectura de soluciones para líderes (ES)",
+   "modo": "general",
+   "foco": "solarch-es",
+   "libros": [
+    {
+     "book": "solarch-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "gcp",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "cybercc",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "iacrec",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "arqcloud",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "abcmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "tecmin-es",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "autonomous",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 31
+  },
+  {
+   "semana": 52,
+   "del": "2027-12-13",
+   "al": "2027-12-19",
+   "tema": "Arquitectura cloud: de requisitos a sistemas",
+   "modo": "general",
+   "foco": "arqera",
+   "libros": [
+    {
+     "book": "arqera",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "aipm",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "caio",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "mlops",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "critmin",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "deepsea",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "mds",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "min40-en",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 51
+  },
+  {
+   "semana": 53,
+   "del": "2027-12-20",
+   "al": "2027-12-26",
+   "tema": "Navidad: emprende en 2028",
+   "modo": "general",
+   "foco": "startups",
+   "libros": [
+    {
+     "book": "startups",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "cfa-en",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "vibe",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "d2d",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "genai-es",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "bev",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "cvsafety",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "openpit",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 54
+  },
+  {
+   "semana": 54,
+   "del": "2027-12-27",
+   "al": "2028-01-02",
+   "tema": "Propósitos 2028: certifícate",
+   "modo": "general",
+   "foco": "pmp-es",
+   "libros": [
+    {
+     "book": "pmp-es",
+     "rol": "foco",
+     "piezas": 8
+    },
+    {
+     "book": "awssec",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "wealth",
+     "rol": "secundario",
+     "piezas": 5
+    },
+    {
+     "book": "loop",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "startups-en",
+     "rol": "apoyo",
+     "piezas": 4
+    },
+    {
+     "book": "tecmin-en",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "ugconnected",
+     "rol": "rotacion",
+     "piezas": 3
+    },
+    {
+     "book": "ceo",
+     "rol": "rotacion",
+     "piezas": 3
+    }
+   ],
+   "pct_ingles": 57
+  }
+ ]
+}

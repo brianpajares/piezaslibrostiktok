@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Arma los paquetes diarios de TikTok (videos + copys + zip) para un rango de fechas.
 
-  python3 scripts/build_days.py --from 2026-10-29 --to 2026-11-04 [--jobs 4] [--publish]
+  python3 scripts/build_days.py --from 2026-10-29 --to 2026-11-04 [--jobs 4] [--publish] [--dry-run]
 
 Qué hace:
   1. Decide cuántas piezas manuales tiene cada día: 5 menos las que publica Metricool solo (content/config.json).
-  2. Asigna piezas de content/pool.json (primero las fechadas para ese día, luego las siguientes, sin repetir libro en el día).
+  2. Asigna piezas de content/pool.json siguiendo content/calendario.json (pesos por libro de cada semana;
+     primero las fechadas para ese día, sin repetir libro en el día). Ver scripts/cal_lib.py.
   3. Diseña cada pieza (reel o carrusel en video 9:16) con engine/render.py.
   4. Escribe dias/AAAA-MM-DD/README.md (orden, horas y copys) y build/AAAA-MM-DD/*.mp4 + .zip.
   5. Con --publish copia videos y zip a la rama `media` (solo ~14 días vigentes) y la sube (scripts/publish_media.sh).
@@ -18,6 +19,8 @@ BUILD = os.path.join(ROOT, "build")
 os.environ.setdefault("ZP_OUT", os.path.join(BUILD, "_render"))
 sys.path.insert(0, os.path.join(ROOT, "engine"))
 import render  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cal_lib import assign, auto_times  # noqa: E402
 
 CFG = json.load(open(os.path.join(ROOT, "content", "config.json"), encoding="utf-8"))
 POOL_F = os.path.join(ROOT, "content", "pool.json")
@@ -30,43 +33,9 @@ def jload(p, d):
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else d
 
 
-def auto_times(date):
-    for r in CFG["auto_metricool"]:
-        if r["from"] <= date <= r["to"]:
-            return r["times"]
-    return []
-
-
 def nice_date(date):
     d = dt.date.fromisoformat(date)
     return f"{DIAS_ES[d.weekday()]} {d.day} {MESES[d.month - 1]}"
-
-
-def assign(date, pool, plan):
-    if date in plan:
-        return plan[date]
-    used = {s["piece"] for day in plan.values() for s in day}
-    auto = auto_times(date)
-    times = [t for t in CFG["manual_times"] if t not in auto][: CFG["daily_total"] - len(auto)]
-    free = [p for p in pool if p["id"] not in used]
-    chosen = [p for p in free if p.get("pref_date") == date]
-    rest = [p for p in free if p not in chosen and (not p.get("pref_date") or p["pref_date"] < date)]
-    for p in rest:
-        if len(chosen) >= len(times):
-            break
-        if p["book"] not in {c["book"] for c in chosen}:
-            chosen.append(p)
-    for p in rest:  # if still short, allow a repeated book
-        if len(chosen) >= len(times):
-            break
-        if p not in chosen:
-            chosen.append(p)
-    if len(chosen) < len(times):
-        print(f"!! {date}: faltan {len(times) - len(chosen)} piezas en content/pool.json", file=sys.stderr)
-    chosen = chosen[: len(times)]
-    # reels first in the morning, carousels mid-day: keep given order but put pref-dated at their slot
-    plan[date] = [{"time": t, "piece": p["id"]} for t, p in zip(times, chosen)]
-    return plan[date]
 
 
 def fname(i, slot, p):
@@ -126,7 +95,7 @@ def make_zip(date, copies):
     zp = os.path.join(folder, f"{date}.zip")
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_STORED) as z:
         for f in sorted(os.listdir(folder)):
-            if f.endswith((".mp4", ".txt")):
+            if f.endswith((".mp4", ".txt")) and not f.startswith("auto_"):
                 z.write(os.path.join(folder, f), f)
     return zp
 
@@ -137,15 +106,22 @@ def main():
     ap.add_argument("--from", dest="a", required=True); ap.add_argument("--to", dest="b", required=True)
     ap.add_argument("--jobs", type=int, default=os.cpu_count() or 2)
     ap.add_argument("--publish", action="store_true")
+    ap.add_argument("--dry-run", action="store_true", help="solo muestra la asignación, no guarda ni renderiza")
     a = ap.parse_args()
     pool = jload(POOL_F, {"pieces": []})["pieces"]; byid = {p["id"]: p for p in pool}
     plan = jload(PLAN_F, {})
     d0, d1 = dt.date.fromisoformat(a.a), dt.date.fromisoformat(a.b)
     dates = [str(d0 + dt.timedelta(days=k)) for k in range((d1 - d0).days + 1)]
-    jobs = []
+    jobs = []; log = []
     for date in dates:
-        for i, s in enumerate(assign(date, pool, plan), 1):
+        for i, s in enumerate(assign(date, pool, plan, log), 1):
             jobs.append((date, i, s, byid[s["piece"]]))
+    for m in log:
+        print("!!", m, file=sys.stderr)
+    if a.dry_run:
+        for date in dates:
+            print(date, " · ".join(f"{s['time']} {byid[s['piece']]['book']}" for s in plan[date]))
+        return
     json.dump(plan, open(PLAN_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with Pool(min(a.jobs, max(1, len(jobs)))) as pl:
         for r in pl.imap_unordered(render_one, jobs):

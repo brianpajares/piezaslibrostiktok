@@ -43,6 +43,14 @@
     220,
     151
    ]
+  },
+  "cien": {
+   "label": "CIENCIA",
+   "color": [
+    255,
+    99,
+    146
+   ]
   }
  },
  "books": {
@@ -58,7 +66,12 @@
    "full_title": "La Ruta Maestra hacia la Certificación PMP: Guía Práctica para Profesionales Exitosos",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0DWPB9MML",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "Guía práctica para profesionales exitosos. El plan que aprueba el PMP a la primera.",
+   "pub_date": "2025-02-10",
+   "extract_drive": "11dR177X6sjQ6JJDftcKdxKCu_0KKa7vm",
+   "extracto_drive": "11dR177X6sjQ6JJDftcKdxKCu_0KKa7vm"
   },
   "pmp-en": {
    "title": "The Master Path to PMP Certification",
@@ -72,7 +85,11 @@
    "full_title": "The Master Path to PMP Certification: A Practical Guide for Successful Professionals",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0DWM13M4P",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "A practical guide for successful professionals.",
+   "pub_date": "2025-02-09",
+   "extracto_drive": "11dR177X6sjQ6JJDftcKdxKCu_0KKa7vm"
   },
   "aws-es": {
    "title": "AWS Solutions Architect Associate",
@@ -87,7 +104,14 @@
    "full_title": "AWS Solutions Architect Associate: Certifícate y Transforma tu Carrera en la Nube",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0DWT8XXXD",
-   "amazon_paperback": "https://www.amazon.com/dp/B0F79WNWYM"
+   "amazon_paperback": "https://www.amazon.com/dp/B0F79WNWYM",
+   "tier": "A",
+   "desc": "Certifícate y transforma tu carrera en la nube.",
+   "pub_date": null,
+   "hardcover": "B0F7LD9ZQM",
+   "amazon_hardcover": "https://www.amazon.com/dp/B0F7LD9ZQM",
+   "extract_drive": "12LvsG5d-kuoMxQcojZYuJeHt_INIOHuf",
+   "extracto_drive": "12LvsG5d-kuoMxQcojZYuJeHt_INIOHuf"
   },
   "aws-en": {
    "title": "AWS Solutions Architect Associate",
@@ -101,7 +125,12 @@
    "full_title": "AWS Solutions Architect Associate: Get Certified and Transform Your Career in the Cloud",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0DWTB2V3R",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "Get certified and transform your career in the cloud.",
+   "pub_date": "2025-02-01",
+   "extract_drive": "18_9imsUzfwtmBLIP9Ol3EgHgizrFX5fM",
+   "extracto_drive": "18_9imsUzfwtmBLIP9Ol3EgHgizrFX5fM"
   },
   "azure": {
    "title": "Domina Azure y Certifícate Rápido",
@@ -115,7 +144,12 @@
    "full_title": "Domina Azure y Certifícate Rápido: La guía total para aprobar el examen AZ-104",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H4HS7VKJ",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "La guía total para aprobar el examen AZ-104 y liderar en la nube de Microsoft.",
+   "pub_date": "2026-06-08",
+   "extract_drive": "1mxf8Qoh2axQhKI24NsqYs3N2Oua1hhQC",
+   "extracto_drive": "1mxf8Qoh2axQhKI24NsqYs3N2Oua1hhQC"
   },
   "gcp": {
    "title": "Google Cloud Engineer",
@@ -129,7 +163,12 @@
    "full_title": "Google Cloud Engineer: Guía completa para aprobar la certificación Associate Cloud Engineer (ACE)",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H4HPWHMG",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "Guía completa para aprobar la certificación Associate Cloud Engineer (ACE).",
+   "pub_date": "2026-06-08",
+   "extract_drive": "1tPJooZdIWrhj2_UyMT5hnBmPuYlbXoPQ",
+   "extracto_drive": "1tPJooZdIWrhj2_UyMT5hnBmPuYlbXoPQ"
   },
   "cfa-es": {
    "title": "CFA: El Camino Certificado al Éxito Financiero Global",
@@ -143,7 +182,12 @@
    "full_title": "CFA: El Camino Certificado Hacia el Éxito Financiero Global",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0DWT17LCJ",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "La guía definitiva para aprobar y triunfar en el examen más prestigioso del mundo.",
+   "pub_date": "2025-02-11",
+   "extract_drive": "1SlJQDr4HEiCUG01tsc3AlGkMZXLudMO4",
+   "extracto_drive": "1SlJQDr4HEiCUG01tsc3AlGkMZXLudMO4"
   },
   "cfa-en": {
    "title": "CFA: The Certified Path to Global Financial Success",
@@ -157,7 +201,11 @@
    "full_title": "CFA: The Certified Path to Global Financial Success",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0DWQM4B7Z",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "The ultimate guide to passing the world's most prestigious exam.",
+   "pub_date": "2025-02-10",
+   "extracto_drive": "1SlJQDr4HEiCUG01tsc3AlGkMZXLudMO4"
   },
   "caio": {
    "title": "Chief AI Officer",
@@ -172,7 +220,12 @@
    "full_title": "Chief AI Officer: El nuevo líder de la empresa inteligente",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0GYZYK1G7",
-   "amazon_paperback": "https://www.amazon.com/dp/B0GZ3BRP2K"
+   "amazon_paperback": "https://www.amazon.com/dp/B0GZ3BRP2K",
+   "tier": "A",
+   "desc": "El nuevo líder de la empresa inteligente. Gobernanza, estrategia y adopción real de IA.",
+   "pub_date": "2026-04-29",
+   "extract_drive": "1xIwfG3k_sp2dxn5iUIHeXjBWW-lttbsE",
+   "extracto_drive": "1xIwfG3k_sp2dxn5iUIHeXjBWW-lttbsE"
   },
   "ingia": {
    "title": "El Ingeniero de IA",
@@ -186,7 +239,12 @@
    "full_title": "El Ingeniero de IA: Construye aplicaciones GenAI de producción con LLMs, RAG y agentes",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H47SQ4SK",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "Construye aplicaciones GenAI de producción con LLMs, RAG y agentes.",
+   "pub_date": "2026-06-05",
+   "extract_drive": "1YSOSyn7TjCSqi2ofdGZoUyAh3YXk5agz",
+   "extracto_drive": "1YSOSyn7TjCSqi2ofdGZoUyAh3YXk5agz"
   },
   "loop": {
    "title": "Loop Engineering",
@@ -200,7 +258,12 @@
    "full_title": "Loop Engineering: Diseña bucles de agentes de IA que trabajan, observan, deciden y mejoran por ti",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H6RBJ8CL",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Disena bucles de agentes de IA que trabajan, observan, deciden y mejoran por ti.",
+   "pub_date": "2026-06-26",
+   "extract_drive": "1eDNwVebTiJhbFUrf_gX3VL-zEls2z4By",
+   "extracto_drive": "1eDNwVebTiJhbFUrf_gX3VL-zEls2z4By"
   },
   "mlops": {
    "title": "El Ingeniero MLOps",
@@ -211,10 +274,15 @@
    "page": "el-ingeniero-mlops",
    "tags": "#MLOps #machinelearning #datascience #IA #ingenieria",
    "id": "L28",
-   "full_title": "El Ingeniero MLOps",
+   "full_title": "El Ingeniero MLOps: Cómo llevar Machine Learning a producción con sistemas confiables, seguros, escalables y rentables",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H482Q8VW",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Cómo llevar Machine Learning a producción con sistemas confiables, seguros, escalables y rentables.",
+   "pub_date": "2026-06-05",
+   "extract_drive": "1bZmwoj03wVBy4h--r7MGYEzTOyLb8mnR",
+   "extracto_drive": "1bZmwoj03wVBy4h--r7MGYEzTOyLb8mnR"
   },
   "arqcloud": {
    "title": "El Manual del Arquitecto Cloud",
@@ -225,10 +293,15 @@
    "page": "el-manual-del-arquitecto-cloud",
    "tags": "#cloud #arquitecturacloud #AWS #Azure #FinOps",
    "id": "L29",
-   "full_title": "El Manual del Arquitecto Cloud",
+   "full_title": "El Manual del Arquitecto Cloud: Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H47SNCWQ",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto.",
+   "pub_date": "2026-06-05",
+   "extract_drive": "1TkCBmXb3MNVnUWa5puIS3Rw0O0cCaQdu",
+   "extracto_drive": "1TkCBmXb3MNVnUWa5puIS3Rw0O0cCaQdu"
   },
   "vibe": {
    "title": "VIBE CODING",
@@ -242,7 +315,12 @@
    "full_title": "VIBE CODING: The Professional System for Building, Shipping, and Scaling Software with AI Agents",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H6RB9BQM",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "The professional system for building, shipping and scaling software with AI agents.",
+   "pub_date": "2026-06-26",
+   "extract_drive": "1BezuZtBSG8YYKk-LBWh-9KQhQS55dwFZ",
+   "extracto_drive": "1BezuZtBSG8YYKk-LBWh-9KQhQS55dwFZ"
   },
   "wealth": {
    "title": "The AI Digital Wealth Factory",
@@ -256,7 +334,12 @@
    "full_title": "The AI Digital Wealth Factory: How to Build, Automate and Monetize Digital Products with Agentic AI",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H1MQ27TL",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "How to build, automate and monetize digital products with agentic AI.",
+   "pub_date": "2026-06-08",
+   "extract_drive": "1qpS1P_-3cPt4cdvxzjbasdTWGONJTEbI",
+   "extracto_drive": "1qpS1P_-3cPt4cdvxzjbasdTWGONJTEbI"
   },
   "growthos": {
    "title": "The AI Growth Operating System",
@@ -271,7 +354,12 @@
    "full_title": "The AI Growth Operating System: How Leaders Build Agentic Workflows, Data Foundations, and New Revenue Engines",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H2KJ15ZX",
-   "amazon_paperback": "https://www.amazon.com/dp/B0H2PWP6HX"
+   "amazon_paperback": "https://www.amazon.com/dp/B0H2PWP6HX",
+   "tier": "A",
+   "desc": "How leaders build agentic workflows, data foundations and new revenue engines.",
+   "pub_date": "2026-05-21",
+   "extract_drive": "1UY69wu7DOZi4zVbw39m5wkNxNaumJi1c",
+   "extracto_drive": "1UY69wu7DOZi4zVbw39m5wkNxNaumJi1c"
   },
   "d2d": {
    "title": "Data to Dollars",
@@ -285,7 +373,12 @@
    "full_title": "Data to Dollars: Cómo convertir datos e inteligencia artificial en decisiones que generan dinero",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H6RB7VXK",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Como convertir datos e inteligencia artificial en decisiones que generan dinero.",
+   "pub_date": "2026-06-26",
+   "extract_drive": "1_gbjDIH29Z6nD387Cw2MKqTcOMGw8IaE",
+   "extracto_drive": "1_gbjDIH29Z6nD387Cw2MKqTcOMGw8IaE"
   },
   "iacrec": {
    "title": "IA para Crecimiento y Ventas Exponenciales",
@@ -296,10 +389,15 @@
    "page": "ia-para-crecimiento-y-ventas-exponenciales",
    "tags": "#ventas #marketingdigital #IA #crecimiento #negocios",
    "id": "L44",
-   "full_title": "IA para Crecimiento y Ventas Exponenciales",
+   "full_title": "IA para Crecimiento y Ventas Exponenciales: Cómo construir sistemas de marketing, ventas y experiencia del cliente con inteligencia artificial para convertir estrategia en ingresos",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H6R4HYQK",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Construye sistemas de marketing, ventas y experiencia del cliente con IA para convertir estrategia en ingresos.",
+   "pub_date": "2026-06-26",
+   "extract_drive": "189BkUwrhKSjHuc0av2qRLsxgIiBzU0R_",
+   "extracto_drive": "189BkUwrhKSjHuc0av2qRLsxgIiBzU0R_"
   },
   "ceo": {
    "title": "CEO Aumentado",
@@ -314,7 +412,12 @@
    "full_title": "CEO Aumentado: Cómo líderes, emprendedores y profesionales pueden convertir la IA en estrategia y ventaja competitiva real",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0GYTJ466Y",
-   "amazon_paperback": "https://www.amazon.com/dp/B0GZ316BHH"
+   "amazon_paperback": "https://www.amazon.com/dp/B0GZ316BHH",
+   "tier": "B",
+   "desc": "Cómo líderes y profesionales convierten la IA en estrategia, productividad y ventaja competitiva.",
+   "pub_date": "2026-04-28",
+   "extract_drive": "1PSCKoP2LkPQ1pPlTrj9beDyLheAXgCgu",
+   "extracto_drive": "1PSCKoP2LkPQ1pPlTrj9beDyLheAXgCgu"
   },
   "mba": {
    "title": "MBA Rediseñado",
@@ -329,7 +432,14 @@
    "full_title": "MBA Rediseñado: Aprende, Lidera y Triunfa con las Estrategias que Funcionan Hoy",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F5QR9FNZ",
-   "amazon_paperback": "https://www.amazon.com/dp/B0F7FG4QZT"
+   "amazon_paperback": "https://www.amazon.com/dp/B0F7FG4QZT",
+   "tier": "B",
+   "desc": "Aprende, lidera y triunfa con las estrategias que funcionan hoy.",
+   "pub_date": "2025-04-21",
+   "hardcover": "B0F7QX5PV1",
+   "amazon_hardcover": "https://www.amazon.com/dp/B0F7QX5PV1",
+   "extract_drive": "1FhlomE_vPJ1AUZbbiirnBK7QxAYy6-si",
+   "extracto_drive": "1FhlomE_vPJ1AUZbbiirnBK7QxAYy6-si"
   },
   "startups": {
    "title": "Liderando Start Ups del Futuro",
@@ -344,7 +454,11 @@
    "full_title": "Liderando Start Ups del Futuro: La guía para ser un emprendedor exitoso",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B08XHDW2P5",
-   "amazon_paperback": "https://www.amazon.com/dp/B08XL7ZG3H"
+   "amazon_paperback": "https://www.amazon.com/dp/B08XL7ZG3H",
+   "tier": "B",
+   "desc": "La guía para ser un emprendedor exitoso, del primer cliente al crecimiento.",
+   "pub_date": "2021-02-25",
+   "extracto_drive": null
   },
   "twin": {
    "title": "The Digital Twin Mine",
@@ -355,10 +469,15 @@
    "page": "the-digital-twin-mine",
    "tags": "#mining #digitaltwin #mining40 #AI #Peru",
    "id": "L25",
-   "full_title": "The Digital Twin Mine",
+   "full_title": "The Digital Twin Mine: How AI, Real-Time Data, and Operational Intelligence Are Redefining Productivity, Safety, and Profitability in Mining",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H381YN82",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "How AI, real-time data and operational intelligence redefine productivity and safety in mining.",
+   "pub_date": "2026-05-28",
+   "extract_drive": "1R5uJ8U9MKvnxOkgFHoobDj4ZOoppPW3x",
+   "extracto_drive": "1R5uJ8U9MKvnxOkgFHoobDj4ZOoppPW3x"
   },
   "cvsafety": {
    "title": "Computer Vision for Mine Safety",
@@ -369,10 +488,15 @@
    "page": "computer-vision-for-mine-safety",
    "tags": "#mining #computervision #safety #AI #miningtechnology",
    "id": "L41",
-   "full_title": "Computer Vision for Mine Safety",
+   "full_title": "Computer Vision for Mine Safety: How Cameras, Foundation Models, and Real-Time AI Are Eliminating the Most Dangerous Moments in Mining",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H63S13SL",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "How cameras, foundation models and real-time AI are eliminating dangerous moments in mining.",
+   "pub_date": "2026-06-19",
+   "extract_drive": "1ToYcClA-1YvQrlIDFwdFr4_Lq2xTboGJ",
+   "extracto_drive": "1ToYcClA-1YvQrlIDFwdFr4_Lq2xTboGJ"
   },
   "space": {
    "title": "Space Mining Engineering",
@@ -383,10 +507,15 @@
    "page": "space-mining-engineering",
    "tags": "#spacemining #space #mining #Moon #asteroids",
    "id": "L38",
-   "full_title": "Space Mining Engineering",
+   "full_title": "Space Mining Engineering: Extracting Lunar, Asteroidal, and Martian Resources",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H4N9YHCQ",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "Extracting lunar, asteroidal and Martian resources: the technical and economic blueprint for off-world mining.",
+   "pub_date": "2026-06-09",
+   "extract_drive": "1GZMq-vtVcmDizlSvqIsdIxjKcqq3zY3L",
+   "extracto_drive": "1GZMq-vtVcmDizlSvqIsdIxjKcqq3zY3L"
   },
   "deepsea": {
    "title": "Deep-Sea Mining 2030",
@@ -397,10 +526,15 @@
    "page": "deep-sea-mining-2030",
    "tags": "#deepseamining #ocean #criticalminerals #mining #energytransition",
    "id": "L39",
-   "full_title": "Deep-Sea Mining 2030",
+   "full_title": "Deep-Sea Mining 2030: The Engineering, Economics, and Ethics of Extracting Minerals from the Ocean Floor",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H4NDH523",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "The engineering, economics and ethics of extracting minerals from the ocean floor.",
+   "pub_date": "2026-06-09",
+   "extract_drive": "19c7GCneKAICw716Hy3n8sdjYnfHKGho4",
+   "extracto_drive": "19c7GCneKAICw716Hy3n8sdjYnfHKGho4"
   },
   "mds": {
    "title": "Maintenance Data Scientist",
@@ -411,10 +545,15 @@
    "page": "maintenance-data-scientist",
    "tags": "#datascience #maintenance #mining #careers #predictivemaintenance",
    "id": "L40",
-   "full_title": "Maintenance Data Scientist",
+   "full_title": "Maintenance Data Scientist: The Career Playbook for the Highest-Paid, Most In-Demand Hybrid Role in Mining and Heavy Industry",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H63XQQRJ",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "The career playbook for the highest-paid hybrid role in mining and heavy industry.",
+   "pub_date": "2026-06-19",
+   "extract_drive": "1V9PigCx5cElR_qIMtxRWdIyC-kW3sEdk",
+   "extracto_drive": "1V9PigCx5cElR_qIMtxRWdIyC-kW3sEdk"
   },
   "genai-en": {
    "title": "Master the Age of Generative AI",
@@ -428,7 +567,12 @@
    "full_title": "Master the Age of Generative Artificial Intelligence: The Ultimate Guide for Data Scientists of the Future",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F5NTJ55Q",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "A",
+   "desc": "The ultimate guide for data scientists of the future.",
+   "pub_date": "2025-04-20",
+   "extract_drive": "1x-g7JZ3x9Y24p6bFVZi6JaUu9Behsc-J",
+   "extracto_drive": "1x-g7JZ3x9Y24p6bFVZi6JaUu9Behsc-J"
   },
   "mba-en": {
    "title": "MBA Redesigned",
@@ -442,7 +586,12 @@
    "full_title": "MBA Redesigned: Learn, Lead, and Succeed with Strategies That Work Today",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F4ZMBB8W",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Learn, lead and succeed with strategies that work today.",
+   "pub_date": "2025-04-21",
+   "extract_drive": "1OiAf1djCDNYig5A25A713oe4FM-sNjdy",
+   "extracto_drive": "1OiAf1djCDNYig5A25A713oe4FM-sNjdy"
   },
   "solarch-en": {
    "title": "Solutions Architecture for Technology Leaders",
@@ -456,7 +605,12 @@
    "full_title": "Solutions Architecture for Technology Leaders: Design, Scale, and Transform",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F5QKYCJV",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Design, scale and transform.",
+   "pub_date": "2025-04-21",
+   "extract_drive": "122En1ksLDrFwcUqDN4NTAbyjwSWfaqiY",
+   "extracto_drive": "122En1ksLDrFwcUqDN4NTAbyjwSWfaqiY"
   },
   "startups-en": {
    "title": "Leading Start Ups of the Future",
@@ -471,7 +625,11 @@
    "full_title": "Leading Start Ups of the Future: The guide to being a successful entrepreneur",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B08XJV1222",
-   "amazon_paperback": "https://www.amazon.com/dp/B08XL7ZFCP"
+   "amazon_paperback": "https://www.amazon.com/dp/B08XL7ZFCP",
+   "tier": "B",
+   "desc": "The guide to being a successful entrepreneur, from first client to growth.",
+   "pub_date": "2021-02-25",
+   "extracto_drive": null
   },
   "solarch-es": {
    "title": "Arquitectura de Soluciones para Líderes Tecnológicos",
@@ -486,7 +644,14 @@
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F5NWGYNY",
    "amazon_paperback": "https://www.amazon.com/dp/B0F6YJ1235",
-   "paper": "B0F6YJ1235"
+   "paper": "B0F6YJ1235",
+   "tier": "B",
+   "desc": "Diseña, escala y transforma. El manual del líder técnico moderno.",
+   "pub_date": "2025-04-20",
+   "hardcover": "B0F7GGJVGP",
+   "amazon_hardcover": "https://www.amazon.com/dp/B0F7GGJVGP",
+   "extract_drive": "193w9vkc_d9ExVt_akZ6FswLww6MvfExv",
+   "extracto_drive": "193w9vkc_d9ExVt_akZ6FswLww6MvfExv"
   },
   "genai-es": {
    "title": "Domina la Era de la Inteligencia Artificial Generativa",
@@ -501,7 +666,14 @@
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F5NV8NY5",
    "amazon_paperback": "https://www.amazon.com/dp/B0F7FRTVQ7",
-   "paper": "B0F7FRTVQ7"
+   "paper": "B0F7FRTVQ7",
+   "tier": "B",
+   "desc": "La guía definitiva para data scientists del futuro. De la curiosidad al dominio.",
+   "pub_date": "2025-04-20",
+   "hardcover": "B0F7QXNR4S",
+   "amazon_hardcover": "https://www.amazon.com/dp/B0F7QXNR4S",
+   "extract_drive": "1dfSBi75GnQTIkSj5SzuggISbRzqaLLX6",
+   "extracto_drive": "1dfSBi75GnQTIkSj5SzuggISbRzqaLLX6"
   },
   "abcmin-es": {
    "title": "El ABC de la Innovación Minera",
@@ -516,7 +688,12 @@
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B08W8G9J9J",
    "amazon_paperback": "https://www.amazon.com/dp/B08W6QDCX3",
-   "paper": "B08W6QDCX3"
+   "paper": "B08W6QDCX3",
+   "tier": "C",
+   "desc": "Los fundamentos de la transformación tecnológica en minería, explicados con claridad.",
+   "pub_date": "2021-02-09",
+   "extract_drive": "1RiVtapZ5z5o3ndWyzGP9OWdEAZnMeItc",
+   "extracto_drive": "1RiVtapZ5z5o3ndWyzGP9OWdEAZnMeItc"
   },
   "tecmin-es": {
    "title": "Tecnología Minera en Acción",
@@ -531,7 +708,14 @@
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F59MNMN2",
    "amazon_paperback": "https://www.amazon.com/dp/B0F7GCBL2Q",
-   "paper": "B0F7GCBL2Q"
+   "paper": "B0F7GCBL2Q",
+   "tier": "C",
+   "desc": "Instalar, automatizar y sostener soluciones con data e inteligencia artificial.",
+   "pub_date": "2025-04-17",
+   "hardcover": "B0F7GHVB7Q",
+   "amazon_hardcover": "https://www.amazon.com/dp/B0F7GHVB7Q",
+   "extract_drive": "1S9Q6Y_vrEdbxAj1S4NknyB7lNynSVHmM",
+   "extracto_drive": "1S9Q6Y_vrEdbxAj1S4NknyB7lNynSVHmM"
   },
   "min40-es": {
    "title": "La Transformación Digital y la Minería 4.0",
@@ -546,7 +730,12 @@
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B08XGDJWF6",
    "amazon_paperback": "https://www.amazon.com/dp/B08XNDNPDT",
-   "paper": "B08XNDNPDT"
+   "paper": "B08XNDNPDT",
+   "tier": "C",
+   "desc": "La guía de todo profesional del futuro para entender la minería conectada.",
+   "pub_date": "2021-02-25",
+   "extract_drive": "1cvLGulpgtKvBIMa6OoVzSjjCga_g3kgw",
+   "extracto_drive": "1cvLGulpgtKvBIMa6OoVzSjjCga_g3kgw"
   },
   "abcmin-en": {
    "title": "ABC of the Mining Innovation",
@@ -561,7 +750,11 @@
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B08XLMDF6S",
    "amazon_paperback": "https://www.amazon.com/dp/B08XGSTPCQ",
-   "paper": "B08XGSTPCQ"
+   "paper": "B08XGSTPCQ",
+   "tier": "C",
+   "desc": "The fundamentals of technological transformation in mining, clearly explained.",
+   "pub_date": "2021-02-25",
+   "extracto_drive": "1RiVtapZ5z5o3ndWyzGP9OWdEAZnMeItc"
   },
   "min40-en": {
    "title": "All About Digital Transformation and the Mining 4.0",
@@ -576,7 +769,11 @@
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B08XLMLDQW",
    "amazon_paperback": "https://www.amazon.com/dp/B08XLLDZ8Y",
-   "paper": "B08XLLDZ8Y"
+   "paper": "B08XLLDZ8Y",
+   "tier": "C",
+   "desc": "The guide every future professional needs to understand connected mining.",
+   "pub_date": "2021-02-25",
+   "extracto_drive": "1cvLGulpgtKvBIMa6OoVzSjjCga_g3kgw"
   },
   "tecmin-en": {
    "title": "Mining Technology in Action",
@@ -590,7 +787,12 @@
    "full_title": "Mining Technology in Action: A Complete Guide to Installing, Automating, and Sustaining Solutions with Data and Artificial Intelligence",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0F3VB8K2N",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "A complete guide to installing, automating and sustaining solutions with data and AI.",
+   "pub_date": "2025-04-19",
+   "extract_drive": "16PkMmz233cJxfbf3bMql0OxsYkXw7WVK",
+   "extracto_drive": "16PkMmz233cJxfbf3bMql0OxsYkXw7WVK"
   },
   "robots": {
    "title": "Designing Robots for Mining",
@@ -601,10 +803,15 @@
    "page": "designing-robots-for-mining",
    "tags": "#mining #robotics #automation #miningtech #engineering",
    "id": "L24",
-   "full_title": "Designing Robots for Mining",
+   "full_title": "Designing Robots for Mining: The Engineering Handbook for Autonomous Drilling, Hauling, Inspection and Underground Robotics",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H3891219",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "The engineering handbook for autonomous drilling, hauling, inspection and underground robotics.",
+   "pub_date": "2026-05-28",
+   "extract_drive": "19Q_fzOHO3NUrgI1ZBGiNZNt_2QljAk3z",
+   "extracto_drive": "19Q_fzOHO3NUrgI1ZBGiNZNt_2QljAk3z"
   },
   "bev": {
    "title": "Battery-Electric Underground Mining",
@@ -615,10 +822,15 @@
    "page": "battery-electric-underground-mining",
    "tags": "#mining #batteryelectric #decarbonization #miningtech #engineering",
    "id": "L26",
-   "full_title": "Battery-Electric Underground Mining",
+   "full_title": "Battery-Electric Underground Mining: Engineering the Diesel-Free Mine",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H3CDGH5F",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "Engineering the diesel-free mine: powertrains, charging infrastructure and the new economics.",
+   "pub_date": "2026-05-29",
+   "extract_drive": "1pvM_QI_diWqbm4gG28bomd-1dOIO6EiA",
+   "extracto_drive": "1pvM_QI_diWqbm4gG28bomd-1dOIO6EiA"
   },
   "openpit": {
    "title": "Open-Pit IoT Revolution",
@@ -629,10 +841,15 @@
    "page": "open-pit-iot-revolution",
    "tags": "#mining #IoT #drones #5G #edgeAI",
    "id": "L27",
-   "full_title": "Open-Pit IoT Revolution",
+   "full_title": "Open-Pit IoT Revolution: How Satellites, Drones, 5G and Edge AI Are Rewiring the World's Largest Open-Pit Mines",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H3CS4K38",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "How satellites, drones, 5G and edge AI are rewiring the world's largest open-pit mines.",
+   "pub_date": "2026-05-29",
+   "extract_drive": "1QkYHtA9hFnoFITltA69dLPtFZK9rHqp5",
+   "extracto_drive": "1QkYHtA9hFnoFITltA69dLPtFZK9rHqp5"
   },
   "iamin": {
    "title": "Arquitecturas de IA para Minería",
@@ -643,10 +860,15 @@
    "page": "arquitecturas-de-ia-para-mineria",
    "tags": "#mineria #IA #mineria40 #Peru #datos",
    "id": "L31",
-   "full_title": "Arquitecturas de IA para Minería",
+   "full_title": "Arquitecturas de IA para Minería: De datos de flota a operaciones mineras más seguras, inteligentes, productivas y sostenibles",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H486RBQS",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "De datos de flota a operaciones mineras más seguras, inteligentes, productivas y sostenibles.",
+   "pub_date": "2026-06-05",
+   "extract_drive": "13-DRgEZCMs__5OrUPElOujpUoRviZDjZ",
+   "extracto_drive": "13-DRgEZCMs__5OrUPElOujpUoRviZDjZ"
   },
   "autonomous": {
    "title": "From Control Room to Autonomous Mine",
@@ -657,10 +879,15 @@
    "page": "from-control-room-to-autonomous-mine",
    "tags": "#mining #autonomousmining #remoteoperations #miningtech #AI",
    "id": "L32",
-   "full_title": "From Control Room to Autonomous Mine",
+   "full_title": "From Control Room to Autonomous Mine: Building the Integrated Remote Operations Center That Runs Mines Without People",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0GXSXT8BN",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "Building the Integrated Remote Operations Center that runs mines without people.",
+   "pub_date": "2026-06-08",
+   "extract_drive": "1QCfzTNcaFUVbQXLcuO9kVtety2zr2muw",
+   "extracto_drive": "1QCfzTNcaFUVbQXLcuO9kVtety2zr2muw"
   },
   "ugconnected": {
    "title": "The Underground Connected Mine",
@@ -671,10 +898,15 @@
    "page": "the-underground-connected-mine",
    "tags": "#mining #IoT #private5G #undergroundmining #miningtech",
    "id": "L33",
-   "full_title": "The Underground Connected Mine",
+   "full_title": "The Underground Connected Mine: Architecting IoT, Private 5G Networks, and Real-Time Intelligence for the Deepest Mines on Earth",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0GX377FKH",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "Architecting IoT, private 5G networks, and real-time intelligence for the deepest mines on Earth.",
+   "pub_date": "2026-06-08",
+   "extract_drive": "1lJgKp7WfiXTWTYFzXlXvYCnTLYyPlxEZ",
+   "extracto_drive": "1lJgKp7WfiXTWTYFzXlXvYCnTLYyPlxEZ"
   },
   "cio-min": {
    "title": "Centro Integrado de Operaciones para Minería",
@@ -685,10 +917,15 @@
    "page": "centro-integrado-de-operaciones-para-mineria",
    "tags": "#mineria #centrodeoperaciones #mineria40 #Peru #tecnologia",
    "id": "L34",
-   "full_title": "Centro Integrado de Operaciones para Minería",
+   "full_title": "Centro Integrado de Operaciones para Minería: La Revolución Silenciosa que Está Redefiniendo la Minería Global",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H2SY42BP",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "La revolución silenciosa que está redefiniendo la minería global.",
+   "pub_date": "2026-06-08",
+   "extract_drive": "1TUGT4imSox4S4-2txqm6cbdaUmPvpe1O",
+   "extracto_drive": "1TUGT4imSox4S4-2txqm6cbdaUmPvpe1O"
   },
   "awsblue": {
    "title": "AWS Cloud Architect Blueprint",
@@ -699,10 +936,15 @@
    "page": "aws-cloud-architect-blueprint",
    "tags": "#AWS #cloud #arquitecturacloud #AWSCertified #nube",
    "id": "L43",
-   "full_title": "AWS Cloud Architect Blueprint",
+   "full_title": "AWS Cloud Architect Blueprint: Diseña arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H6RBYZQY",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "Disena arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services.",
+   "pub_date": "2026-06-26",
+   "extract_drive": "17C27oUnmtAudP8ICAUNCRt_gv7fXQ3Iu",
+   "extracto_drive": "17C27oUnmtAudP8ICAUNCRt_gv7fXQ3Iu"
   },
   "aiexplore": {
    "title": "AI Mineral Exploration",
@@ -713,10 +955,15 @@
    "page": "ai-mineral-exploration",
    "tags": "#mining #mineralexploration #AI #geology #miningtech",
    "id": "L47",
-   "full_title": "AI Mineral Exploration",
+   "full_title": "AI Mineral Exploration: How Artificial Intelligence Is Finding the Critical Minerals That Will Power the Next Century",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H72W5BBY",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "How artificial intelligence is finding the critical minerals that will power the next century.",
+   "pub_date": "2026-06-30",
+   "extract_drive": "1v_uVWvMLyuFuJgPCg9lSPRhgprvSEkHe",
+   "extracto_drive": "1v_uVWvMLyuFuJgPCg9lSPRhgprvSEkHe"
   },
   "arqera": {
    "title": "Arquitectura de Soluciones en la Era Cloud",
@@ -727,10 +974,15 @@
    "page": "arquitectura-de-soluciones-en-la-era-cloud",
    "tags": "#arquitecturadesoluciones #cloud #nube #tecnologia #arquitectura",
    "id": "L48",
-   "full_title": "Arquitectura de Soluciones en la Era Cloud",
+   "full_title": "Arquitectura de Soluciones en la Era Cloud: De requisitos claros a sistemas escalables, seguros y listos para negocio",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H7636BT1",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "B",
+   "desc": "De requisitos claros a sistemas escalables, seguros y listos para negocio.",
+   "pub_date": "2026-07-01",
+   "extract_drive": "1l6-e7uSdVpirxBc7oaFc7JLqJxiTTzrW",
+   "extracto_drive": "1l6-e7uSdVpirxBc7oaFc7JLqJxiTTzrW"
   },
   "genaimin": {
    "title": "Generative AI for Mining",
@@ -741,10 +993,199 @@
    "page": "generative-ai-for-mining",
    "tags": "#mining #generativeAI #AI #mining40 #miningtech",
    "id": "L49",
-   "full_title": "Generative AI for Mining",
+   "full_title": "Generative AI for Mining: How LLMs, Vision Models, and Agentic AI Are Rewriting the Rules of Mineral Extraction",
    "author": "Brian Pajares",
    "amazon_kindle": "https://www.amazon.com/dp/B0H7672M87",
-   "amazon_paperback": null
+   "amazon_paperback": null,
+   "tier": "C",
+   "desc": "How LLMs, vision models and agentic AI are rewriting the rules of mineral extraction.",
+   "pub_date": "2026-07-01",
+   "extract_drive": "1rXltylfzIYvBoDtVZ6Um2NXpBBaAIoz6",
+   "extracto_drive": "1rXltylfzIYvBoDtVZ6Um2NXpBBaAIoz6"
+  },
+  "aif": {
+   "title": "AI and Generative AI on AWS",
+   "sub": "Practical guide to the AIF-C01 exam",
+   "lang": "en",
+   "cat": "cert",
+   "kindle": "B0HNXYMD7N",
+   "page": "ai-and-generative-ai-on-aws",
+   "tags": "#AWS #AIPractitioner #AIFC01 #AWSCertified #GenerativeAI",
+   "tier": "A",
+   "full_title": "AI and Generative AI on AWS: A Practical Guide to the AWS Certified AI Practitioner (AIF-C01) Exam",
+   "author": "Brian Pajares",
+   "desc": "Guía de fundamentos de IA en AWS y preparación para la certificación AIF-C01.",
+   "pub_date": "2026-10-22",
+   "amazon_kindle": "https://www.amazon.com/dp/B0HNXYMD7N",
+   "amazon_paperback": null,
+   "extract_drive": "1EqhlKXeghV6A97qM2ZGT8MVROJS9H6FP",
+   "extracto_drive": "1EqhlKXeghV6A97qM2ZGT8MVROJS9H6FP"
+  },
+  "cosmic": {
+   "title": "Cosmic Frequencies",
+   "sub": "Lo que la ciencia dice y lo que no",
+   "lang": "es",
+   "cat": "cien",
+   "kindle": null,
+   "page": "cosmic-frequencies",
+   "tags": "#frecuencias #ciencia #fisica #espiritualidad #divulgacion",
+   "tier": "B",
+   "paper": "B0HNYKRPL4",
+   "full_title": "Cosmic Frequencies: De la física de las ondas a la espiritualidad: lo que la ciencia dice y lo que no",
+   "author": "Brian Pajares",
+   "desc": "Divulgación sobre ondas y frecuencias con un análisis de afirmaciones científicas y culturales.",
+   "pub_date": "2026-10-22",
+   "amazon_kindle": null,
+   "amazon_paperback": "https://www.amazon.com/dp/B0HNYKRPL4",
+   "extract_drive": "1F1W9LLyWUpLQrxcVK8jz56oRGSTeMhxI",
+   "extracto_drive": "1F1W9LLyWUpLQrxcVK8jz56oRGSTeMhxI"
+  },
+  "quantum": {
+   "title": "Quantum AI",
+   "sub": "Evidencia, socios e inversiones sin humo",
+   "lang": "es",
+   "cat": "ia",
+   "kindle": null,
+   "page": "quantum-ai",
+   "tags": "#IAcuantica #computacioncuantica #inteligenciaartificial #quantum #tecnologia",
+   "tier": "B",
+   "paper": "B0HNYYGRMG",
+   "full_title": "Quantum AI: Dos caminos entre inteligencia artificial y computación cuántica: cómo evaluar evidencia, socios e inversiones sin confundir promesas con resultados",
+   "author": "Brian Pajares",
+   "desc": "Evalúa evidencia técnica, casos de uso y riesgos en la convergencia de IA y computación cuántica.",
+   "pub_date": "2026-10-22",
+   "amazon_kindle": null,
+   "amazon_paperback": "https://www.amazon.com/dp/B0HNYYGRMG",
+   "extract_drive": "1TPcTcRFNBUBFkZbDsvPpJBT04PB_qk1H",
+   "extracto_drive": "1TPcTcRFNBUBFkZbDsvPpJBT04PB_qk1H"
+  },
+  "awssec": {
+   "title": "Security Decisions on AWS",
+   "sub": "Cloud security decisions for SCS-C03",
+   "lang": "en",
+   "cat": "cert",
+   "kindle": "B0HNXRDLRZ",
+   "page": "security-decisions-on-aws",
+   "tags": "#AWS #AWSSecurity #SCSC03 #cloudsecurity #AWSCertified",
+   "tier": "A",
+   "full_title": "Security Decisions on AWS: A Decision-Oriented Guide to Cloud Security and the SCS-C03 Exam",
+   "author": "Brian Pajares",
+   "desc": "Decisiones de seguridad en la nube y preparación para el examen SCS-C03.",
+   "pub_date": "2026-10-22",
+   "amazon_kindle": "https://www.amazon.com/dp/B0HNXRDLRZ",
+   "amazon_paperback": null,
+   "extract_drive": "1ogbrb_rtaQYW8c3--QqUjVilXw_JVTNs",
+   "extracto_drive": "1ogbrb_rtaQYW8c3--QqUjVilXw_JVTNs"
+  },
+  "awsmla": {
+   "title": "AWS Certified Machine Learning Engineer – Associate MLA-C02",
+   "sub": "Build, deploy and secure ML on AWS",
+   "lang": "en",
+   "cat": "cert",
+   "kindle": "B0HN4PR6LR",
+   "page": "aws-certified-machine-learning-engineer-associate-mla-c02",
+   "tags": "#AWS #MachineLearning #MLAC02 #AWSCertified #MLOps",
+   "tier": "A",
+   "full_title": "AWS Certified Machine Learning Engineer – Associate MLA-C02: The Practical Study Guide to Build, Deploy, Operate, and Secure ML and Generative AI on AWS",
+   "author": "Brian Pajares",
+   "desc": "Preparación para MLA-C02 y ciclo de vida de soluciones ML en AWS.",
+   "pub_date": "2026-10-15",
+   "amazon_kindle": "https://www.amazon.com/dp/B0HN4PR6LR",
+   "amazon_paperback": null,
+   "extract_drive": "1VNnpwA_YLMXskTxm-jEJzoCHj4JJczbh",
+   "extracto_drive": "1VNnpwA_YLMXskTxm-jEJzoCHj4JJczbh"
+  },
+  "cybercc": {
+   "title": "Cybersecurity Foundations That Connect",
+   "sub": "Reasoning-first study system for ISC2 CC",
+   "lang": "en",
+   "cat": "cert",
+   "kindle": "B0HN5QPKJ1",
+   "page": "cybersecurity-foundations-that-connect",
+   "tags": "#cybersecurity #ISC2 #CertifiedInCybersecurity #infosec #careerchange",
+   "tier": "A",
+   "full_title": "Cybersecurity Foundations That Connect: A Beginner’s Reasoning-First Study System for the Certified in Cybersecurity Exam and Early Career Skills",
+   "author": "Brian Pajares",
+   "desc": "Fundamentos de ciberseguridad y preparación para la certificación inicial de ISC2.",
+   "pub_date": "2026-10-15",
+   "amazon_kindle": "https://www.amazon.com/dp/B0HN5QPKJ1",
+   "amazon_paperback": null,
+   "extract_drive": "1JtQ9aBCo66zhrgpk2YPthiH5GkjDwab-",
+   "extracto_drive": "1JtQ9aBCo66zhrgpk2YPthiH5GkjDwab-"
+  },
+  "physai": {
+   "title": "Physical AI / IA Física",
+   "sub": "Robots, modelos del mundo e IA corporizada",
+   "lang": "es",
+   "cat": "ia",
+   "kindle": null,
+   "page": "physical-ai-ia-fisica",
+   "tags": "#IAfisica #robotica #PhysicalAI #inteligenciaartificial #robots",
+   "tier": "B",
+   "paper": "B0HN61TVDJ",
+   "full_title": "Physical AI / IA Física: Robots, modelos del mundo e inteligencia corporizada: cómo la IA empieza a actuar en el mundo real",
+   "author": "Brian Pajares",
+   "desc": "Introducción a robots, modelos del mundo e inteligencia corporizada.",
+   "pub_date": "2026-10-15",
+   "amazon_kindle": null,
+   "amazon_paperback": "https://www.amazon.com/dp/B0HN61TVDJ",
+   "extract_drive": "1bs1WM3geZk6Spjm0_HKvPZ36m3i6flTL",
+   "extracto_drive": "1bs1WM3geZk6Spjm0_HKvPZ36m3i6flTL"
+  },
+  "critmin": {
+   "title": "The Critical Minerals Race",
+   "sub": "Copper, lithium and rare earths powering AI",
+   "lang": "en",
+   "cat": "min",
+   "kindle": null,
+   "page": "the-critical-minerals-race",
+   "tags": "#criticalminerals #copper #lithium #rareearths #mining",
+   "tier": "B",
+   "paper": "B0HN6LDRGS",
+   "full_title": "The Critical Minerals Race: The New Global Competition for Copper, Lithium, Rare Earths and the Materials Powering AI",
+   "author": "Brian Pajares",
+   "desc": "Panorama de las cadenas de suministro y la competencia por minerales críticos.",
+   "pub_date": "2026-10-15",
+   "amazon_kindle": null,
+   "amazon_paperback": "https://www.amazon.com/dp/B0HN6LDRGS",
+   "extract_drive": "15LU8m-IySDPwv--ASImuWGdW3ycVzups",
+   "extracto_drive": "15LU8m-IySDPwv--ASImuWGdW3ycVzups"
+  },
+  "aipm": {
+   "title": "AI for Project Managers",
+   "sub": "Copilots, agents and forecasting for PMs",
+   "lang": "en",
+   "cat": "ia",
+   "kindle": "B0HM1ZQGHP",
+   "page": "ai-for-project-managers",
+   "tags": "#projectmanagement #AI #PMP #PMI #AIforPM",
+   "tier": "A",
+   "full_title": "AI for Project Managers: Deliver Projects Faster with Copilots, Agents, Forecasting and Decision Intelligence",
+   "author": "Brian Pajares",
+   "desc": "Guía de IA para planificación, pronóstico y toma de decisiones en proyectos.",
+   "pub_date": "2026-10-05",
+   "amazon_kindle": "https://www.amazon.com/dp/B0HM1ZQGHP",
+   "amazon_paperback": null,
+   "extract_drive": "1_X62KvuJskU3VWGqK2KV4sL-OAaE_QCH",
+   "extracto_drive": "1_X62KvuJskU3VWGqK2KV4sL-OAaE_QCH"
+  },
+  "awsaip": {
+   "title": "AWS Generative AI Developer Professional",
+   "sub": "AIP-C01: Bedrock, RAG, agents and evaluation",
+   "lang": "en",
+   "cat": "cert",
+   "kindle": "B0HL9MNMBR",
+   "page": "aws-generative-ai-developer-professional",
+   "tags": "#AWS #GenerativeAI #AmazonBedrock #AWSCertified #AIPC01",
+   "tier": "A",
+   "full_title": "AWS Generative AI Developer Professional: AIP-C01 Study Guide for Production-Ready GenAI, Amazon Bedrock, RAG, Agents, Security, and Evaluation",
+   "author": "Brian Pajares",
+   "desc": "Guía de preparación AIP-C01 y diseño de aplicaciones de IA generativa en AWS.",
+   "pub_date": "2026-10-05",
+   "amazon_kindle": "https://www.amazon.com/dp/B0HL9MNMBR",
+   "amazon_paperback": null,
+   "extract_drive": "1ZUitJniTxXdg6IYFIkKl2HTs8hTREa7i",
+   "extracto_drive": "1ZUitJniTxXdg6IYFIkKl2HTs8hTREa7i"
   }
  }
 }

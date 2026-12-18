@@ -1,0 +1,1006 @@
+{
+ "books": [
+  {
+   "title": "AI and Generative AI on AWS",
+   "subtitle": "A Practical Guide to the AWS Certified AI Practitioner (AIF-C01) Exam",
+   "date": "2026-10-22",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0HNXYMD7N",
+   "desc": "Guía de fundamentos de IA en AWS y preparación para la certificación AIF-C01."
+  },
+  {
+   "title": "Cosmic Frequencies",
+   "subtitle": "De la física de las ondas a la espiritualidad: lo que la ciencia dice y lo que no",
+   "date": "2026-10-22",
+   "format": "Tapa blanda",
+   "lang": "es",
+   "asin": "B0HNYKRPL4",
+   "desc": "Divulgación sobre ondas y frecuencias con un análisis de afirmaciones científicas y culturales."
+  },
+  {
+   "title": "Quantum AI",
+   "subtitle": "Dos caminos entre inteligencia artificial y computación cuántica: cómo evaluar evidencia, socios e inversiones sin confundir promesas con resultados",
+   "date": "2026-10-22",
+   "format": "Tapa blanda",
+   "lang": "es",
+   "asin": "B0HNYYGRMG",
+   "desc": "Evalúa evidencia técnica, casos de uso y riesgos en la convergencia de IA y computación cuántica."
+  },
+  {
+   "title": "Security Decisions on AWS",
+   "subtitle": "A Decision-Oriented Guide to Cloud Security and the SCS-C03 Exam",
+   "date": "2026-10-22",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0HNXRDLRZ",
+   "desc": "Decisiones de seguridad en la nube y preparación para el examen SCS-C03."
+  },
+  {
+   "title": "AWS Certified Machine Learning Engineer – Associate MLA-C02",
+   "subtitle": "The Practical Study Guide to Build, Deploy, Operate, and Secure ML and Generative AI on AWS",
+   "date": "2026-10-15",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0HN4PR6LR",
+   "desc": "Preparación para MLA-C02 y ciclo de vida de soluciones ML en AWS."
+  },
+  {
+   "title": "Cybersecurity Foundations That Connect",
+   "subtitle": "A Beginner’s Reasoning-First Study System for the Certified in Cybersecurity Exam and Early Career Skills",
+   "date": "2026-10-15",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0HN5QPKJ1",
+   "desc": "Fundamentos de ciberseguridad y preparación para la certificación inicial de ISC2."
+  },
+  {
+   "title": "Physical AI / IA Física",
+   "subtitle": "Robots, modelos del mundo e inteligencia corporizada: cómo la IA empieza a actuar en el mundo real",
+   "date": "2026-10-15",
+   "format": "Tapa blanda",
+   "lang": "es",
+   "asin": "B0HN61TVDJ",
+   "desc": "Introducción a robots, modelos del mundo e inteligencia corporizada."
+  },
+  {
+   "title": "The Critical Minerals Race",
+   "subtitle": "The New Global Competition for Copper, Lithium, Rare Earths and the Materials Powering AI",
+   "date": "2026-10-15",
+   "format": "Tapa blanda",
+   "lang": "en",
+   "asin": "B0HN6LDRGS",
+   "desc": "Panorama de las cadenas de suministro y la competencia por minerales críticos."
+  },
+  {
+   "title": "AI for Project Managers",
+   "subtitle": "Deliver Projects Faster with Copilots, Agents, Forecasting and Decision Intelligence",
+   "date": "2026-10-05",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0HM1ZQGHP",
+   "desc": "Guía de IA para planificación, pronóstico y toma de decisiones en proyectos."
+  },
+  {
+   "title": "AWS Generative AI Developer Professional",
+   "subtitle": "AIP-C01 Study Guide for Production-Ready GenAI, Amazon Bedrock, RAG, Agents, Security, and Evaluation",
+   "date": "2026-10-05",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0HL9MNMBR",
+   "desc": "Guía de preparación AIP-C01 y diseño de aplicaciones de IA generativa en AWS."
+  },
+  {
+   "title": "Arquitectura de Soluciones en la Era Cloud",
+   "subtitle": "De requisitos claros a sistemas escalables, seguros y listos para negocio",
+   "date": "2026-07-01",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H7636BT1",
+   "desc": "De requisitos claros a sistemas escalables, seguros y listos para negocio."
+  },
+  {
+   "title": "Generative AI for Mining",
+   "subtitle": "How LLMs, Vision Models, and Agentic AI Are Rewriting the Rules of Mineral Extraction",
+   "date": "2026-07-01",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H7672M87",
+   "desc": "How LLMs, vision models and agentic AI are rewriting the rules of mineral extraction."
+  },
+  {
+   "title": "AI Mineral Exploration",
+   "subtitle": "How Artificial Intelligence Is Finding the Critical Minerals That Will Power the Next Century",
+   "date": "2026-06-30",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H72W5BBY",
+   "desc": "How artificial intelligence is finding the critical minerals that will power the next century."
+  },
+  {
+   "title": "AWS Cloud Architect Blueprint",
+   "subtitle": "Diseña arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services",
+   "date": "2026-06-26",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H6RBYZQY",
+   "desc": "Disena arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services."
+  },
+  {
+   "title": "Data to Dollars",
+   "subtitle": "Cómo convertir datos e inteligencia artificial en decisiones que generan dinero",
+   "date": "2026-06-26",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H6RB7VXK",
+   "desc": "Como convertir datos e inteligencia artificial en decisiones que generan dinero."
+  },
+  {
+   "title": "IA para Crecimiento y Ventas Exponenciales",
+   "subtitle": "Cómo construir sistemas de marketing, ventas y experiencia del cliente con inteligencia artificial para convertir estrategia en ingresos",
+   "date": "2026-06-26",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H6R4HYQK",
+   "desc": "Construye sistemas de marketing, ventas y experiencia del cliente con IA para convertir estrategia en ingresos."
+  },
+  {
+   "title": "Loop Engineering",
+   "subtitle": "Diseña bucles de agentes de IA que trabajan, observan, deciden y mejoran por ti",
+   "date": "2026-06-26",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H6RBJ8CL",
+   "desc": "Disena bucles de agentes de IA que trabajan, observan, deciden y mejoran por ti."
+  },
+  {
+   "title": "VIBE CODING",
+   "subtitle": "The Professional System for Building, Shipping, and Scaling Software with AI Agents",
+   "date": "2026-06-26",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H6RB9BQM",
+   "desc": "The professional system for building, shipping and scaling software with AI agents."
+  },
+  {
+   "title": "Computer Vision for Mine Safety",
+   "subtitle": "How Cameras, Foundation Models, and Real-Time AI Are Eliminating the Most Dangerous Moments in Mining",
+   "date": "2026-06-19",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H63S13SL",
+   "desc": "How cameras, foundation models and real-time AI are eliminating dangerous moments in mining."
+  },
+  {
+   "title": "Maintenance Data Scientist",
+   "subtitle": "The Career Playbook for the Highest-Paid, Most In-Demand Hybrid Role in Mining and Heavy Industry",
+   "date": "2026-06-19",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H63XQQRJ",
+   "desc": "The career playbook for the highest-paid hybrid role in mining and heavy industry."
+  },
+  {
+   "title": "Deep-Sea Mining 2030",
+   "subtitle": "The Engineering, Economics, and Ethics of Extracting Minerals from the Ocean Floor",
+   "date": "2026-06-09",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H4NDH523",
+   "desc": "The engineering, economics and ethics of extracting minerals from the ocean floor."
+  },
+  {
+   "title": "Space Mining Engineering",
+   "subtitle": "Extracting Lunar, Asteroidal, and Martian Resources",
+   "date": "2026-06-09",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H4N9YHCQ",
+   "desc": "Extracting lunar, asteroidal and Martian resources: the technical and economic blueprint for off-world mining."
+  },
+  {
+   "title": "Centro Integrado de Operaciones para Minería",
+   "subtitle": "La Revolución Silenciosa que Está Redefiniendo la Minería Global",
+   "date": "2026-06-08",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H2SY42BP",
+   "desc": "La revolución silenciosa que está redefiniendo la minería global."
+  },
+  {
+   "title": "Domina Azure y Certifícate Rápido",
+   "subtitle": "La guía total para aprobar el examen AZ-104 y liderar en la nube de Microsoft",
+   "date": "2026-06-08",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H4HS7VKJ",
+   "desc": "La guía total para aprobar el examen AZ-104 y liderar en la nube de Microsoft."
+  },
+  {
+   "title": "From Control Room to Autonomous Mine",
+   "subtitle": "Building the Integrated Remote Operations Center That Runs Mines Without People",
+   "date": "2026-06-08",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0GXSXT8BN",
+   "desc": "Building the Integrated Remote Operations Center that runs mines without people."
+  },
+  {
+   "title": "Google Cloud Engineer",
+   "subtitle": "Guía completa para aprobar la certificación Associate Cloud Engineer (ACE)",
+   "date": "2026-06-08",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H4HPWHMG",
+   "desc": "Guía completa para aprobar la certificación Associate Cloud Engineer (ACE)."
+  },
+  {
+   "title": "The AI Digital Wealth Factory",
+   "subtitle": "How to Build, Automate and Monetize Digital Products with Agentic AI",
+   "date": "2026-06-08",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H1MQ27TL",
+   "desc": "How to build, automate and monetize digital products with agentic AI."
+  },
+  {
+   "title": "The Underground Connected Mine",
+   "subtitle": "Architecting IoT, Private 5G Networks, and Real-Time Intelligence for the Deepest Mines on Earth",
+   "date": "2026-06-08",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0GX377FKH",
+   "desc": "Architecting IoT, private 5G networks, and real-time intelligence for the deepest mines on Earth."
+  },
+  {
+   "title": "Arquitecturas de IA para Minería",
+   "subtitle": "De datos de flota a operaciones mineras más seguras, inteligentes, productivas y sostenibles",
+   "date": "2026-06-05",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H486RBQS",
+   "desc": "De datos de flota a operaciones mineras más seguras, inteligentes, productivas y sostenibles."
+  },
+  {
+   "title": "El Ingeniero de IA",
+   "subtitle": "Construye aplicaciones GenAI de producción con LLMs, RAG y agentes",
+   "date": "2026-06-05",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H47SQ4SK",
+   "desc": "Construye aplicaciones GenAI de producción con LLMs, RAG y agentes."
+  },
+  {
+   "title": "El Ingeniero MLOps",
+   "subtitle": "Cómo llevar Machine Learning a producción con sistemas confiables, seguros, escalables y rentables",
+   "date": "2026-06-05",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H482Q8VW",
+   "desc": "Cómo llevar Machine Learning a producción con sistemas confiables, seguros, escalables y rentables."
+  },
+  {
+   "title": "El Manual del Arquitecto Cloud",
+   "subtitle": "Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto",
+   "date": "2026-06-05",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0H47SNCWQ",
+   "desc": "Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto."
+  },
+  {
+   "title": "Battery-Electric Underground Mining",
+   "subtitle": "Engineering the Diesel-Free Mine",
+   "date": "2026-05-29",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H3CDGH5F",
+   "desc": "Engineering the diesel-free mine: powertrains, charging infrastructure and the new economics."
+  },
+  {
+   "title": "Open-Pit IoT Revolution",
+   "subtitle": "How Satellites, Drones, 5G and Edge AI Are Rewiring the World's Largest Open-Pit Mines",
+   "date": "2026-05-29",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H3CS4K38",
+   "desc": "How satellites, drones, 5G and edge AI are rewiring the world's largest open-pit mines."
+  },
+  {
+   "title": "Designing Robots for Mining",
+   "subtitle": "The Engineering Handbook for Autonomous Drilling, Hauling, Inspection and Underground Robotics",
+   "date": "2026-05-28",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H3891219",
+   "desc": "The engineering handbook for autonomous drilling, hauling, inspection and underground robotics."
+  },
+  {
+   "title": "The Digital Twin Mine",
+   "subtitle": "How AI, Real-Time Data, and Operational Intelligence Are Redefining Productivity, Safety, and Profitability in Mining",
+   "date": "2026-05-28",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H381YN82",
+   "desc": "How AI, real-time data and operational intelligence redefine productivity and safety in mining."
+  },
+  {
+   "title": "The AI Growth Operating System",
+   "subtitle": "How Leaders Build Agentic Workflows, Data Foundations, and New Revenue Engines in the Age of Artificial Intelligence",
+   "date": "2026-05-21",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0H2KJ15ZX",
+   "desc": "How leaders build agentic workflows, data foundations and new revenue engines."
+  },
+  {
+   "title": "Chief AI Officer",
+   "subtitle": "El Nuevo Líder de la Empresa Inteligente",
+   "date": "2026-04-29",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0GYZYK1G7",
+   "desc": "El nuevo líder de la empresa inteligente. Gobernanza, estrategia y adopción real de IA."
+  },
+  {
+   "title": "CEO Aumentado",
+   "subtitle": "Cómo líderes, emprendedores y profesionales pueden convertir la inteligencia artificial en estrategia, productividad, innovación y ventaja competitiva real",
+   "date": "2026-04-28",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0GYTJ466Y",
+   "desc": "Cómo líderes y profesionales convierten la IA en estrategia, productividad y ventaja competitiva."
+  },
+  {
+   "title": "MBA Redesigned",
+   "subtitle": "Learn, Lead, and Succeed with Strategies That Work Today",
+   "date": "2025-04-21",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0F4ZMBB8W",
+   "desc": "Learn, lead and succeed with strategies that work today."
+  },
+  {
+   "title": "MBA Rediseñado",
+   "subtitle": "Aprende, Lidera y Triunfa con las Estrategias que Funcionan Hoy",
+   "date": "2025-04-21",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0F5QR9FNZ",
+   "desc": "Aprende, lidera y triunfa con las estrategias que funcionan hoy."
+  },
+  {
+   "title": "Solutions Architecture for Technology Leaders",
+   "subtitle": "Design, Scale, and Transform",
+   "date": "2025-04-21",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0F5QKYCJV",
+   "desc": "Design, scale and transform."
+  },
+  {
+   "title": "Arquitectura de Soluciones para Líderes Tecnológicos",
+   "subtitle": "Diseña, Escala y Transforma",
+   "date": "2025-04-20",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0F5NWGYNY",
+   "desc": "Diseña, escala y transforma. El manual del líder técnico moderno."
+  },
+  {
+   "title": "Domina la Era de la Inteligencia Artificial Generativa",
+   "subtitle": "La Guía Definitiva para Data Scientists del Futuro",
+   "date": "2025-04-20",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0F5NV8NY5",
+   "desc": "La guía definitiva para data scientists del futuro. De la curiosidad al dominio."
+  },
+  {
+   "title": "Master the Age of Generative Artificial Intelligence",
+   "subtitle": "The Ultimate Guide for Data Scientists of the Future",
+   "date": "2025-04-20",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0F5NTJ55Q",
+   "desc": "The ultimate guide for data scientists of the future."
+  },
+  {
+   "title": "Mining Technology in Action",
+   "subtitle": "A Complete Guide to Installing, Automating, and Sustaining Solutions with Data and Artificial Intelligence",
+   "date": "2025-04-19",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0F3VB8K2N",
+   "desc": "A complete guide to installing, automating and sustaining solutions with data and AI."
+  },
+  {
+   "title": "Tecnología Minera en Acción",
+   "subtitle": "Guía Completa para Instalar, Automatizar y Sostener Soluciones con Data e Inteligencia Artificial",
+   "date": "2025-04-17",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0F59MNMN2",
+   "desc": "Instalar, automatizar y sostener soluciones con data e inteligencia artificial."
+  },
+  {
+   "title": "AWS Solutions Architect Associate",
+   "subtitle": "Get Certified and Transform Your Career in the Cloud",
+   "date": "2025-02-01",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0DWTB2V3R",
+   "desc": "Get certified and transform your career in the cloud."
+  },
+  {
+   "title": "AWS Solutions Architect Associate",
+   "subtitle": "Certifícate y Transforma tu Carrera en la Nube",
+   "date": null,
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0DWT8XXXD",
+   "desc": "Certifícate y transforma tu carrera en la nube."
+  },
+  {
+   "title": "CFA: El Camino Certificado Hacia el Éxito Financiero Global",
+   "subtitle": "La Guía Definitiva para Aprobar y Triunfar en el Examen Más Prestigioso del Mundo",
+   "date": "2025-02-11",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0DWT17LCJ",
+   "desc": "La guía definitiva para aprobar y triunfar en el examen más prestigioso del mundo."
+  },
+  {
+   "title": "CFA: The Certified Path to Global Financial Success",
+   "subtitle": null,
+   "date": "2025-02-10",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0DWQM4B7Z",
+   "desc": "The ultimate guide to passing the world's most prestigious exam."
+  },
+  {
+   "title": "La Ruta Maestra hacia la Certificación PMP",
+   "subtitle": "Guía Práctica para Profesionales Exitosos",
+   "date": "2025-02-10",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B0DWPB9MML",
+   "desc": "Guía práctica para profesionales exitosos. El plan que aprueba el PMP a la primera."
+  },
+  {
+   "title": "The Master Path to PMP Certification",
+   "subtitle": null,
+   "date": "2025-02-09",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B0DWM13M4P",
+   "desc": "A practical guide for successful professionals."
+  },
+  {
+   "title": "所有关于 数字化转型 和 矿业 4.0",
+   "subtitle": null,
+   "date": "2021-02-26",
+   "format": "eBook Kindle",
+   "lang": "zh",
+   "asin": null,
+   "desc": "Edición en chino sobre transformación digital y minería 4.0."
+  },
+  {
+   "title": "美国广播公司 的 矿业创新",
+   "subtitle": null,
+   "date": "2021-02-26",
+   "format": "eBook Kindle",
+   "lang": "zh",
+   "asin": null,
+   "desc": "Edición en chino sobre innovación minera."
+  },
+  {
+   "title": "领先的未来创业",
+   "subtitle": null,
+   "date": "2021-02-26",
+   "format": "eBook Kindle",
+   "lang": "zh",
+   "asin": null,
+   "desc": "Edición en chino sobre emprendimiento y gestión de startups."
+  },
+  {
+   "title": "ABC of the Mining Innovation",
+   "subtitle": null,
+   "date": "2021-02-25",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B08XLMDF6S",
+   "desc": "The fundamentals of technological transformation in mining, clearly explained."
+  },
+  {
+   "title": "All About Digital transformation and the Mining 4.0",
+   "subtitle": null,
+   "date": "2021-02-25",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B08XLMLDQW",
+   "desc": "The guide every future professional needs to understand connected mining."
+  },
+  {
+   "title": "La Transformación Digital y la Minería 4.0",
+   "subtitle": null,
+   "date": "2021-02-25",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B08XGDJWF6",
+   "desc": "La guía de todo profesional del futuro para entender la minería conectada."
+  },
+  {
+   "title": "Leading Start Ups of the Future",
+   "subtitle": null,
+   "date": "2021-02-25",
+   "format": "eBook Kindle",
+   "lang": "en",
+   "asin": "B08XJV1222",
+   "desc": "The guide to being a successful entrepreneur, from first client to growth."
+  },
+  {
+   "title": "Liderando Start Ups del Futuro",
+   "subtitle": null,
+   "date": "2021-02-25",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B08XHDW2P5",
+   "desc": "La guía para ser un emprendedor exitoso, del primer cliente al crecimiento."
+  },
+  {
+   "title": "El ABC de la Innovación Minera",
+   "subtitle": null,
+   "date": "2021-02-09",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": "B08W8G9J9J",
+   "desc": "Los fundamentos de la transformación tecnológica en minería, explicados con claridad."
+  },
+  {
+   "title": "Mecanismos Paralelos y la Innovación Médica",
+   "subtitle": null,
+   "date": "2021-02-08",
+   "format": "eBook Kindle",
+   "lang": "es",
+   "asin": null,
+   "desc": "Aplicaciones de mecanismos paralelos en innovación médica."
+  }
+ ],
+ "prints": [
+  {
+   "title": "ABC of the Mining Innovation",
+   "format": "Tapa blanda",
+   "asin": "B08XGSTPCQ"
+  },
+  {
+   "title": "All About Digital transformation and the Mining 4.0",
+   "format": "Tapa blanda",
+   "asin": "B08XLLDZ8Y"
+  },
+  {
+   "title": "Arquitectura de Soluciones para Líderes Tecnológicos",
+   "format": "Tapa blanda",
+   "asin": "B0F6YJ1235"
+  },
+  {
+   "title": "Arquitectura de Soluciones para Líderes Tecnológicos",
+   "format": "Tapa dura",
+   "asin": "B0F7GGJVGP"
+  },
+  {
+   "title": "AWS Solutions Architect Associate",
+   "format": "Tapa blanda",
+   "asin": "B0F79WNWYM"
+  },
+  {
+   "title": "AWS Solutions Architect Associate",
+   "format": "Tapa dura",
+   "asin": "B0F7LD9ZQM"
+  },
+  {
+   "title": "CEO Aumentado",
+   "format": "Tapa blanda",
+   "asin": "B0GZ316BHH"
+  },
+  {
+   "title": "Chief AI Officer",
+   "format": "Tapa blanda",
+   "asin": "B0GZ3BRP2K"
+  },
+  {
+   "title": "Cosmic Frequencies",
+   "format": "Tapa blanda",
+   "asin": "B0HNYKRPL4"
+  },
+  {
+   "title": "Domina la Era de la Inteligencia Artificial Generativa",
+   "format": "Tapa blanda",
+   "asin": "B0F7FRTVQ7"
+  },
+  {
+   "title": "Domina la Era de la Inteligencia Artificial Generativa",
+   "format": "Tapa dura",
+   "asin": "B0F7QXNR4S"
+  },
+  {
+   "title": "El ABC de la Innovación Minera",
+   "format": "Tapa blanda",
+   "asin": "B08W6QDCX3"
+  },
+  {
+   "title": "La Transformación Digital y la Minería 4.0",
+   "format": "Tapa blanda",
+   "asin": "B08XNDNPDT"
+  },
+  {
+   "title": "Leading Start Ups of the Future",
+   "format": "Tapa blanda",
+   "asin": "B08XL7ZFCP"
+  },
+  {
+   "title": "Liderando Start Ups del Futuro",
+   "format": "Tapa blanda",
+   "asin": "B08XL7ZG3H"
+  },
+  {
+   "title": "MBA Rediseñado",
+   "format": "Tapa blanda",
+   "asin": "B0F7FG4QZT"
+  },
+  {
+   "title": "MBA Rediseñado",
+   "format": "Tapa dura",
+   "asin": "B0F7QX5PV1"
+  },
+  {
+   "title": "Physical AI / IA Física",
+   "format": "Tapa blanda",
+   "asin": "B0HN61TVDJ"
+  },
+  {
+   "title": "Quantum AI",
+   "format": "Tapa blanda",
+   "asin": "B0HNYYGRMG"
+  },
+  {
+   "title": "Tecnología Minera en Acción",
+   "format": "Tapa blanda",
+   "asin": "B0F7GCBL2Q"
+  },
+  {
+   "title": "Tecnología Minera en Acción",
+   "format": "Tapa dura",
+   "asin": "B0F7GHVB7Q"
+  },
+  {
+   "title": "The AI Growth Operating System",
+   "format": "Tapa blanda",
+   "asin": "B0H2PWP6HX"
+  },
+  {
+   "title": "The Critical Minerals Race",
+   "format": "Tapa blanda",
+   "asin": "B0HN6LDRGS"
+  }
+ ],
+ "extracts": {
+  "AI and Generative AI on AWS": [
+   {
+    "lang": "Inglés",
+    "id": "1EqhlKXeghV6A97qM2ZGT8MVROJS9H6FP"
+   }
+  ],
+  "Cosmic Frequencies": [
+   {
+    "lang": "Español",
+    "id": "1F1W9LLyWUpLQrxcVK8jz56oRGSTeMhxI"
+   }
+  ],
+  "Quantum AI": [
+   {
+    "lang": "Español",
+    "id": "1TPcTcRFNBUBFkZbDsvPpJBT04PB_qk1H"
+   }
+  ],
+  "Security Decisions on AWS": [
+   {
+    "lang": "Inglés",
+    "id": "1ogbrb_rtaQYW8c3--QqUjVilXw_JVTNs"
+   }
+  ],
+  "AWS Certified Machine Learning Engineer – Associate MLA-C02": [
+   {
+    "lang": "Inglés",
+    "id": "1VNnpwA_YLMXskTxm-jEJzoCHj4JJczbh"
+   }
+  ],
+  "Cybersecurity Foundations That Connect": [
+   {
+    "lang": "Inglés",
+    "id": "1JtQ9aBCo66zhrgpk2YPthiH5GkjDwab-"
+   }
+  ],
+  "Physical AI / IA Física": [
+   {
+    "lang": "Español",
+    "id": "1bs1WM3geZk6Spjm0_HKvPZ36m3i6flTL"
+   }
+  ],
+  "The Critical Minerals Race": [
+   {
+    "lang": "Inglés",
+    "id": "15LU8m-IySDPwv--ASImuWGdW3ycVzups"
+   }
+  ],
+  "AI for Project Managers": [
+   {
+    "lang": "Inglés",
+    "id": "1_X62KvuJskU3VWGqK2KV4sL-OAaE_QCH"
+   }
+  ],
+  "AWS Generative AI Developer Professional": [
+   {
+    "lang": "Inglés",
+    "id": "1ZUitJniTxXdg6IYFIkKl2HTs8hTREa7i"
+   }
+  ],
+  "Arquitectura de Soluciones en la Era Cloud": [
+   {
+    "lang": "Español",
+    "id": "1l6-e7uSdVpirxBc7oaFc7JLqJxiTTzrW"
+   }
+  ],
+  "Generative AI for Mining": [
+   {
+    "lang": "Inglés",
+    "id": "1rXltylfzIYvBoDtVZ6Um2NXpBBaAIoz6"
+   }
+  ],
+  "AI Mineral Exploration": [
+   {
+    "lang": "Inglés",
+    "id": "1v_uVWvMLyuFuJgPCg9lSPRhgprvSEkHe"
+   }
+  ],
+  "AWS Cloud Architect Blueprint": [
+   {
+    "lang": "Español",
+    "id": "17C27oUnmtAudP8ICAUNCRt_gv7fXQ3Iu"
+   }
+  ],
+  "Data to Dollars": [
+   {
+    "lang": "Español",
+    "id": "1_gbjDIH29Z6nD387Cw2MKqTcOMGw8IaE"
+   }
+  ],
+  "IA para Crecimiento y Ventas Exponenciales": [
+   {
+    "lang": "Español",
+    "id": "189BkUwrhKSjHuc0av2qRLsxgIiBzU0R_"
+   }
+  ],
+  "Loop Engineering": [
+   {
+    "lang": "Español",
+    "id": "1eDNwVebTiJhbFUrf_gX3VL-zEls2z4By"
+   }
+  ],
+  "VIBE CODING": [
+   {
+    "lang": "Inglés",
+    "id": "1BezuZtBSG8YYKk-LBWh-9KQhQS55dwFZ"
+   }
+  ],
+  "Computer Vision for Mine Safety": [
+   {
+    "lang": "Inglés",
+    "id": "1ToYcClA-1YvQrlIDFwdFr4_Lq2xTboGJ"
+   }
+  ],
+  "Maintenance Data Scientist": [
+   {
+    "lang": "Español",
+    "id": "1V9PigCx5cElR_qIMtxRWdIyC-kW3sEdk"
+   }
+  ],
+  "Deep-Sea Mining 2030": [
+   {
+    "lang": "Inglés",
+    "id": "19c7GCneKAICw716Hy3n8sdjYnfHKGho4"
+   }
+  ],
+  "Space Mining Engineering": [
+   {
+    "lang": "Inglés",
+    "id": "1GZMq-vtVcmDizlSvqIsdIxjKcqq3zY3L"
+   }
+  ],
+  "Domina Azure y Certifícate Rápido": [
+   {
+    "lang": "Español",
+    "id": "1mxf8Qoh2axQhKI24NsqYs3N2Oua1hhQC"
+   }
+  ],
+  "From Control Room to Autonomous Mine": [
+   {
+    "lang": "Inglés",
+    "id": "1QCfzTNcaFUVbQXLcuO9kVtety2zr2muw"
+   }
+  ],
+  "Google Cloud Engineer": [
+   {
+    "lang": "Español",
+    "id": "1tPJooZdIWrhj2_UyMT5hnBmPuYlbXoPQ"
+   }
+  ],
+  "The AI Digital Wealth Factory": [
+   {
+    "lang": "Inglés",
+    "id": "1qpS1P_-3cPt4cdvxzjbasdTWGONJTEbI"
+   }
+  ],
+  "The Underground Connected Mine": [
+   {
+    "lang": "Inglés",
+    "id": "1lJgKp7WfiXTWTYFzXlXvYCnTLYyPlxEZ"
+   }
+  ],
+  "Arquitecturas de IA para Minería": [
+   {
+    "lang": "Español",
+    "id": "13-DRgEZCMs__5OrUPElOujpUoRviZDjZ"
+   }
+  ],
+  "El Ingeniero de IA": [
+   {
+    "lang": "Español",
+    "id": "1YSOSyn7TjCSqi2ofdGZoUyAh3YXk5agz"
+   }
+  ],
+  "El Ingeniero MLOps": [
+   {
+    "lang": "Español",
+    "id": "1bZmwoj03wVBy4h--r7MGYEzTOyLb8mnR"
+   }
+  ],
+  "El Manual del Arquitecto Cloud": [
+   {
+    "lang": "Español",
+    "id": "1TkCBmXb3MNVnUWa5puIS3Rw0O0cCaQdu"
+   }
+  ],
+  "Battery-Electric Underground Mining": [
+   {
+    "lang": "Inglés",
+    "id": "1pvM_QI_diWqbm4gG28bomd-1dOIO6EiA"
+   }
+  ],
+  "Open-Pit IoT Revolution": [
+   {
+    "lang": "Inglés",
+    "id": "1QkYHtA9hFnoFITltA69dLPtFZK9rHqp5"
+   }
+  ],
+  "Designing Robots for Mining": [
+   {
+    "lang": "Inglés",
+    "id": "19Q_fzOHO3NUrgI1ZBGiNZNt_2QljAk3z"
+   }
+  ],
+  "The Digital Twin Mine": [
+   {
+    "lang": "Inglés",
+    "id": "1R5uJ8U9MKvnxOkgFHoobDj4ZOoppPW3x"
+   }
+  ],
+  "The AI Growth Operating System": [
+   {
+    "lang": "Inglés",
+    "id": "1UY69wu7DOZi4zVbw39m5wkNxNaumJi1c"
+   }
+  ],
+  "Chief AI Officer": [
+   {
+    "lang": "Español",
+    "id": "1xIwfG3k_sp2dxn5iUIHeXjBWW-lttbsE"
+   }
+  ],
+  "CEO Aumentado": [
+   {
+    "lang": "Español",
+    "id": "1PSCKoP2LkPQ1pPlTrj9beDyLheAXgCgu"
+   }
+  ],
+  "MBA Rediseñado": [
+   {
+    "lang": "Español",
+    "id": "1FhlomE_vPJ1AUZbbiirnBK7QxAYy6-si"
+   }
+  ],
+  "Solutions Architecture for Technology Leaders": [
+   {
+    "lang": "Inglés",
+    "id": "122En1ksLDrFwcUqDN4NTAbyjwSWfaqiY"
+   }
+  ],
+  "Arquitectura de Soluciones para Líderes Tecnológicos": [
+   {
+    "lang": "Español",
+    "id": "193w9vkc_d9ExVt_akZ6FswLww6MvfExv"
+   }
+  ],
+  "Domina la Era de la Inteligencia Artificial Generativa": [
+   {
+    "lang": "Español",
+    "id": "1dfSBi75GnQTIkSj5SzuggISbRzqaLLX6"
+   }
+  ],
+  "Tecnología Minera en Acción": [
+   {
+    "lang": "Español",
+    "id": "1S9Q6Y_vrEdbxAj1S4NknyB7lNynSVHmM"
+   }
+  ],
+  "AWS Solutions Architect Associate": [
+   {
+    "lang": "Español",
+    "id": "12LvsG5d-kuoMxQcojZYuJeHt_INIOHuf"
+   },
+   {
+    "lang": "Inglés",
+    "id": "18_9imsUzfwtmBLIP9Ol3EgHgizrFX5fM"
+   }
+  ],
+  "CFA: El Camino Certificado Hacia el Éxito Financiero Global": [
+   {
+    "lang": "Español",
+    "id": "1SlJQDr4HEiCUG01tsc3AlGkMZXLudMO4"
+   }
+  ],
+  "La Ruta Maestra hacia la Certificación PMP": [
+   {
+    "lang": "Español",
+    "id": "11dR177X6sjQ6JJDftcKdxKCu_0KKa7vm"
+   }
+  ],
+  "La Transformación Digital y la Minería 4.0": [
+   {
+    "lang": "Español",
+    "id": "1cvLGulpgtKvBIMa6OoVzSjjCga_g3kgw"
+   }
+  ],
+  "El ABC de la Innovación Minera": [
+   {
+    "lang": "Español",
+    "id": "1RiVtapZ5z5o3ndWyzGP9OWdEAZnMeItc"
+   }
+  ],
+  "Centro Integrado de Operaciones para Minería": [
+   {
+    "lang": "Español",
+    "id": "1TUGT4imSox4S4-2txqm6cbdaUmPvpe1O"
+   }
+  ],
+  "MBA Redesigned": [
+   {
+    "lang": "Inglés",
+    "id": "1OiAf1djCDNYig5A25A713oe4FM-sNjdy"
+   }
+  ],
+  "Master the Age of Generative Artificial Intelligence": [
+   {
+    "lang": "Inglés",
+    "id": "1x-g7JZ3x9Y24p6bFVZi6JaUu9Behsc-J"
+   }
+  ],
+  "Mining Technology in Action": [
+   {
+    "lang": "Inglés",
+    "id": "16PkMmz233cJxfbf3bMql0OxsYkXw7WVK"
+   }
+  ]
+ }
+}

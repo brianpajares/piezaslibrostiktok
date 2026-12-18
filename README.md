@@ -36,14 +36,22 @@ El plan gratis de Metricool permite **20 publicaciones al mes en total** (cada r
 | rama **`media`** › `dias/AAAA-MM-DD/` | Los videos `.mp4` y el `.zip` del día (solo las 2 semanas vigentes) |
 | `content/pool.json` | Banco de piezas por publicar (hooks, puntos, diapositivas, copy) |
 | `content/plan.json` | Qué pieza va en qué día y hora |
-| `content/config.json` | Horas, total diario y franjas de Metricool |
+| `content/config.json` | Horas, total diario y franjas de Metricool (todo 2027 ya cargado) |
+| `content/calendario.md` / `.json` | **Planificación semanal hasta dic 2027**: libro foco, tema y peso de cada libro por semana |
+| `content/libros_db.json` | Copia de la base de libros publicados (Drive) usada por `scripts/sync_catalog.py` |
 | `engine/` | Motor de diseño (reels 9:16 y carruseles en video, música original) |
 | `scripts/build_days.py` | Diseña y publica una semana de paquetes |
 | `scripts/hoy.py` | Actualiza `HOY.md` y arma el aviso diario |
+| `scripts/semana.py` | Dice cuántas piezas escribir por libro para un rango, según el calendario |
+| `scripts/calendario.py` | Genera/regenera el calendario (`--desde` para incluir libros nuevos) |
+| `scripts/sync_catalog.py` | Sincroniza el catálogo con la base de libros de Drive (ASIN, títulos, extractos) |
+| `scripts/auto_metricool.py` | Prepara los TikTok automáticos de Metricool (libro foco, días 1–10) |
 
 ## Cómo se genera
 
-- **Cada domingo** se diseñan las **35 piezas de la semana siguiente** (5 por día) con lo mejor de cada libro: los temas que mejor convierten (certificaciones PMP, AWS, CFA, IA) y rotación del resto del catálogo.
+- **Base de libros:** la carpeta de Drive *Libros publicados* (base `Base_de_Libros_Publicados_CTI_Vitae.xlsm`, índice de extractos y manuscritos) es la fuente de verdad. Cada domingo se sincroniza el catálogo: **59 libros con link de Amazon** (los 3 en chino y *Mecanismos Paralelos* entran cuando tengan ASIN).
+- **Calendario semanal hasta diciembre de 2027** ([content/calendario.md](content/calendario.md)): cada semana tiene un **libro foco** (8 piezas, sale casi todos los días), 2 secundarios (5), 2 de apoyo (4) y 3 de rotación (3) = 35 piezas. Temporadas: certificaciones en enero, PDAC (7–10 mar), Semana Santa, regreso a clases, PERUMIN 38 (Arequipa, 20–24 sep), Black Friday (26 nov) y propósitos 2028. Todos los libros salen varias veces al año; ~57% inglés.
+- **Cada domingo** `scripts/semana.py` calcula cuántas piezas escribir de cada libro; se escriben a partir del **extracto real del libro** (portada, índice e introducción, que se leen de Drive: el texto de los libros no se sube a este repo público), se diseñan y se publican.
 - **Cada mañana** se actualiza `HOY.md` y te llega el aviso.
 
 Por qué semanal y no mensual: el contenido sale fresco, se puede ajustar según lo que funcione en TikTok y cada descarga pesa menos.
