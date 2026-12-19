@@ -7,9 +7,11 @@
 
 Cada semana (lunes a domingo) reparte 35 piezas (5 por día) entre 8 libros:
   foco 8 · 2 secundarios 5 · 2 de apoyo 4 · 3 de rotación 3
-  - semanas normales: secundarios = tier A (certificaciones e IA, demanda global), apoyo = tier B,
-    rotación = 2 de minería (tier C) + 1 del libro que más tiempo lleva sin salir (cualquier tier).
-  - semanas de minería (PDAC, PERUMIN…): secundarios = minería (en el idioma del evento), apoyo = tier A.
+  ENFOQUE (desde 28 dic 2026): libros técnicos ÚNICOS en su tipo (UNICOS), con poca competencia directa.
+  - foco y secundarios = UNICOS; apoyo = tier A (certificaciones e IA, que traen tráfico);
+    rotación = 1 UNICO + 1 de otro libro técnico/minero + 1 del libro que más tiempo lleva sin salir.
+  - ~60% de las piezas de cada semana son de libros únicos.
+  - semanas de evento minero (PDAC, PERUMIN…): igual, pero priorizando el idioma del evento.
 Reglas: sin repetir libro en la semana ni juntar dos ediciones del mismo libro (PMP EN + PMP ES);
 los libros nuevos o que llevan más tiempo sin salir entran primero; ~60% piezas en inglés.
 build_days.py reparte las piezas de cada semana día a día según estos pesos.
@@ -25,63 +27,34 @@ PAIRS = [("pmp-en", "pmp-es"), ("aws-en", "aws-es"), ("cfa-en", "cfa-es"), ("mba
          ("solarch-en", "solarch-es"), ("genai-en", "genai-es"), ("abcmin-en", "abcmin-es"),
          ("min40-en", "min40-es"), ("tecmin-en", "tecmin-es"), ("startups-en", "startups")]
 SIB = {a: b for x, y in PAIRS for a, b in ((x, y), (y, x))}
+# Libros técnicos únicos en su tipo: el centro de la estrategia desde el 28 dic 2026.
+UNICOS = ["bev", "robots", "twin", "cvsafety", "genaimin", "aiexplore", "ugconnected", "autonomous",
+          "openpit", "cio-min", "iamin", "mds", "space", "deepsea", "tecmin-en", "tecmin-es"]
+UNICOS_DESDE = "2026-12-28"
 
 # Libro foco y tema de cada semana (estacionalidad 2027). modo "mineria" = semana de evento minero.
 PINS = {
     "2026-12-21": ("wealth", "Navidad y cierre de año: crea ingresos digitales en 2027 (regala un Kindle)"),
-    "2026-12-28": ("pmp-en", "Propósitos 2027: tu certificación #1 — PMP"),
-    "2027-01-04": ("aws-en", "Enero de certificaciones: AWS Solutions Architect"),
-    "2027-01-11": ("pmp-es", "Enero de certificaciones LATAM: PMP en español"),
-    "2027-01-18": ("azure", "Certificaciones cloud: Azure AZ-104"),
-    "2027-01-25": ("cfa-en", "Finanzas globales: CFA"),
-    "2027-02-01": ("vibe", "Construye software con agentes de IA"),
-    "2027-02-08": ("aif", "Tu primera certificación de IA: AWS AIF-C01"),
-    "2027-02-15": ("ingia", "Carrera de ingeniero de IA: LLMs, RAG y agentes"),
-    "2027-02-22": ("awsmla", "Machine Learning en AWS: MLA-C02"),
-    "2027-03-01": ("critmin", "PDAC 2027 (Toronto, 7–10 mar): la carrera por los minerales críticos", "mineria", "en"),
-    "2027-03-08": ("aiexplore", "PDAC 2027: IA en exploración minera", "mineria", "en"),
-    "2027-03-15": ("awsaip", "IA generativa en producción: AWS AIP-C01"),
-    "2027-03-22": ("aws-es", "Semana Santa: tiempo para estudiar AWS (LATAM)"),
-    "2027-03-29": ("genai-en", "Data science + IA generativa"),
-    "2027-04-05": ("growthos", "Arranque del Q2: crece con IA agéntica"),
-    "2027-04-12": ("gcp", "Certificación Google Cloud ACE"),
-    "2027-04-19": ("caio", "Liderazgo en IA: Chief AI Officer"),
-    "2027-04-26": ("cybercc", "Ciberseguridad desde cero: ISC2 CC"),
-    "2027-05-03": ("mba-en", "MBA: estrategias que funcionan hoy"),
-    "2027-05-10": ("aipm", "IA para gestión de proyectos"),
-    "2027-05-17": ("awssec", "Seguridad en AWS: SCS-C03"),
-    "2027-05-24": ("cosmic", "Ciencia vs. mito: ondas y frecuencias"),
-    "2027-05-31": ("solarch-en", "Arquitectura de soluciones para líderes"),
-    "2027-06-07": ("d2d", "Datos que generan dinero"),
-    "2027-06-14": ("twin", "Minería digital: el gemelo digital", "mineria", "en"),
-    "2027-06-21": ("loop", "Agentes de IA que trabajan por ti"),
-    "2027-06-28": ("cfa-es", "Mitad de año: CFA en español"),
-    "2027-07-05": ("pmp-en", "2.º semestre: certifícate antes de fin de año — PMP"),
-    "2027-07-12": ("quantum", "IA y computación cuántica sin humo"),
-    "2027-07-19": ("aws-en", "AWS Solutions Architect: plan de repaso"),
-    "2027-07-26": ("physai", "IA física: robots y modelos del mundo"),
-    "2027-08-02": ("mlops", "MLOps: modelos de ML en producción"),
-    "2027-08-09": ("aif", "Regreso a clases: tu primera certificación de IA"),
-    "2027-08-16": ("ceo", "CEO Aumentado: estrategia con IA"),
-    "2027-08-23": ("autonomous", "Minería: de la sala de control a la mina autónoma", "mineria", "en"),
-    "2027-08-30": ("vibe", "Vibe coding profesional"),
+    "2026-12-28": ("twin", "2027, el año de la mina digital: el gemelo digital"),
+    "2027-01-04": ("mds", "Propósito 2027: la carrera mejor pagada de mantenimiento (Maintenance Data Scientist)"),
+    "2027-01-11": ("bev", "Minería sin diésel: equipos a batería en interior mina"),
+    "2027-01-18": ("cvsafety", "Visión artificial para la seguridad minera"),
+    "2027-01-25": ("robots", "Cómo se diseña un robot minero"),
+    "2027-02-01": ("genaimin", "IA generativa aplicada a la minería"),
+    "2027-02-08": ("iamin", "Arquitecturas de IA para minería (LATAM)", "mineria", "es"),
+    "2027-02-15": ("ugconnected", "La mina subterránea conectada: IoT y 5G privado"),
+    "2027-02-22": ("openpit", "Tajo abierto: satélites, drones, 5G y edge AI"),
+    "2027-03-01": ("aiexplore", "PDAC 2027 (Toronto, 7–10 mar): IA en exploración minera", "mineria", "en"),
+    "2027-03-08": ("critmin", "PDAC 2027: la carrera por los minerales críticos", "mineria", "en"),
+    "2027-03-15": ("autonomous", "De la sala de control a la mina autónoma"),
+    "2027-03-22": ("cio-min", "Centros integrados de operación (LATAM)", "mineria", "es"),
+    "2027-03-29": ("space", "Minería espacial: Luna, asteroides y Marte"),
+    "2027-04-05": ("deepsea", "Minería submarina 2030"),
+    "2027-04-12": ("tecmin-en", "Mining technology in action: instalar y automatizar"),
     "2027-09-06": ("iamin", "Previa PERUMIN 38: arquitecturas de IA para minería", "mineria", "es"),
     "2027-09-13": ("cio-min", "Previa PERUMIN 38: centros integrados de operación", "mineria", "es"),
     "2027-09-20": ("tecmin-es", "PERUMIN 38 (Arequipa, 20–24 sep): tecnología minera en acción", "mineria", "es"),
     "2027-09-27": ("genaimin", "Post-PERUMIN: IA generativa en minería", "mineria", "en"),
-    "2027-10-04": ("awsaip", "IA generativa en AWS: AIP-C01 (repaso)"),
-    "2027-10-11": ("iacrec", "IA para ventas: prepara el Q4"),
-    "2027-10-18": ("arqcloud", "El arquitecto cloud que decide"),
-    "2027-10-25": ("genai-es", "IA generativa en español"),
-    "2027-11-01": ("wealth", "Productos digitales con IA antes de Black Friday"),
-    "2027-11-08": ("awsblue", "AWS Cloud Architect Blueprint"),
-    "2027-11-15": ("mba", "MBA Rediseñado"),
-    "2027-11-22": ("growthos", "Black Friday (26 nov): escala tu negocio con IA"),
-    "2027-11-29": ("aws-es", "Cyber Monday y cierre de año: AWS en español"),
-    "2027-12-06": ("solarch-es", "Arquitectura de soluciones para líderes (ES)"),
-    "2027-12-13": ("arqera", "Arquitectura cloud: de requisitos a sistemas"),
-    "2027-12-20": ("startups", "Navidad: emprende en 2028"),
-    "2027-12-27": ("pmp-es", "Propósitos 2028: certifícate"),
 }
 
 
@@ -139,13 +112,20 @@ def main():
                 best = max(cs, key=score); out.append(best); chosen.append(best); wk.append((best, wt))
             return out
 
-        if not foco:  # semana sin pin: el libro A/B que más tiempo lleva sin ser foco
-            foco = pick([k for k in books if tier(k) in "AB"], 1, wt=8)[0]; chosen.remove(foco); wk.clear()
+        uni = str(mon) >= UNICOS_DESDE
+        U = [k for k in UNICOS if k in CAT]
+        if not foco:  # semana sin pin: el libro (único, desde dic 2026) que más tiempo lleva sin salir
+            pool_f = U if uni else [k for k in books if tier(k) in "AB"]
+            foco = pick(pool_f, 1, wt=8)[0]; chosen.remove(foco); wk.clear()
             tema = f"Semana de {CAT[foco]['title']}"
         chosen.append(foco); wk.append((foco, 8))
         A = [k for k in books if tier(k) == "A"]; B = [k for k in books if tier(k) == "B"]
         C = [k for k in books if tier(k) == "C"]
-        if modo == "mineria":
+        if uni:
+            otros = [k for k in books if k not in U and tier(k) in "BC"]
+            sec = pick(U, 2, plang, 5); apo = pick(A, 2, None, 4)
+            rot = pick(U, 1, plang, 3) + pick(otros, 1, None, 3) + pick(books, 1, None, 3)
+        elif modo == "mineria":
             sec = pick(C, 2, plang, 5); apo = pick(A, 2, None, 4); rot = pick(C, 2, plang, 3) + pick(books, 1, None, 3)
         else:
             sec = pick(A, 2, None, 5); apo = pick(B, 2, None, 4); rot = pick(C, 2, None, 3) + pick(books, 1, None, 3)

@@ -2,6 +2,8 @@
 
 Paquetes diarios listos para subir a TikTok (**@zone_digital25**) e Instagram Reels (**@zone-digital25**) y vender los libros de [zone-digital.com](https://zone-digital.com) en Amazon.
 
+> **Enfoque desde el 28 dic 2026:** libros técnicos únicos en su tipo (minería BEV, robots mineros, gemelo digital, visión artificial para seguridad, IA generativa e IA en exploración, mina conectada, IROC, tajo abierto IoT, CIO, Maintenance Data Scientist, minería espacial y submarina, tecnología minera). Son el foco y los secundarios de cada semana (~60% de las piezas); las certificaciones quedan como apoyo. Lista en `UNICOS` de `scripts/calendario.py`.
+
 ## Tu rutina diaria (≈5 minutos)
 
 1. Abre **[HOY.md](HOY.md)**: dice qué subir hoy, a qué hora y trae el copy listo para copiar.
