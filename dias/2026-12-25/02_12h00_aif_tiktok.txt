@@ -1,0 +1,14 @@
+🎯 RAG, prompts or fine-tuning? Exam rule of thumb
+
+3 lessons from the book:
+1⃣ New facts: use retrieval (RAG)
+2⃣ Format or tone: improve prompts
+3⃣ Deep behavior: adapt the model
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 AI and Generative AI on AWS: A Practical Guide to the AWS Certified AI Practitioner (AIF-C01) Exam
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0HNXYMD7N
+
+#AWS #AIPractitioner #AIFC01 #AWSCertified #GenerativeAI #zonedigital #books #BookTok #learnontiktok

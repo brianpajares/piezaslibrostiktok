@@ -4809,6 +4809,720 @@
    "cap": "Guárdalo para tu próximo reporte.",
    "origin": "new",
    "pref_date": null
+  },
+  {
+   "id": "reel_wealth_252",
+   "fmt": "reel",
+   "book": "wealth",
+   "hook": "Your 2027 side income starts with what you know",
+   "points": [
+    "Map the pain you can solve",
+    "Turn expertise into a product",
+    "Let AI agents do production"
+   ],
+   "cap": "Start with your knowledge inventory, not with tools.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_wealth_253",
+   "fmt": "reel",
+   "book": "wealth",
+   "hook": "5 digital products you can build with AI in 2027",
+   "points": [
+    "Templates and planners",
+    "Practical guides and ebooks",
+    "Prompt systems and mini courses"
+   ],
+   "cap": "Pick one archetype and ship it in 30 days.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_wealth_254",
+   "fmt": "reel",
+   "book": "wealth",
+   "hook": "Why most AI side hustles fail in month 2",
+   "points": [
+    "They skip the market pain map",
+    "They sell tools, not outcomes",
+    "They never measure ROI"
+   ],
+   "cap": "Metrics decide what you scale.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_wealth_255",
+   "fmt": "carousel",
+   "book": "wealth",
+   "slides": [
+    {
+     "h": "Your 12-month digital wealth plan",
+     "b": "Built with agentic AI."
+    },
+    {
+     "h": "Months 1-2",
+     "b": "Find a market pain worth solving."
+    },
+    {
+     "h": "Months 3-4",
+     "b": "Build your first product with AI."
+    },
+    {
+     "h": "Months 5-8",
+     "b": "Automate sales and authority content."
+    },
+    {
+     "h": "Months 9-12",
+     "b": "Measure ROI and scale what works."
+    }
+   ],
+   "cap": "Save this plan for January.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aif_256",
+   "fmt": "reel",
+   "book": "aif",
+   "hook": "AWS AI Practitioner: first question you must answer",
+   "points": [
+    "Which kind of AI fits the job?",
+    "Then pick the AWS service",
+    "Then decide the level of control"
+   ],
+   "cap": "Decisions, not definitions.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aif_257",
+   "fmt": "reel",
+   "book": "aif",
+   "hook": "RAG, prompts or fine-tuning? Exam rule of thumb",
+   "points": [
+    "New facts: use retrieval (RAG)",
+    "Format or tone: improve prompts",
+    "Deep behavior: adapt the model"
+   ],
+   "cap": "This logic shows up all over AIF-C01.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_aif_258",
+   "fmt": "carousel",
+   "book": "aif",
+   "slides": [
+    {
+     "h": "Would you pass this AIF-C01 question?",
+     "b": "A support bot must answer with your latest policies."
+    },
+    {
+     "h": "Option A",
+     "b": "Fine-tune a model every week."
+    },
+    {
+     "h": "Option B",
+     "b": "Use retrieval over your policy documents."
+    },
+    {
+     "h": "Option C",
+     "b": "Write a longer system prompt."
+    },
+    {
+     "h": "Answer: B",
+     "b": "Retrieval keeps answers current without retraining."
+    }
+   ],
+   "cap": "Comment your answer before swiping.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aws-es_259",
+   "fmt": "reel",
+   "book": "aws-es",
+   "hook": "Propósito 2027: aprobar AWS Solutions Architect",
+   "points": [
+    "Domina los servicios base",
+    "Diseña pensando en seguridad",
+    "Optimiza costo y rendimiento"
+   ],
+   "cap": "Un plan claro vale más que mil videos sueltos.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aws-es_260",
+   "fmt": "reel",
+   "book": "aws-es",
+   "hook": "El truco para las preguntas del examen AWS",
+   "points": [
+    "Lee primero el requisito clave",
+    "Descarta lo que lo rompe",
+    "Elige lo gestionado y simple"
+   ],
+   "cap": "Así razona un arquitecto de soluciones.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_aws-es_261",
+   "fmt": "carousel",
+   "book": "aws-es",
+   "slides": [
+    {
+     "h": "¿Aprobarías esta pregunta de AWS?",
+     "b": "Una web debe seguir activa si cae una zona."
+    },
+    {
+     "h": "Opción A",
+     "b": "Una instancia EC2 más grande."
+    },
+    {
+     "h": "Opción B",
+     "b": "EC2 en varias zonas con balanceador."
+    },
+    {
+     "h": "Opción C",
+     "b": "Un respaldo diario en S3."
+    },
+    {
+     "h": "Respuesta: B",
+     "b": "Alta disponibilidad = varias zonas de disponibilidad."
+    }
+   ],
+   "cap": "Escribe tu respuesta en comentarios.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-en_262",
+   "fmt": "reel",
+   "book": "pmp-en",
+   "hook": "Your 2027 PMP plan in one minute",
+   "points": [
+    "Confirm eligibility first",
+    "Study 8 to 12 weeks, every week",
+    "Practice situational questions"
+   ],
+   "cap": "Certification is a project. Manage it like one.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_pmp-en_263",
+   "fmt": "reel",
+   "book": "pmp-en",
+   "hook": "PMP exam: think like the PMI, not your boss",
+   "points": [
+    "Assess before you act",
+    "Collaborate before you escalate",
+    "Follow the process, then adapt"
+   ],
+   "cap": "Mindset is half the score.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_pmp-en_264",
+   "fmt": "carousel",
+   "book": "pmp-en",
+   "slides": [
+    {
+     "h": "Would you pass this PMP question?",
+     "b": "A key stakeholder is suddenly resisting the project."
+    },
+    {
+     "h": "Option A",
+     "b": "Escalate to the sponsor right away."
+    },
+    {
+     "h": "Option B",
+     "b": "Meet them to understand their concerns."
+    },
+    {
+     "h": "Option C",
+     "b": "Remove them from status reports."
+    },
+    {
+     "h": "Answer: B",
+     "b": "Engage and understand before escalating."
+    }
+   ],
+   "cap": "Drop your answer in the comments.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_arqcloud_265",
+   "fmt": "reel",
+   "book": "arqcloud",
+   "hook": "El arquitecto cloud traduce negocio a tecnología",
+   "points": [
+    "Pregunta qué duele al negocio",
+    "Convierte eso en requisitos",
+    "Decide con costo y riesgo claros"
+   ],
+   "cap": "Eso es lo que te hace senior.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_arqcloud_266",
+   "fmt": "carousel",
+   "book": "arqcloud",
+   "slides": [
+    {
+     "h": "5 preguntas de un arquitecto cloud",
+     "b": "Antes de dibujar un solo diagrama."
+    },
+    {
+     "h": "1. ¿Qué resultado busca?",
+     "b": "El negocio, no la herramienta."
+    },
+    {
+     "h": "2. ¿Cuánto puede fallar?",
+     "b": "Define disponibilidad aceptable."
+    },
+    {
+     "h": "3. ¿Cuánto cuesta crecer?",
+     "b": "Proyecta costo a 12 meses."
+    },
+    {
+     "h": "4 y 5. ¿Riesgos y datos?",
+     "b": "Seguridad y cumplimiento desde el día 1."
+    }
+   ],
+   "cap": "Guárdalo para tu próxima reunión de diseño.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_critmin_267",
+   "fmt": "reel",
+   "book": "critmin",
+   "hook": "Critical minerals are not rare. Here's the real risk",
+   "points": [
+    "Risk comes from chokepoints",
+    "Refining is the narrow point",
+    "Mines take years, not sprints"
+   ],
+   "cap": "The race is about resilient systems.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_critmin_268",
+   "fmt": "carousel",
+   "book": "critmin",
+   "slides": [
+    {
+     "h": "Why copper matters in 2027",
+     "b": "The metal behind electrification."
+    },
+    {
+     "h": "Grids",
+     "b": "More power lines and transformers."
+    },
+    {
+     "h": "EVs",
+     "b": "More copper per vehicle than engines."
+    },
+    {
+     "h": "Data centers",
+     "b": "AI demand also needs power infrastructure."
+    },
+    {
+     "h": "Supply",
+     "b": "New mines cannot move at software speed."
+    }
+   ],
+   "cap": "Peru and Chile sit at the center of this story.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_abcmin-es_269",
+   "fmt": "reel",
+   "book": "abcmin-es",
+   "hook": "¿Por qué la minería necesita innovar ya?",
+   "points": [
+    "Leyes de mineral más bajas",
+    "Más presión por seguridad",
+    "Más exigencia social y ambiental"
+   ],
+   "cap": "Innovar ya no es opcional en Perú y LATAM.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_abcmin-es_270",
+   "fmt": "carousel",
+   "book": "abcmin-es",
+   "slides": [
+    {
+     "h": "El ABC para innovar en una mina",
+     "b": "Sin perderse en la moda tecnológica."
+    },
+    {
+     "h": "A: Problema",
+     "b": "Empieza por un dolor operativo real."
+    },
+    {
+     "h": "B: Piloto",
+     "b": "Prueba en pequeño y mide resultados."
+    },
+    {
+     "h": "C: Escala",
+     "b": "Lleva lo que funciona a toda la operación."
+    },
+    {
+     "h": "Clave",
+     "b": "Personas y procesos antes que software."
+    }
+   ],
+   "cap": "Guárdalo para tu próximo proyecto.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aiexplore_271",
+   "fmt": "reel",
+   "book": "aiexplore",
+   "hook": "AI won't replace geologists. It augments them",
+   "points": [
+    "Mines old reports with LLMs",
+    "Maps prospectivity with ML",
+    "Reads core and satellite images"
+   ],
+   "cap": "The augmented geologist finds more, faster.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_aiexplore_272",
+   "fmt": "carousel",
+   "book": "aiexplore",
+   "slides": [
+    {
+     "h": "How AI finds critical minerals",
+     "b": "From data to drill targets."
+    },
+    {
+     "h": "Data foundation",
+     "b": "Clean geology, geochem and geophysics."
+    },
+    {
+     "h": "Prospectivity",
+     "b": "ML ranks where to look next."
+    },
+    {
+     "h": "Vision AI",
+     "b": "Core, drone and hyperspectral images."
+    },
+    {
+     "h": "Business case",
+     "b": "Fewer dry holes, better ROI."
+    }
+   ],
+   "cap": "Exploration is getting a new playbook.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_arqera_273",
+   "fmt": "reel",
+   "book": "arqera",
+   "hook": "3 errores de arquitectura que cuestan caro",
+   "points": [
+    "Diseñar sin requisitos claros",
+    "Ignorar los trade-offs",
+    "No documentar decisiones"
+   ],
+   "cap": "El buen diseño se explica y se vende.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_arqera_274",
+   "fmt": "carousel",
+   "book": "arqera",
+   "slides": [
+    {
+     "h": "De requisito a sistema en 5 pasos",
+     "b": "Así piensa un arquitecto de soluciones."
+    },
+    {
+     "h": "1. Requisitos",
+     "b": "Del negocio a lo técnico."
+    },
+    {
+     "h": "2. Componentes",
+     "b": "Responsabilidades claras."
+    },
+    {
+     "h": "3. Trade-offs",
+     "b": "Decide sin arrepentimientos."
+    },
+    {
+     "h": "4 y 5. Escala y seguridad",
+     "b": "Crecer sin romper, diseñar para fallar."
+    }
+   ],
+   "cap": "Guárdalo para tu próximo proyecto cloud.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_azure_275",
+   "fmt": "reel",
+   "book": "azure",
+   "hook": "Plan de 30 días para el AZ-104",
+   "points": [
+    "Semana 1: identidades y acceso",
+    "Semanas 2-3: red, cómputo, datos",
+    "Semana 4: simulacros y repaso"
+   ],
+   "cap": "Propósito 2027: certifícate en Azure.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_azure_276",
+   "fmt": "carousel",
+   "book": "azure",
+   "slides": [
+    {
+     "h": "¿Aprobarías esta pregunta AZ-104?",
+     "b": "Un usuario solo debe ver un grupo de recursos."
+    },
+    {
+     "h": "Opción A",
+     "b": "Darle Owner en la suscripción."
+    },
+    {
+     "h": "Opción B",
+     "b": "Darle Reader en ese grupo de recursos."
+    },
+    {
+     "h": "Opción C",
+     "b": "Agregarlo como administrador global."
+    },
+    {
+     "h": "Respuesta: B",
+     "b": "Mínimo privilegio, en el alcance justo."
+    }
+   ],
+   "cap": "Comenta tu respuesta antes de deslizar.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aipm_277",
+   "fmt": "reel",
+   "book": "aipm",
+   "hook": "AI won't run your project. It will run the busywork",
+   "points": [
+    "Copilots draft status reports",
+    "Agents chase routine updates",
+    "Forecasts flag risk earlier"
+   ],
+   "cap": "You keep the judgment calls.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_aipm_278",
+   "fmt": "carousel",
+   "book": "aipm",
+   "slides": [
+    {
+     "h": "5 ways PMs use AI in 2027",
+     "b": "Practical, not hype."
+    },
+    {
+     "h": "Planning",
+     "b": "Draft schedules faster."
+    },
+    {
+     "h": "Risk",
+     "b": "Forecast cost and delay signals."
+    },
+    {
+     "h": "Comms",
+     "b": "Tailor updates to stakeholders."
+    },
+    {
+     "h": "Governance",
+     "b": "Verify outputs, protect data."
+    }
+   ],
+   "cap": "Which one would save you the most time?",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_awsblue_279",
+   "fmt": "reel",
+   "book": "awsblue",
+   "hook": "Las 4 cosas que exige una buena arquitectura en AWS",
+   "points": [
+    "Segura desde el diseño",
+    "Resiliente ante fallas",
+    "Escalable y eficiente en costo"
+   ],
+   "cap": "Diseñar bien en AWS se aprende con método.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_awsblue_280",
+   "fmt": "carousel",
+   "book": "awsblue",
+   "slides": [
+    {
+     "h": "Checklist de arquitectura AWS",
+     "b": "Antes de pasar a producción."
+    },
+    {
+     "h": "Seguridad",
+     "b": "IAM con mínimo privilegio y cifrado."
+    },
+    {
+     "h": "Resiliencia",
+     "b": "Varias zonas y backups probados."
+    },
+    {
+     "h": "Escalabilidad",
+     "b": "Autoescalado y servicios gestionados."
+    },
+    {
+     "h": "Costo",
+     "b": "Mide, etiqueta y optimiza cada mes."
+    }
+   ],
+   "cap": "Guárdalo para tu próxima revisión.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_mba-en_281",
+   "fmt": "reel",
+   "book": "mba-en",
+   "hook": "The MBA lessons that actually matter in 2027",
+   "points": [
+    "Strategy means saying no",
+    "Read the numbers that matter",
+    "Build teams that outperform you"
+   ],
+   "cap": "Learn, lead and succeed.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_mba-en_282",
+   "fmt": "carousel",
+   "book": "mba-en",
+   "slides": [
+    {
+     "h": "A modern MBA in 5 slides",
+     "b": "Strategies that work today."
+    },
+    {
+     "h": "Leadership",
+     "b": "Set direction and earn trust."
+    },
+    {
+     "h": "Finance",
+     "b": "Cash flow beats vanity revenue."
+    },
+    {
+     "h": "Teams",
+     "b": "Hire for impact and coach weekly."
+    },
+    {
+     "h": "Growth",
+     "b": "Test markets before you scale."
+    }
+   ],
+   "cap": "Save it for your next planning session.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_cio-min_283",
+   "fmt": "reel",
+   "book": "cio-min",
+   "hook": "Un Centro Integrado de Operaciones cambia la mina",
+   "points": [
+    "Decisiones con datos al instante",
+    "Menos gente en zonas de riesgo",
+    "Procesos conectados"
+   ],
+   "cap": "La revolución silenciosa de la minería.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_cio-min_284",
+   "fmt": "carousel",
+   "book": "cio-min",
+   "slides": [
+    {
+     "h": "Cómo arrancar un CIO minero",
+     "b": "Sin perderse en la tecnología."
+    },
+    {
+     "h": "1. Visión",
+     "b": "Qué decisiones se centralizan."
+    },
+    {
+     "h": "2. Personas",
+     "b": "Cultura y nuevos roles primero."
+    },
+    {
+     "h": "3. Tecnología",
+     "b": "Automatización e IA por etapas."
+    },
+    {
+     "h": "4. Indicadores",
+     "b": "Mide seguridad, producción y ROI."
+    }
+   ],
+   "cap": "Guárdalo para tu equipo de operaciones.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_abcmin-en_285",
+   "fmt": "reel",
+   "book": "abcmin-en",
+   "hook": "Mining innovation starts with one real problem",
+   "points": [
+    "Pick a pain the site feels daily",
+    "Pilot small, measure fast",
+    "Scale only what works"
+   ],
+   "cap": "The ABC of mining innovation.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
+  },
+  {
+   "id": "reel_caio_286",
+   "fmt": "reel",
+   "book": "caio",
+   "hook": "Lo que tu directorio te preguntará sobre IA en 2027",
+   "points": [
+    "¿Qué valor real genera?",
+    "¿Qué riesgos asumimos?",
+    "¿Quién responde por cada modelo?"
+   ],
+   "cap": "Por eso nace el Chief AI Officer.",
+   "origin": "campana-propositos-2027",
+   "pref_date": null
   }
  ]
 }

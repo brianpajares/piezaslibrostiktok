@@ -1114,5 +1114,159 @@
    "time": "20:00",
    "piece": "carousel_d2d_251"
   }
+ ],
+ "2026-12-24": [
+  {
+   "time": "10:00",
+   "piece": "reel_wealth_252"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_aif_256"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_arqcloud_265"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_critmin_267"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_aws-es_259"
+  }
+ ],
+ "2026-12-25": [
+  {
+   "time": "10:00",
+   "piece": "reel_wealth_253"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_aif_257"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_abcmin-es_269"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_aiexplore_271"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_arqera_273"
+  }
+ ],
+ "2026-12-26": [
+  {
+   "time": "10:00",
+   "piece": "reel_wealth_254"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_arqcloud_266"
+  },
+  {
+   "time": "15:00",
+   "piece": "carousel_critmin_268"
+  },
+  {
+   "time": "18:00",
+   "piece": "carousel_aif_258"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_aws-es_260"
+  }
+ ],
+ "2026-12-27": [
+  {
+   "time": "10:00",
+   "piece": "carousel_wealth_255"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_abcmin-es_270"
+  },
+  {
+   "time": "15:00",
+   "piece": "carousel_aiexplore_272"
+  },
+  {
+   "time": "18:00",
+   "piece": "carousel_arqera_274"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_aws-es_261"
+  }
+ ],
+ "2026-12-28": [
+  {
+   "time": "10:00",
+   "piece": "reel_pmp-en_262"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_azure_275"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_aipm_277"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_awsblue_279"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_mba-en_281"
+  }
+ ],
+ "2026-12-29": [
+  {
+   "time": "10:00",
+   "piece": "reel_cio-min_283"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_abcmin-en_285"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_pmp-en_263"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_caio_286"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_azure_276"
+  }
+ ],
+ "2026-12-30": [
+  {
+   "time": "10:00",
+   "piece": "carousel_aipm_278"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_pmp-en_264"
+  },
+  {
+   "time": "15:00",
+   "piece": "carousel_awsblue_280"
+  },
+  {
+   "time": "18:00",
+   "piece": "carousel_mba-en_282"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_cio-min_284"
+  }
  ]
 }

@@ -1,0 +1,16 @@
+🤖 El arquitecto cloud traduce negocio a tecnología
+
+Lo que enseña el libro:
+1⃣ Pregunta qué duele al negocio
+2⃣ Convierte eso en requisitos
+3⃣ Decide con costo y riesgo claros
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 El Manual del Arquitecto Cloud: Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H47SNCWQ
+
+💾 Guárdalo y compártelo
+
+#cloud #arquitecturacloud #AWS #Azure #zonedigital

@@ -1,0 +1,17 @@
+🎯 ¿Aprobarías esta pregunta de AWS?
+
+Lo que enseña el libro:
+1⃣ Opción A: Una instancia EC2 más grande.
+2⃣ Opción B: EC2 en varias zonas con balanceador.
+3⃣ Opción C: Un respaldo diario en S3.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 AWS Solutions Architect Associate: Certifícate y Transforma tu Carrera en la Nube
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0DWT8XXXD
+📗 Tapa blanda → https://www.amazon.com/dp/B0F79WNWYM
+
+💾 Guárdalo y compártelo
+
+#AWS #certificacionAWS #cloud #nube #zonedigital

@@ -1,0 +1,16 @@
+🎯 Las 4 cosas que exige una buena arquitectura en AWS
+
+Lo que enseña el libro:
+1⃣ Segura desde el diseño
+2⃣ Resiliente ante fallas
+3⃣ Escalable y eficiente en costo
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 AWS Cloud Architect Blueprint: Diseña arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H6RBYZQY
+
+💾 Guárdalo y compártelo
+
+#AWS #cloud #arquitecturacloud #AWSCertified #zonedigital

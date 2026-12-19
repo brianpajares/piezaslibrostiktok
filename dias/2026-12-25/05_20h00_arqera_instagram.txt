@@ -1,0 +1,16 @@
+🤖 3 errores de arquitectura que cuestan caro
+
+Lo que enseña el libro:
+1⃣ Diseñar sin requisitos claros
+2⃣ Ignorar los trade-offs
+3⃣ No documentar decisiones
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Arquitectura de Soluciones en la Era Cloud: De requisitos claros a sistemas escalables, seguros y listos para negocio
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H7636BT1
+
+💾 Guárdalo y compártelo
+
+#arquitecturadesoluciones #cloud #nube #tecnologia #zonedigital

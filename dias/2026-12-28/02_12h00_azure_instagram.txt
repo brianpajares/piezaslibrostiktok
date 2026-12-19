@@ -1,0 +1,16 @@
+🎯 Plan de 30 días para el AZ-104
+
+Lo que enseña el libro:
+1⃣ Semana 1: identidades y acceso
+2⃣ Semanas 2-3: red, cómputo, datos
+3⃣ Semana 4: simulacros y repaso
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Domina Azure y Certifícate Rápido: La guía total para aprobar el examen AZ-104
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H4HS7VKJ
+
+💾 Guárdalo y compártelo
+
+#Azure #AZ104 #Microsoft #cloud #zonedigital

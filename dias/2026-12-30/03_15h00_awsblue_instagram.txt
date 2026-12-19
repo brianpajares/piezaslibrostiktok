@@ -1,0 +1,16 @@
+🎯 Checklist de arquitectura AWS
+
+Lo que enseña el libro:
+1⃣ Seguridad: IAM con mínimo privilegio y cifrado.
+2⃣ Resiliencia: Varias zonas y backups probados.
+3⃣ Escalabilidad: Autoescalado y servicios gestionados.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 AWS Cloud Architect Blueprint: Diseña arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H6RBYZQY
+
+💾 Guárdalo y compártelo
+
+#AWS #cloud #arquitecturacloud #AWSCertified #zonedigital

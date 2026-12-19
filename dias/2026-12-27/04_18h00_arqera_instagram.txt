@@ -1,0 +1,16 @@
+🤖 De requisito a sistema en 5 pasos
+
+Lo que enseña el libro:
+1⃣ 1. Requisitos: Del negocio a lo técnico.
+2⃣ 2. Componentes: Responsabilidades claras.
+3⃣ 3. Trade-offs: Decide sin arrepentimientos.
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 Arquitectura de Soluciones en la Era Cloud: De requisitos claros a sistemas escalables, seguros y listos para negocio
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H7636BT1
+
+💾 Guárdalo y compártelo
+
+#arquitecturadesoluciones #cloud #nube #tecnologia #zonedigital

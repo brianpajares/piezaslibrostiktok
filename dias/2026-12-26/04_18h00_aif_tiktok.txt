@@ -1,0 +1,14 @@
+🎯 Would you pass this AIF-C01 question?
+
+3 lessons from the book:
+1⃣ Option A: Fine-tune a model every week.
+2⃣ Option B: Use retrieval over your policy documents.
+3⃣ Option C: Write a longer system prompt.
+
+💬 Which one would you apply first? Tell me in the comments.
+
+📘 AI and Generative AI on AWS: A Practical Guide to the AWS Certified AI Practitioner (AIF-C01) Exam
+✍️ by Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0HNXYMD7N
+
+#AWS #AIPractitioner #AIFC01 #AWSCertified #GenerativeAI #zonedigital #books #BookTok #learnontiktok

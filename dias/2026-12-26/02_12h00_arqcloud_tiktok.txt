@@ -1,0 +1,14 @@
+🤖 5 preguntas de un arquitecto cloud
+
+Lo que enseña el libro:
+1⃣ 1. ¿Qué resultado busca?
+2⃣ 2. ¿Cuánto puede fallar?
+3⃣ 3. ¿Cuánto cuesta crecer?
+
+💬 ¿Cuál aplicarías primero? Cuéntame en comentarios.
+
+📘 El Manual del Arquitecto Cloud: Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto
+✍️ de Brian Pajares
+🛒 Kindle USD 9.99 → https://www.amazon.com/dp/B0H47SNCWQ
+
+#cloud #arquitecturacloud #AWS #Azure #FinOps #zonedigital #libros #LATAM #aprendeentiktok
