@@ -70,8 +70,7 @@
    "tier": "A",
    "desc": "Guía práctica para profesionales exitosos. El plan que aprueba el PMP a la primera.",
    "pub_date": "2025-02-10",
-   "extract_drive": "11dR177X6sjQ6JJDftcKdxKCu_0KKa7vm",
-   "extracto_drive": "11dR177X6sjQ6JJDftcKdxKCu_0KKa7vm"
+   "tiene_extracto": true
   },
   "pmp-en": {
    "title": "The Master Path to PMP Certification",
@@ -89,7 +88,7 @@
    "tier": "A",
    "desc": "A practical guide for successful professionals.",
    "pub_date": "2025-02-09",
-   "extracto_drive": "11dR177X6sjQ6JJDftcKdxKCu_0KKa7vm"
+   "tiene_extracto": true
   },
   "aws-es": {
    "title": "AWS Solutions Architect Associate",
@@ -110,8 +109,7 @@
    "pub_date": null,
    "hardcover": "B0F7LD9ZQM",
    "amazon_hardcover": "https://www.amazon.com/dp/B0F7LD9ZQM",
-   "extract_drive": "12LvsG5d-kuoMxQcojZYuJeHt_INIOHuf",
-   "extracto_drive": "12LvsG5d-kuoMxQcojZYuJeHt_INIOHuf"
+   "tiene_extracto": true
   },
   "aws-en": {
    "title": "AWS Solutions Architect Associate",
@@ -129,8 +127,7 @@
    "tier": "A",
    "desc": "Get certified and transform your career in the cloud.",
    "pub_date": "2025-02-01",
-   "extract_drive": "18_9imsUzfwtmBLIP9Ol3EgHgizrFX5fM",
-   "extracto_drive": "18_9imsUzfwtmBLIP9Ol3EgHgizrFX5fM"
+   "tiene_extracto": true
   },
   "azure": {
    "title": "Domina Azure y Certifícate Rápido",
@@ -148,8 +145,7 @@
    "tier": "A",
    "desc": "La guía total para aprobar el examen AZ-104 y liderar en la nube de Microsoft.",
    "pub_date": "2026-06-08",
-   "extract_drive": "1mxf8Qoh2axQhKI24NsqYs3N2Oua1hhQC",
-   "extracto_drive": "1mxf8Qoh2axQhKI24NsqYs3N2Oua1hhQC"
+   "tiene_extracto": true
   },
   "gcp": {
    "title": "Google Cloud Engineer",
@@ -167,8 +163,7 @@
    "tier": "A",
    "desc": "Guía completa para aprobar la certificación Associate Cloud Engineer (ACE).",
    "pub_date": "2026-06-08",
-   "extract_drive": "1tPJooZdIWrhj2_UyMT5hnBmPuYlbXoPQ",
-   "extracto_drive": "1tPJooZdIWrhj2_UyMT5hnBmPuYlbXoPQ"
+   "tiene_extracto": true
   },
   "cfa-es": {
    "title": "CFA: El Camino Certificado al Éxito Financiero Global",
@@ -186,8 +181,7 @@
    "tier": "A",
    "desc": "La guía definitiva para aprobar y triunfar en el examen más prestigioso del mundo.",
    "pub_date": "2025-02-11",
-   "extract_drive": "1SlJQDr4HEiCUG01tsc3AlGkMZXLudMO4",
-   "extracto_drive": "1SlJQDr4HEiCUG01tsc3AlGkMZXLudMO4"
+   "tiene_extracto": true
   },
   "cfa-en": {
    "title": "CFA: The Certified Path to Global Financial Success",
@@ -205,7 +199,7 @@
    "tier": "A",
    "desc": "The ultimate guide to passing the world's most prestigious exam.",
    "pub_date": "2025-02-10",
-   "extracto_drive": "1SlJQDr4HEiCUG01tsc3AlGkMZXLudMO4"
+   "tiene_extracto": true
   },
   "caio": {
    "title": "Chief AI Officer",
@@ -224,8 +218,7 @@
    "tier": "A",
    "desc": "El nuevo líder de la empresa inteligente. Gobernanza, estrategia y adopción real de IA.",
    "pub_date": "2026-04-29",
-   "extract_drive": "1xIwfG3k_sp2dxn5iUIHeXjBWW-lttbsE",
-   "extracto_drive": "1xIwfG3k_sp2dxn5iUIHeXjBWW-lttbsE"
+   "tiene_extracto": true
   },
   "ingia": {
    "title": "El Ingeniero de IA",
@@ -243,8 +236,7 @@
    "tier": "A",
    "desc": "Construye aplicaciones GenAI de producción con LLMs, RAG y agentes.",
    "pub_date": "2026-06-05",
-   "extract_drive": "1YSOSyn7TjCSqi2ofdGZoUyAh3YXk5agz",
-   "extracto_drive": "1YSOSyn7TjCSqi2ofdGZoUyAh3YXk5agz"
+   "tiene_extracto": true
   },
   "loop": {
    "title": "Loop Engineering",
@@ -262,8 +254,7 @@
    "tier": "B",
    "desc": "Disena bucles de agentes de IA que trabajan, observan, deciden y mejoran por ti.",
    "pub_date": "2026-06-26",
-   "extract_drive": "1eDNwVebTiJhbFUrf_gX3VL-zEls2z4By",
-   "extracto_drive": "1eDNwVebTiJhbFUrf_gX3VL-zEls2z4By"
+   "tiene_extracto": true
   },
   "mlops": {
    "title": "El Ingeniero MLOps",
@@ -281,8 +272,7 @@
    "tier": "B",
    "desc": "Cómo llevar Machine Learning a producción con sistemas confiables, seguros, escalables y rentables.",
    "pub_date": "2026-06-05",
-   "extract_drive": "1bZmwoj03wVBy4h--r7MGYEzTOyLb8mnR",
-   "extracto_drive": "1bZmwoj03wVBy4h--r7MGYEzTOyLb8mnR"
+   "tiene_extracto": true
   },
   "arqcloud": {
    "title": "El Manual del Arquitecto Cloud",
@@ -300,8 +290,7 @@
    "tier": "B",
    "desc": "Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto.",
    "pub_date": "2026-06-05",
-   "extract_drive": "1TkCBmXb3MNVnUWa5puIS3Rw0O0cCaQdu",
-   "extracto_drive": "1TkCBmXb3MNVnUWa5puIS3Rw0O0cCaQdu"
+   "tiene_extracto": true
   },
   "vibe": {
    "title": "VIBE CODING",
@@ -319,8 +308,7 @@
    "tier": "A",
    "desc": "The professional system for building, shipping and scaling software with AI agents.",
    "pub_date": "2026-06-26",
-   "extract_drive": "1BezuZtBSG8YYKk-LBWh-9KQhQS55dwFZ",
-   "extracto_drive": "1BezuZtBSG8YYKk-LBWh-9KQhQS55dwFZ"
+   "tiene_extracto": true
   },
   "wealth": {
    "title": "The AI Digital Wealth Factory",
@@ -338,8 +326,7 @@
    "tier": "A",
    "desc": "How to build, automate and monetize digital products with agentic AI.",
    "pub_date": "2026-06-08",
-   "extract_drive": "1qpS1P_-3cPt4cdvxzjbasdTWGONJTEbI",
-   "extracto_drive": "1qpS1P_-3cPt4cdvxzjbasdTWGONJTEbI"
+   "tiene_extracto": true
   },
   "growthos": {
    "title": "The AI Growth Operating System",
@@ -358,8 +345,7 @@
    "tier": "A",
    "desc": "How leaders build agentic workflows, data foundations and new revenue engines.",
    "pub_date": "2026-05-21",
-   "extract_drive": "1UY69wu7DOZi4zVbw39m5wkNxNaumJi1c",
-   "extracto_drive": "1UY69wu7DOZi4zVbw39m5wkNxNaumJi1c"
+   "tiene_extracto": true
   },
   "d2d": {
    "title": "Data to Dollars",
@@ -377,8 +363,7 @@
    "tier": "B",
    "desc": "Como convertir datos e inteligencia artificial en decisiones que generan dinero.",
    "pub_date": "2026-06-26",
-   "extract_drive": "1_gbjDIH29Z6nD387Cw2MKqTcOMGw8IaE",
-   "extracto_drive": "1_gbjDIH29Z6nD387Cw2MKqTcOMGw8IaE"
+   "tiene_extracto": true
   },
   "iacrec": {
    "title": "IA para Crecimiento y Ventas Exponenciales",
@@ -396,8 +381,7 @@
    "tier": "B",
    "desc": "Construye sistemas de marketing, ventas y experiencia del cliente con IA para convertir estrategia en ingresos.",
    "pub_date": "2026-06-26",
-   "extract_drive": "189BkUwrhKSjHuc0av2qRLsxgIiBzU0R_",
-   "extracto_drive": "189BkUwrhKSjHuc0av2qRLsxgIiBzU0R_"
+   "tiene_extracto": true
   },
   "ceo": {
    "title": "CEO Aumentado",
@@ -416,8 +400,7 @@
    "tier": "B",
    "desc": "Cómo líderes y profesionales convierten la IA en estrategia, productividad y ventaja competitiva.",
    "pub_date": "2026-04-28",
-   "extract_drive": "1PSCKoP2LkPQ1pPlTrj9beDyLheAXgCgu",
-   "extracto_drive": "1PSCKoP2LkPQ1pPlTrj9beDyLheAXgCgu"
+   "tiene_extracto": true
   },
   "mba": {
    "title": "MBA Rediseñado",
@@ -438,8 +421,7 @@
    "pub_date": "2025-04-21",
    "hardcover": "B0F7QX5PV1",
    "amazon_hardcover": "https://www.amazon.com/dp/B0F7QX5PV1",
-   "extract_drive": "1FhlomE_vPJ1AUZbbiirnBK7QxAYy6-si",
-   "extracto_drive": "1FhlomE_vPJ1AUZbbiirnBK7QxAYy6-si"
+   "tiene_extracto": true
   },
   "startups": {
    "title": "Liderando Start Ups del Futuro",
@@ -458,7 +440,7 @@
    "tier": "B",
    "desc": "La guía para ser un emprendedor exitoso, del primer cliente al crecimiento.",
    "pub_date": "2021-02-25",
-   "extracto_drive": null
+   "tiene_extracto": false
   },
   "twin": {
    "title": "The Digital Twin Mine",
@@ -476,8 +458,7 @@
    "tier": "C",
    "desc": "How AI, real-time data and operational intelligence redefine productivity and safety in mining.",
    "pub_date": "2026-05-28",
-   "extract_drive": "1R5uJ8U9MKvnxOkgFHoobDj4ZOoppPW3x",
-   "extracto_drive": "1R5uJ8U9MKvnxOkgFHoobDj4ZOoppPW3x"
+   "tiene_extracto": true
   },
   "cvsafety": {
    "title": "Computer Vision for Mine Safety",
@@ -495,8 +476,7 @@
    "tier": "C",
    "desc": "How cameras, foundation models and real-time AI are eliminating dangerous moments in mining.",
    "pub_date": "2026-06-19",
-   "extract_drive": "1ToYcClA-1YvQrlIDFwdFr4_Lq2xTboGJ",
-   "extracto_drive": "1ToYcClA-1YvQrlIDFwdFr4_Lq2xTboGJ"
+   "tiene_extracto": true
   },
   "space": {
    "title": "Space Mining Engineering",
@@ -514,8 +494,7 @@
    "tier": "C",
    "desc": "Extracting lunar, asteroidal and Martian resources: the technical and economic blueprint for off-world mining.",
    "pub_date": "2026-06-09",
-   "extract_drive": "1GZMq-vtVcmDizlSvqIsdIxjKcqq3zY3L",
-   "extracto_drive": "1GZMq-vtVcmDizlSvqIsdIxjKcqq3zY3L"
+   "tiene_extracto": true
   },
   "deepsea": {
    "title": "Deep-Sea Mining 2030",
@@ -533,8 +512,7 @@
    "tier": "C",
    "desc": "The engineering, economics and ethics of extracting minerals from the ocean floor.",
    "pub_date": "2026-06-09",
-   "extract_drive": "19c7GCneKAICw716Hy3n8sdjYnfHKGho4",
-   "extracto_drive": "19c7GCneKAICw716Hy3n8sdjYnfHKGho4"
+   "tiene_extracto": true
   },
   "mds": {
    "title": "Maintenance Data Scientist",
@@ -552,8 +530,7 @@
    "tier": "C",
    "desc": "The career playbook for the highest-paid hybrid role in mining and heavy industry.",
    "pub_date": "2026-06-19",
-   "extract_drive": "1V9PigCx5cElR_qIMtxRWdIyC-kW3sEdk",
-   "extracto_drive": "1V9PigCx5cElR_qIMtxRWdIyC-kW3sEdk"
+   "tiene_extracto": true
   },
   "genai-en": {
    "title": "Master the Age of Generative AI",
@@ -571,8 +548,7 @@
    "tier": "A",
    "desc": "The ultimate guide for data scientists of the future.",
    "pub_date": "2025-04-20",
-   "extract_drive": "1x-g7JZ3x9Y24p6bFVZi6JaUu9Behsc-J",
-   "extracto_drive": "1x-g7JZ3x9Y24p6bFVZi6JaUu9Behsc-J"
+   "tiene_extracto": true
   },
   "mba-en": {
    "title": "MBA Redesigned",
@@ -590,8 +566,7 @@
    "tier": "B",
    "desc": "Learn, lead and succeed with strategies that work today.",
    "pub_date": "2025-04-21",
-   "extract_drive": "1OiAf1djCDNYig5A25A713oe4FM-sNjdy",
-   "extracto_drive": "1OiAf1djCDNYig5A25A713oe4FM-sNjdy"
+   "tiene_extracto": true
   },
   "solarch-en": {
    "title": "Solutions Architecture for Technology Leaders",
@@ -609,8 +584,7 @@
    "tier": "B",
    "desc": "Design, scale and transform.",
    "pub_date": "2025-04-21",
-   "extract_drive": "122En1ksLDrFwcUqDN4NTAbyjwSWfaqiY",
-   "extracto_drive": "122En1ksLDrFwcUqDN4NTAbyjwSWfaqiY"
+   "tiene_extracto": true
   },
   "startups-en": {
    "title": "Leading Start Ups of the Future",
@@ -629,7 +603,7 @@
    "tier": "B",
    "desc": "The guide to being a successful entrepreneur, from first client to growth.",
    "pub_date": "2021-02-25",
-   "extracto_drive": null
+   "tiene_extracto": false
   },
   "solarch-es": {
    "title": "Arquitectura de Soluciones para Líderes Tecnológicos",
@@ -650,8 +624,7 @@
    "pub_date": "2025-04-20",
    "hardcover": "B0F7GGJVGP",
    "amazon_hardcover": "https://www.amazon.com/dp/B0F7GGJVGP",
-   "extract_drive": "193w9vkc_d9ExVt_akZ6FswLww6MvfExv",
-   "extracto_drive": "193w9vkc_d9ExVt_akZ6FswLww6MvfExv"
+   "tiene_extracto": true
   },
   "genai-es": {
    "title": "Domina la Era de la Inteligencia Artificial Generativa",
@@ -672,8 +645,7 @@
    "pub_date": "2025-04-20",
    "hardcover": "B0F7QXNR4S",
    "amazon_hardcover": "https://www.amazon.com/dp/B0F7QXNR4S",
-   "extract_drive": "1dfSBi75GnQTIkSj5SzuggISbRzqaLLX6",
-   "extracto_drive": "1dfSBi75GnQTIkSj5SzuggISbRzqaLLX6"
+   "tiene_extracto": true
   },
   "abcmin-es": {
    "title": "El ABC de la Innovación Minera",
@@ -692,8 +664,7 @@
    "tier": "C",
    "desc": "Los fundamentos de la transformación tecnológica en minería, explicados con claridad.",
    "pub_date": "2021-02-09",
-   "extract_drive": "1RiVtapZ5z5o3ndWyzGP9OWdEAZnMeItc",
-   "extracto_drive": "1RiVtapZ5z5o3ndWyzGP9OWdEAZnMeItc"
+   "tiene_extracto": true
   },
   "tecmin-es": {
    "title": "Tecnología Minera en Acción",
@@ -714,8 +685,7 @@
    "pub_date": "2025-04-17",
    "hardcover": "B0F7GHVB7Q",
    "amazon_hardcover": "https://www.amazon.com/dp/B0F7GHVB7Q",
-   "extract_drive": "1S9Q6Y_vrEdbxAj1S4NknyB7lNynSVHmM",
-   "extracto_drive": "1S9Q6Y_vrEdbxAj1S4NknyB7lNynSVHmM"
+   "tiene_extracto": true
   },
   "min40-es": {
    "title": "La Transformación Digital y la Minería 4.0",
@@ -734,8 +704,7 @@
    "tier": "C",
    "desc": "La guía de todo profesional del futuro para entender la minería conectada.",
    "pub_date": "2021-02-25",
-   "extract_drive": "1cvLGulpgtKvBIMa6OoVzSjjCga_g3kgw",
-   "extracto_drive": "1cvLGulpgtKvBIMa6OoVzSjjCga_g3kgw"
+   "tiene_extracto": true
   },
   "abcmin-en": {
    "title": "ABC of the Mining Innovation",
@@ -754,7 +723,7 @@
    "tier": "C",
    "desc": "The fundamentals of technological transformation in mining, clearly explained.",
    "pub_date": "2021-02-25",
-   "extracto_drive": "1RiVtapZ5z5o3ndWyzGP9OWdEAZnMeItc"
+   "tiene_extracto": true
   },
   "min40-en": {
    "title": "All About Digital Transformation and the Mining 4.0",
@@ -773,7 +742,7 @@
    "tier": "C",
    "desc": "The guide every future professional needs to understand connected mining.",
    "pub_date": "2021-02-25",
-   "extracto_drive": "1cvLGulpgtKvBIMa6OoVzSjjCga_g3kgw"
+   "tiene_extracto": true
   },
   "tecmin-en": {
    "title": "Mining Technology in Action",
@@ -791,8 +760,7 @@
    "tier": "C",
    "desc": "A complete guide to installing, automating and sustaining solutions with data and AI.",
    "pub_date": "2025-04-19",
-   "extract_drive": "16PkMmz233cJxfbf3bMql0OxsYkXw7WVK",
-   "extracto_drive": "16PkMmz233cJxfbf3bMql0OxsYkXw7WVK"
+   "tiene_extracto": true
   },
   "robots": {
    "title": "Designing Robots for Mining",
@@ -810,8 +778,7 @@
    "tier": "C",
    "desc": "The engineering handbook for autonomous drilling, hauling, inspection and underground robotics.",
    "pub_date": "2026-05-28",
-   "extract_drive": "19Q_fzOHO3NUrgI1ZBGiNZNt_2QljAk3z",
-   "extracto_drive": "19Q_fzOHO3NUrgI1ZBGiNZNt_2QljAk3z"
+   "tiene_extracto": true
   },
   "bev": {
    "title": "Battery-Electric Underground Mining",
@@ -829,8 +796,7 @@
    "tier": "C",
    "desc": "Engineering the diesel-free mine: powertrains, charging infrastructure and the new economics.",
    "pub_date": "2026-05-29",
-   "extract_drive": "1pvM_QI_diWqbm4gG28bomd-1dOIO6EiA",
-   "extracto_drive": "1pvM_QI_diWqbm4gG28bomd-1dOIO6EiA"
+   "tiene_extracto": true
   },
   "openpit": {
    "title": "Open-Pit IoT Revolution",
@@ -848,8 +814,7 @@
    "tier": "C",
    "desc": "How satellites, drones, 5G and edge AI are rewiring the world's largest open-pit mines.",
    "pub_date": "2026-05-29",
-   "extract_drive": "1QkYHtA9hFnoFITltA69dLPtFZK9rHqp5",
-   "extracto_drive": "1QkYHtA9hFnoFITltA69dLPtFZK9rHqp5"
+   "tiene_extracto": true
   },
   "iamin": {
    "title": "Arquitecturas de IA para Minería",
@@ -867,8 +832,7 @@
    "tier": "C",
    "desc": "De datos de flota a operaciones mineras más seguras, inteligentes, productivas y sostenibles.",
    "pub_date": "2026-06-05",
-   "extract_drive": "13-DRgEZCMs__5OrUPElOujpUoRviZDjZ",
-   "extracto_drive": "13-DRgEZCMs__5OrUPElOujpUoRviZDjZ"
+   "tiene_extracto": true
   },
   "autonomous": {
    "title": "From Control Room to Autonomous Mine",
@@ -886,8 +850,7 @@
    "tier": "C",
    "desc": "Building the Integrated Remote Operations Center that runs mines without people.",
    "pub_date": "2026-06-08",
-   "extract_drive": "1QCfzTNcaFUVbQXLcuO9kVtety2zr2muw",
-   "extracto_drive": "1QCfzTNcaFUVbQXLcuO9kVtety2zr2muw"
+   "tiene_extracto": true
   },
   "ugconnected": {
    "title": "The Underground Connected Mine",
@@ -905,8 +868,7 @@
    "tier": "C",
    "desc": "Architecting IoT, private 5G networks, and real-time intelligence for the deepest mines on Earth.",
    "pub_date": "2026-06-08",
-   "extract_drive": "1lJgKp7WfiXTWTYFzXlXvYCnTLYyPlxEZ",
-   "extracto_drive": "1lJgKp7WfiXTWTYFzXlXvYCnTLYyPlxEZ"
+   "tiene_extracto": true
   },
   "cio-min": {
    "title": "Centro Integrado de Operaciones para Minería",
@@ -924,8 +886,7 @@
    "tier": "C",
    "desc": "La revolución silenciosa que está redefiniendo la minería global.",
    "pub_date": "2026-06-08",
-   "extract_drive": "1TUGT4imSox4S4-2txqm6cbdaUmPvpe1O",
-   "extracto_drive": "1TUGT4imSox4S4-2txqm6cbdaUmPvpe1O"
+   "tiene_extracto": true
   },
   "awsblue": {
    "title": "AWS Cloud Architect Blueprint",
@@ -943,8 +904,7 @@
    "tier": "B",
    "desc": "Disena arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services.",
    "pub_date": "2026-06-26",
-   "extract_drive": "17C27oUnmtAudP8ICAUNCRt_gv7fXQ3Iu",
-   "extracto_drive": "17C27oUnmtAudP8ICAUNCRt_gv7fXQ3Iu"
+   "tiene_extracto": true
   },
   "aiexplore": {
    "title": "AI Mineral Exploration",
@@ -962,8 +922,7 @@
    "tier": "C",
    "desc": "How artificial intelligence is finding the critical minerals that will power the next century.",
    "pub_date": "2026-06-30",
-   "extract_drive": "1v_uVWvMLyuFuJgPCg9lSPRhgprvSEkHe",
-   "extracto_drive": "1v_uVWvMLyuFuJgPCg9lSPRhgprvSEkHe"
+   "tiene_extracto": true
   },
   "arqera": {
    "title": "Arquitectura de Soluciones en la Era Cloud",
@@ -981,8 +940,7 @@
    "tier": "B",
    "desc": "De requisitos claros a sistemas escalables, seguros y listos para negocio.",
    "pub_date": "2026-07-01",
-   "extract_drive": "1l6-e7uSdVpirxBc7oaFc7JLqJxiTTzrW",
-   "extracto_drive": "1l6-e7uSdVpirxBc7oaFc7JLqJxiTTzrW"
+   "tiene_extracto": true
   },
   "genaimin": {
    "title": "Generative AI for Mining",
@@ -1000,8 +958,7 @@
    "tier": "C",
    "desc": "How LLMs, vision models and agentic AI are rewriting the rules of mineral extraction.",
    "pub_date": "2026-07-01",
-   "extract_drive": "1rXltylfzIYvBoDtVZ6Um2NXpBBaAIoz6",
-   "extracto_drive": "1rXltylfzIYvBoDtVZ6Um2NXpBBaAIoz6"
+   "tiene_extracto": true
   },
   "aif": {
    "title": "AI and Generative AI on AWS",
@@ -1018,8 +975,7 @@
    "pub_date": "2026-10-22",
    "amazon_kindle": "https://www.amazon.com/dp/B0HNXYMD7N",
    "amazon_paperback": null,
-   "extract_drive": "1EqhlKXeghV6A97qM2ZGT8MVROJS9H6FP",
-   "extracto_drive": "1EqhlKXeghV6A97qM2ZGT8MVROJS9H6FP"
+   "tiene_extracto": true
   },
   "cosmic": {
    "title": "Cosmic Frequencies",
@@ -1037,8 +993,7 @@
    "pub_date": "2026-10-22",
    "amazon_kindle": null,
    "amazon_paperback": "https://www.amazon.com/dp/B0HNYKRPL4",
-   "extract_drive": "1F1W9LLyWUpLQrxcVK8jz56oRGSTeMhxI",
-   "extracto_drive": "1F1W9LLyWUpLQrxcVK8jz56oRGSTeMhxI"
+   "tiene_extracto": true
   },
   "quantum": {
    "title": "Quantum AI",
@@ -1056,8 +1011,7 @@
    "pub_date": "2026-10-22",
    "amazon_kindle": null,
    "amazon_paperback": "https://www.amazon.com/dp/B0HNYYGRMG",
-   "extract_drive": "1TPcTcRFNBUBFkZbDsvPpJBT04PB_qk1H",
-   "extracto_drive": "1TPcTcRFNBUBFkZbDsvPpJBT04PB_qk1H"
+   "tiene_extracto": true
   },
   "awssec": {
    "title": "Security Decisions on AWS",
@@ -1074,8 +1028,7 @@
    "pub_date": "2026-10-22",
    "amazon_kindle": "https://www.amazon.com/dp/B0HNXRDLRZ",
    "amazon_paperback": null,
-   "extract_drive": "1ogbrb_rtaQYW8c3--QqUjVilXw_JVTNs",
-   "extracto_drive": "1ogbrb_rtaQYW8c3--QqUjVilXw_JVTNs"
+   "tiene_extracto": true
   },
   "awsmla": {
    "title": "AWS Certified Machine Learning Engineer – Associate MLA-C02",
@@ -1092,8 +1045,7 @@
    "pub_date": "2026-10-15",
    "amazon_kindle": "https://www.amazon.com/dp/B0HN4PR6LR",
    "amazon_paperback": null,
-   "extract_drive": "1VNnpwA_YLMXskTxm-jEJzoCHj4JJczbh",
-   "extracto_drive": "1VNnpwA_YLMXskTxm-jEJzoCHj4JJczbh"
+   "tiene_extracto": true
   },
   "cybercc": {
    "title": "Cybersecurity Foundations That Connect",
@@ -1110,8 +1062,7 @@
    "pub_date": "2026-10-15",
    "amazon_kindle": "https://www.amazon.com/dp/B0HN5QPKJ1",
    "amazon_paperback": null,
-   "extract_drive": "1JtQ9aBCo66zhrgpk2YPthiH5GkjDwab-",
-   "extracto_drive": "1JtQ9aBCo66zhrgpk2YPthiH5GkjDwab-"
+   "tiene_extracto": true
   },
   "physai": {
    "title": "Physical AI / IA Física",
@@ -1129,8 +1080,7 @@
    "pub_date": "2026-10-15",
    "amazon_kindle": null,
    "amazon_paperback": "https://www.amazon.com/dp/B0HN61TVDJ",
-   "extract_drive": "1bs1WM3geZk6Spjm0_HKvPZ36m3i6flTL",
-   "extracto_drive": "1bs1WM3geZk6Spjm0_HKvPZ36m3i6flTL"
+   "tiene_extracto": true
   },
   "critmin": {
    "title": "The Critical Minerals Race",
@@ -1148,8 +1098,7 @@
    "pub_date": "2026-10-15",
    "amazon_kindle": null,
    "amazon_paperback": "https://www.amazon.com/dp/B0HN6LDRGS",
-   "extract_drive": "15LU8m-IySDPwv--ASImuWGdW3ycVzups",
-   "extracto_drive": "15LU8m-IySDPwv--ASImuWGdW3ycVzups"
+   "tiene_extracto": true
   },
   "aipm": {
    "title": "AI for Project Managers",
@@ -1166,8 +1115,7 @@
    "pub_date": "2026-10-05",
    "amazon_kindle": "https://www.amazon.com/dp/B0HM1ZQGHP",
    "amazon_paperback": null,
-   "extract_drive": "1_X62KvuJskU3VWGqK2KV4sL-OAaE_QCH",
-   "extracto_drive": "1_X62KvuJskU3VWGqK2KV4sL-OAaE_QCH"
+   "tiene_extracto": true
   },
   "awsaip": {
    "title": "AWS Generative AI Developer Professional",
@@ -1184,8 +1132,7 @@
    "pub_date": "2026-10-05",
    "amazon_kindle": "https://www.amazon.com/dp/B0HL9MNMBR",
    "amazon_paperback": null,
-   "extract_drive": "1ZUitJniTxXdg6IYFIkKl2HTs8hTREa7i",
-   "extracto_drive": "1ZUitJniTxXdg6IYFIkKl2HTs8hTREa7i"
+   "tiene_extracto": true
   }
  }
 }

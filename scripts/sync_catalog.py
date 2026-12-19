@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Sincroniza engine/catalog.json con la BASE DE LIBROS PUBLICADOS de Drive.
 
-Fuente de verdad (carpeta Drive 1Uc5rAAEvwDTnIUxWNIsGFTT_UQJd8HST):
-  - Base_de_Libros_Publicados_CTI_Vitae.xlsm  (id 1VxZDGbUKalMqnzTQQ2DH51_F5G5gvWfH): título, subtítulo,
-    idioma, ASIN, fecha, descripción y manuscrito de cada edición; hoja "Ediciones impresas" con tapa blanda/dura.
-  - Indice_Extractos_Libros.xlsx (id 1x51hXhL-owCfYzIhU9GoBUuNcGqz5GYp): enlace al PDF de extracto
-    (portada, índice e introducción) de cada libro.
+Fuente de verdad (carpeta privada de Drive "Libros publicados"; los ids están en el prompt de la tarea programada,
+nunca en este repositorio público):
+  - Base_de_Libros_Publicados_CTI_Vitae.xlsm: título, subtítulo, idioma, ASIN, fecha y descripción de cada edición;
+    hoja "Ediciones impresas" con tapa blanda/dura.
+  - Indice_Extractos_Libros.xlsx: enlace al PDF de extracto (portada, índice e introducción) de cada libro.
 
 Uso:
   python3 scripts/sync_catalog.py                       # usa la copia guardada content/libros_db.json
@@ -16,8 +16,8 @@ Qué hace:
   2. Para cada edición con ASIN: busca el libro en el catálogo por ASIN; si no existe lo crea
      (clave/cat/tags/tier de NEW o deducidos) y lo marca "review": true para revisarlo.
   3. Completa full_title, author, amazon_kindle, amazon_paperback, hardcover, tier, desc, pub_date y
-     extracto_drive (id del PDF de extracto en Drive, propio o de su edición hermana; se lee con el conector
-     de Google Drive: el texto de los libros NO se sube a este repo porque es público).
+     tiene_extracto. Los ids de Drive de los extractos se guardan SOLO en content/.extractos_privado.json
+     (ignorado por git): el repo es público y no debe contener enlaces a la carpeta de libros.
   4. Lista las ediciones sin ASIN (no entran en la rotación hasta tener link).
 Nunca inventa ASIN: solo usa los de la base.
 """
@@ -26,6 +26,7 @@ import argparse, json, os, re, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAT_F = os.path.join(ROOT, "engine", "catalog.json")
 DB_F = os.path.join(ROOT, "content", "libros_db.json")
+PRIV_F = os.path.join(ROOT, "content", ".extractos_privado.json")
 
 # Libros nuevos conocidos: título de la base -> (clave, cat, tier, tags)
 NEW = {
@@ -132,12 +133,13 @@ def main():
     a = ap.parse_args()
     if a.db:
         db = read_excel(a.db, a.indice)
-        if not db["extracts"] and os.path.exists(DB_F):  # conserva los enlaces de extractos ya conocidos
-            db["extracts"] = json.load(open(DB_F, encoding="utf-8")).get("extracts", {})
         for e in db["books"]:
-            e.pop("manuscript", None)  # el repo es público: no se publican ids de manuscritos
+            e.pop("manuscript", None)  # el repo es público: no se publican ids de Drive
+        ext = db.pop("extracts", {})  # los ids de extractos no se guardan en el repo
         json.dump(db, open(DB_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    db = json.load(open(DB_F, encoding="utf-8"))
+        db["extracts"] = ext
+    else:
+        db = json.load(open(DB_F, encoding="utf-8"))
     cat = json.load(open(CAT_F, encoding="utf-8"))
     cat["cats"].update({k: v for k, v in CAT_EXTRA.items() if k not in cat["cats"]})
     books = cat["books"]
@@ -203,11 +205,21 @@ def main():
         for x in db.get("extracts", {}).get(e["title"], []):
             if (x.get("lang") or "").lower().startswith("ingl" if lang == "en" else "esp") or len(db["extracts"][e["title"]]) == 1:
                 b["extract_drive"] = x["id"]
-    # extracto (Drive, privado): el propio o el de la edición hermana. El texto NO se guarda en el repo (es público).
+    # extractos: ids SOLO en el archivo privado (gitignored); en el catálogo público queda tiene_extracto.
+    priv = json.load(open(PRIV_F, encoding="utf-8")) if os.path.exists(PRIV_F) else {}
     for k, b in books.items():
-        b.pop("extracto", None); b.pop("manuscript_drive", None)
+        if b.get("extract_drive"):
+            priv[k] = b["extract_drive"]
+    for k, b in books.items():
+        for f in ("extracto", "manuscript_drive", "extract_drive", "extracto_drive"):
+            b.pop(f, None)
         sib = SIBLING.get(k)
-        b["extracto_drive"] = b.get("extract_drive") or (books.get(sib, {}).get("extract_drive") if sib else None)
+        eid = priv.get(k) or (priv.get(sib) if sib else None)
+        b["tiene_extracto"] = bool(eid)
+        if eid:
+            priv[k] = eid
+    if priv:
+        json.dump(priv, open(PRIV_F, "w", encoding="utf-8"), indent=1, sort_keys=True)
     json.dump(cat, open(CAT_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("ok", len(books), "libros en catálogo; nuevos:", added or "ninguno")
     review = [k for k, b in books.items() if b.get("review")]

@@ -15,6 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cal_lib import ROOT, assign, auto_times, week_of  # noqa: E402
 
 CAT = json.load(open(os.path.join(ROOT, "engine", "catalog.json"), encoding="utf-8"))["books"]
+_PRIV = os.path.join(ROOT, "content", ".extractos_privado.json")
+EXT = json.load(open(_PRIV, encoding="utf-8")) if os.path.exists(_PRIV) else {}  # ids de Drive (no van al repo)
 
 
 def main():
@@ -56,7 +58,7 @@ def main():
     for b, n in sorted(need.items(), key=lambda kv: -kv[1]):
         bk = CAT[b]
         out["escribir"].append({"book": b, "piezas": n, "reels": round(n * 2 / 3), "carruseles": n - round(n * 2 / 3),
-                                "titulo": bk["full_title"], "lang": bk["lang"], "extracto_drive": bk.get("extracto_drive"),
+                                "titulo": bk["full_title"], "lang": bk["lang"], "extracto_drive": EXT.get(b),
                                 "desc": bk.get("desc")})
     for b, slots in auto.items():
         out["metricool_auto"].append({"book": b, "fechas": slots, "titulo": CAT[b]["full_title"]})
@@ -72,7 +74,7 @@ def main():
     for e in out["escribir"]:
         tot += e["piezas"]
         print(f"  - {e['book']:<12} {e['piezas']:>2} piezas ({e['reels']} reels + {e['carruseles']} carruseles) · "
-              f"{e['lang'].upper()} · extracto Drive: {e['extracto_drive'] or '— (usa desc del catálogo)'}")
+              f"{e['lang'].upper()} · extracto Drive: {e['extracto_drive'] or ('— corre antes sync_catalog.py --db/--indice' if CAT[e['book']].get('tiene_extracto') else '— (usa desc del catálogo)')}")
     print(f"  Total: {tot}")
     if out["metricool_auto"]:
         print("\nMetricool automático (TikTok) — 1 pieza extra del libro foco por fecha, con \"auto_date\":")

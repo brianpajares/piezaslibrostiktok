@@ -1,3 +1,4 @@
 build/
 __pycache__/
 *.wav
+content/.extractos_privado.json

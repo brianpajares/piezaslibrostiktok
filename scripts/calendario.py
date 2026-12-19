@@ -166,7 +166,7 @@ def main():
         mon += dt.timedelta(days=7)
     data = {"generado": dt.date.today().isoformat(), "piezas_semana": 35,
             "reglas": "Pesos por libro y semana. build_days.py reparte las piezas manuales del día según estos pesos; "
-                      "semana.py dice cuántas piezas escribir por libro. Fuente de enseñanzas: extracto en Drive (catalog.json[libro].extracto_drive).",
+                      "semana.py dice cuántas piezas escribir por libro. Fuente de enseñanzas: extracto en Drive (id en content/.extractos_privado.json, que crea sync_catalog.py).",
             "semanas": weeks}
     json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     write_md(data)
