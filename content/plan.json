@@ -1268,5 +1268,135 @@
    "time": "20:00",
    "piece": "carousel_cio-min_284"
   }
+ ],
+ "2026-12-31": [
+  {
+   "time": "10:00",
+   "piece": "reel_twin_287"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_bev_294"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_iamin_298"
+  },
+  {
+   "time": "18:00",
+   "piece": "reel_cio-min_307"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_abcmin-en_309"
+  }
+ ],
+ "2027-01-01": [
+  {
+   "time": "10:00",
+   "piece": "reel_twin_288"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_bev_295"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_iamin_299"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_azure_315"
+  }
+ ],
+ "2027-01-02": [
+  {
+   "time": "10:00",
+   "piece": "reel_twin_289"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_bev_296"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_aipm_316"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_cio-min_308"
+  }
+ ],
+ "2027-01-03": [
+  {
+   "time": "10:00",
+   "piece": "carousel_twin_290"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_bev_297"
+  },
+  {
+   "time": "15:00",
+   "piece": "carousel_iamin_300"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_abcmin-en_310"
+  }
+ ],
+ "2027-01-04": [
+  {
+   "time": "10:00",
+   "piece": "reel_mds_301"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_tecmin-es_311"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_robots_313"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_caio_317"
+  }
+ ],
+ "2027-01-05": [
+  {
+   "time": "10:00",
+   "piece": "reel_aws-en_318"
+  },
+  {
+   "time": "12:00",
+   "piece": "reel_cvsafety_319"
+  },
+  {
+   "time": "15:00",
+   "piece": "reel_ceo_320"
+  },
+  {
+   "time": "20:00",
+   "piece": "reel_mds_302"
+  }
+ ],
+ "2027-01-06": [
+  {
+   "time": "10:00",
+   "piece": "reel_cfa-es_321"
+  },
+  {
+   "time": "12:00",
+   "piece": "carousel_tecmin-es_312"
+  },
+  {
+   "time": "15:00",
+   "piece": "carousel_robots_314"
+  },
+  {
+   "time": "20:00",
+   "piece": "carousel_mds_303"
+  }
  ]
 }

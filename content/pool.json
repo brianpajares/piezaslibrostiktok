@@ -5523,6 +5523,630 @@
    "cap": "Por eso nace el Chief AI Officer.",
    "origin": "campana-propositos-2027",
    "pref_date": null
+  },
+  {
+   "id": "reel_twin_287",
+   "fmt": "reel",
+   "book": "twin",
+   "hook": "Myth: a digital twin is just a dashboard",
+   "points": [
+    "Dashboards show the past",
+    "A twin simulates the next move",
+    "It joins data, logic and AI"
+   ],
+   "cap": "The mine that learns starts here.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_twin_288",
+   "fmt": "reel",
+   "book": "twin",
+   "hook": "Where a mine digital twin pays first",
+   "points": [
+    "Fleet and haulage bottlenecks",
+    "Ore quality and mine-to-mill",
+    "Predictive maintenance"
+   ],
+   "cap": "Start where value is lost every shift.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_twin_289",
+   "fmt": "reel",
+   "book": "twin",
+   "hook": "Justify your digital twin in 3 steps",
+   "points": [
+    "Start from one costly decision",
+    "Tie it to a KPI finance uses",
+    "Scale only after proven value"
+   ],
+   "cap": "Save this for your next budget meeting.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_twin_290",
+   "fmt": "carousel",
+   "book": "twin",
+   "slides": [
+    {
+     "h": "3 mistakes in digital twin projects",
+     "b": "And how to avoid them in 2027."
+    },
+    {
+     "h": "Mistake 1: more dashboards",
+     "b": "Build living decision systems instead."
+    },
+    {
+     "h": "Mistake 2: skipping architecture",
+     "b": "Data, integration and cybersecurity come first."
+    },
+    {
+     "h": "Mistake 3: no ROI story",
+     "b": "Link every layer to a KPI and a value case."
+    },
+    {
+     "h": "The fix",
+     "b": "See, simulate, act. Then scale."
+    }
+   ],
+   "cap": "Share it with your mine digital team.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_twin_291",
+   "fmt": "reel",
+   "book": "twin",
+   "hook": "New year, new mine: one that sees itself",
+   "points": [
+    "Real-time data from the field",
+    "Simulate before you decide",
+    "AI that flags risk early"
+   ],
+   "cap": "2027 is the year of the digital mine.",
+   "origin": "new",
+   "pref_date": null,
+   "auto_date": "2027-01-01"
+  },
+  {
+   "id": "reel_twin_292",
+   "fmt": "reel",
+   "book": "twin",
+   "hook": "Mine-to-mill: why ore variability costs you",
+   "points": [
+    "Ore quality shifts plant output",
+    "Twins track the blend live",
+    "Steadier feed, steadier plant"
+   ],
+   "cap": "Variability is a business problem.",
+   "origin": "new",
+   "pref_date": null,
+   "auto_date": "2027-01-02"
+  },
+  {
+   "id": "reel_twin_293",
+   "fmt": "reel",
+   "book": "twin",
+   "hook": "Digital twin checklist for 2027",
+   "points": [
+    "One use case, one clear owner",
+    "Clean, connected data sources",
+    "A KPI that proves the value"
+   ],
+   "cap": "Check it before you buy software.",
+   "origin": "new",
+   "pref_date": null,
+   "auto_date": "2027-01-03"
+  },
+  {
+   "id": "reel_bev_294",
+   "fmt": "reel",
+   "book": "bev",
+   "hook": "Don't electrify the loader. Engineer the system",
+   "points": [
+    "Charging and energy plan",
+    "Thermal and ventilation design",
+    "Maintenance and safety skills"
+   ],
+   "cap": "The diesel-free mine is a system.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_bev_295",
+   "fmt": "reel",
+   "book": "bev",
+   "hook": "The hidden economics of diesel-free mines: air",
+   "points": [
+    "Less exhaust to dilute",
+    "Ventilation can be redesigned",
+    "Validate with a mine study"
+   ],
+   "cap": "Ventilation is where the case is won.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_bev_296",
+   "fmt": "reel",
+   "book": "bev",
+   "hook": "Battery fire risk: what leaders must plan",
+   "points": [
+    "Chemistry choice matters",
+    "Detection and suppression plan",
+    "Clear emergency procedures"
+   ],
+   "cap": "Safety first, then scale the fleet.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_bev_297",
+   "fmt": "carousel",
+   "book": "bev",
+   "slides": [
+    {
+     "h": "Your first 90-day BEV pilot",
+     "b": "A simple path before buying a fleet."
+    },
+    {
+     "h": "1. Diagnose readiness",
+     "b": "Check energy, ventilation and haul routes."
+    },
+    {
+     "h": "2. One machine, one area",
+     "b": "Measure duty cycle and charging time."
+    },
+    {
+     "h": "3. Train maintenance",
+     "b": "High-voltage skills before day one."
+    },
+    {
+     "h": "4. Build the business case",
+     "b": "Compare total cost, not purchase price."
+    }
+   ],
+   "cap": "Save it for your underground team.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_iamin_298",
+   "fmt": "reel",
+   "book": "iamin",
+   "hook": "La IA minera no es un modelo: es una arquitectura",
+   "points": [
+    "Datos que se vuelven señales",
+    "Señales con contexto",
+    "Contexto que activa decisiones"
+   ],
+   "cap": "Así se crea valor real con IA en la mina.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_iamin_299",
+   "fmt": "reel",
+   "book": "iamin",
+   "hook": "Del dolor operacional al caso de uso de IA",
+   "points": [
+    "Empieza por un problema caro",
+    "Prioriza por valor y datos",
+    "Piloto con dueño en operación"
+   ],
+   "cap": "La IA empieza por el problema, no por la herramienta.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_iamin_300",
+   "fmt": "carousel",
+   "book": "iamin",
+   "slides": [
+    {
+     "h": "De piloto a plataforma: 4 pasos",
+     "b": "Así escala la IA en tu mina."
+    },
+    {
+     "h": "1. Columna vertebral digital",
+     "b": "Datos de flota, planta y mantenimiento conectados."
+    },
+    {
+     "h": "2. Aplicaciones que mueven toneladas",
+     "b": "Casos con impacto directo en producción."
+    },
+    {
+     "h": "3. Centro integrado y gobierno",
+     "b": "Workflows, roles y reglas claras."
+    },
+    {
+     "h": "4. Roadmap ejecutivo",
+     "b": "Prioridades por trimestre y métricas de valor."
+    }
+   ],
+   "cap": "Compártelo con tu equipo de transformación.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_mds_301",
+   "fmt": "reel",
+   "book": "mds",
+   "hook": "2027 goal: become a Maintenance Data Scientist",
+   "points": [
+    "Keep your maintenance know-how",
+    "Add Python and ML basics",
+    "Build 5 portfolio projects"
+   ],
+   "cap": "You're not leaving maintenance. You're upgrading it.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_mds_302",
+   "fmt": "reel",
+   "book": "mds",
+   "hook": "Your maintenance experience is your edge",
+   "points": [
+    "You know how machines fail",
+    "Most data people don't",
+    "Combine both and stand out"
+   ],
+   "cap": "Domain knowledge beats generic data skills.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_mds_303",
+   "fmt": "carousel",
+   "book": "mds",
+   "slides": [
+    {
+     "h": "Ready for Maintenance Data Science?",
+     "b": "Quick self-check for 2027."
+    },
+    {
+     "h": "Do you read vibration or oil data?",
+     "b": "Yes: you already speak signals."
+    },
+    {
+     "h": "Can you clean data in Excel?",
+     "b": "Next step: do the same in Python."
+    },
+    {
+     "h": "Have you predicted a failure?",
+     "b": "Turn it into a portfolio project."
+    },
+    {
+     "h": "Your plan",
+     "b": "A 5-year career route, step by step."
+    }
+   ],
+   "cap": "Tag a maintenance engineer who needs this.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_mds_304",
+   "fmt": "reel",
+   "book": "mds",
+   "hook": "3 ML techniques maintenance teams use",
+   "points": [
+    "Anomaly detection on sensors",
+    "Remaining useful life models",
+    "Failure mode classification"
+   ],
+   "cap": "Start with one critical asset.",
+   "origin": "new",
+   "pref_date": null,
+   "auto_date": "2027-01-04"
+  },
+  {
+   "id": "reel_mds_305",
+   "fmt": "reel",
+   "book": "mds",
+   "hook": "Python for reliability engineers",
+   "points": [
+    "Load CMMS and sensor data",
+    "Plot trends before failures",
+    "Automate weekly reports"
+   ],
+   "cap": "Python turns your know-how into scale.",
+   "origin": "new",
+   "pref_date": null,
+   "auto_date": "2027-01-05"
+  },
+  {
+   "id": "reel_mds_306",
+   "fmt": "reel",
+   "book": "mds",
+   "hook": "From maintenance planner to data scientist",
+   "points": [
+    "Pick one critical asset",
+    "Join CMMS and sensor data",
+    "Show the result to your boss"
+   ],
+   "cap": "Your first portfolio project starts this week.",
+   "origin": "new",
+   "pref_date": null,
+   "auto_date": "2027-01-06"
+  },
+  {
+   "id": "reel_cio-min_307",
+   "fmt": "reel",
+   "book": "cio-min",
+   "hook": "La sala de control que nunca duerme",
+   "points": [
+    "Monitoreo 24/7 de la operación",
+    "Respuesta inmediata a incidentes",
+    "Decisiones con datos en vivo"
+   ],
+   "cap": "El corazón de la minería moderna.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_cio-min_308",
+   "fmt": "carousel",
+   "book": "cio-min",
+   "slides": [
+    {
+     "h": "3 errores al implementar un CIO minero",
+     "b": "Y cómo evitarlos."
+    },
+    {
+     "h": "Error 1: empezar por la tecnología",
+     "b": "Primero visión, procesos y decisiones."
+    },
+    {
+     "h": "Error 2: ignorar a las personas",
+     "b": "Gestiona el cambio y capacita al equipo."
+    },
+    {
+     "h": "Error 3: no medir",
+     "b": "Define KPIs y comunica el ROI al directorio."
+    },
+    {
+     "h": "La clave",
+     "b": "Del piloto a la implementación completa, por etapas."
+    }
+   ],
+   "cap": "Guárdalo para tu próxima reunión de operaciones.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_abcmin-en_309",
+   "fmt": "reel",
+   "book": "abcmin-en",
+   "hook": "Why mining must collaborate to innovate",
+   "points": [
+    "Mines rarely compete head-on",
+    "Shared pilots cut the risk",
+    "Innovation also lifts safety"
+   ],
+   "cap": "Collaboration is mining's hidden advantage.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_abcmin-en_310",
+   "fmt": "carousel",
+   "book": "abcmin-en",
+   "slides": [
+    {
+     "h": "Plan mining innovation in 3 horizons",
+     "b": "Short, mid and long term."
+    },
+    {
+     "h": "Short term",
+     "b": "Adopt proven tech in one process."
+    },
+    {
+     "h": "Mid term",
+     "b": "Build an agile innovation culture."
+    },
+    {
+     "h": "Long term",
+     "b": "Make innovation a strategic priority."
+    },
+    {
+     "h": "Measure it right",
+     "b": "Safety, people and value, not just cost."
+    }
+   ],
+   "cap": "Share it with your innovation team.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_tecmin-es_311",
+   "fmt": "reel",
+   "book": "tecmin-es",
+   "hook": "Instalar tecnología minera sin morir en el intento",
+   "points": [
+    "Hardware hecho para la mina",
+    "Dashboards que sí se usan",
+    "Plan de repuestos críticos"
+   ],
+   "cap": "La tecnología vale si se sostiene en campo.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_tecmin-es_312",
+   "fmt": "carousel",
+   "book": "tecmin-es",
+   "slides": [
+    {
+     "h": "Checklist: tecnología en una pala minera",
+     "b": "De la instalación al monitoreo remoto."
+    },
+    {
+     "h": "1. Hardware",
+     "b": "Diseño y selección para vibración y polvo."
+    },
+    {
+     "h": "2. Datos",
+     "b": "Infraestructura, permisos y gobernanza."
+    },
+    {
+     "h": "3. Ciberseguridad",
+     "b": "Protege la red OT desde el día uno."
+    },
+    {
+     "h": "4. Personas",
+     "b": "Plan de entrenamiento para todo el equipo."
+    }
+   ],
+   "cap": "Guárdalo para tu próximo proyecto en mina.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_robots_313",
+   "fmt": "reel",
+   "book": "robots",
+   "hook": "A mine is not a warehouse",
+   "points": [
+    "Dust, water, vibration, darkness",
+    "Robots need mine-grade design",
+    "Safety certification first"
+   ],
+   "cap": "Mining robotics needs its own design language.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "carousel_robots_314",
+   "fmt": "carousel",
+   "book": "robots",
+   "slides": [
+    {
+     "h": "Anatomy of a mining robot",
+     "b": "5 blocks every engineer must design."
+    },
+    {
+     "h": "Body",
+     "b": "Mechanics and materials for extreme conditions."
+    },
+    {
+     "h": "Energy",
+     "b": "Battery and power define real autonomy."
+    },
+    {
+     "h": "Perception",
+     "b": "Sensors that work in dust and darkness."
+    },
+    {
+     "h": "Software + safety",
+     "b": "Robotic stack plus functional safety."
+    }
+   ],
+   "cap": "Save it for your next design review.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_azure_315",
+   "fmt": "reel",
+   "book": "azure",
+   "hook": "AZ-104: dónde poner más horas de estudio",
+   "points": [
+    "Identidad y cómputo: más peso",
+    "Luego redes y almacenamiento",
+    "No ignores el monitoreo"
+   ],
+   "cap": "Estudia por peso de dominio, no por intuición.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aipm_316",
+   "fmt": "reel",
+   "book": "aipm",
+   "hook": "\"Human in the loop\" is not a control",
+   "points": [
+    "Map tasks before using AI",
+    "Choose an autonomy level",
+    "Verify evidence, not fluency"
+   ],
+   "cap": "Fluent output is not proof.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_caio_317",
+   "fmt": "reel",
+   "book": "caio",
+   "hook": "Antes de comprar IA, define el problema",
+   "points": [
+    "Tesis estratégica de IA",
+    "Portafolio de casos priorizado",
+    "Reglas y gobierno claros"
+   ],
+   "cap": "La IA necesita liderazgo, no moda.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_aws-en_318",
+   "fmt": "reel",
+   "book": "aws-en",
+   "hook": "Secure VPC from scratch: 3 rules",
+   "points": [
+    "Private subnets for data",
+    "Least-privilege security groups",
+    "IAM roles, never root keys"
+   ],
+   "cap": "A classic SAA exam topic.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_cvsafety_319",
+   "fmt": "reel",
+   "book": "cvsafety",
+   "hook": "A camera that only records is just evidence",
+   "points": [
+    "Connect it to context",
+    "Trigger action in real time",
+    "Govern privacy from day one"
+   ],
+   "cap": "Connected cameras become prevention.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_ceo_320",
+   "fmt": "reel",
+   "book": "ceo",
+   "hook": "No necesitas programar para liderar con IA",
+   "points": [
+    "Haz mejores preguntas",
+    "Rediseña procesos y decisiones",
+    "Valida: la IA no es magia"
+   ],
+   "cap": "El nuevo lenguaje ejecutivo es el criterio.",
+   "origin": "new",
+   "pref_date": null
+  },
+  {
+   "id": "reel_cfa-es_321",
+   "fmt": "reel",
+   "book": "cfa-es",
+   "hook": "Plan CFA 80/20 para 2027",
+   "points": [
+    "Ética primero: pesa mucho",
+    "Cronograma de 6, 4 o 2 meses",
+    "Simulacros antes del examen"
+   ],
+   "cap": "Tu propósito 2027, con método.",
+   "origin": "new",
+   "pref_date": null
   }
  ]
 }
